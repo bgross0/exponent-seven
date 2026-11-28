@@ -1,7 +1,7 @@
 import Exp7Lean.Frontier.All
 
 /-! Check the exact height-60 coefficient and the proof dependencies of every
-exported frontier theorem. This file does not assume the missing smoothed formula. -/
+exported frontier theorem. This includes the undamped identity for the actual row transform. -/
 
 namespace Exp7.Frontier
 
@@ -154,5 +154,14 @@ example : 1 / (60 : ℝ) ^ 4 ≤ (7321 / 12960000) / (61 ^ 2 + 60 ^ 2) := by
 #print axioms smoothH_low_strip
 #print axioms smoothH_row_low_zero
 #print axioms zeroRow_height60_obstruction
+
+#print axioms differentiable_cosineLaplace
+#print axioms contDiff_rowCorrelation
+#print axioms cosineLaplace_weight_bound
+#print axioms poisson_pair_eq_cosine_integral
+#print axioms cosineLaplace_ofReal
+#print axioms differentiable_continuedZeroSide
+#print axioms smoothed_row_undamped_formula
+#print axioms zeroRow_height60_of_margin
 
 end Exp7.Frontier

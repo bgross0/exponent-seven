@@ -1,11 +1,11 @@
 # Zero obstruction with the certified smoothed Haar cubic
 
-The frontier now has a Lean-checked unconditional damped explicit formula,
-weighted zero-mass bounds, the actual smoothed-Haar complex transform,
-exact L2 normalization and Fourier inversion, absolute convergence of its
-zero sum, and a concrete-kernel conditional obstruction assembly. The actual
-row kernel satisfies the damped formula and equals the cubic used by the integer verifier. The
-full height-60 obstruction is **not yet formalized**. No new unconditional classification is claimed.
+Lean proves the **undamped explicit formula without GRH** for the smoothed
+Haar kernel used by the integer verifier. For every prime `q ≡ 3 (mod 4)`
+and integer cutoff `X > 1`, the sum over the actual L-function zeros,
+with multiplicity and horizontal position retained, equals the arithmetic
+side. For each of the four rows, a strict margin involving the exact zero
+masses is the remaining input to the height-60 obstruction theorem.
 
 This work continues the height-60 argument in commit
 `462b231fb1fdd3133de798e2d89501434a86e1a3` on `grh-import-audit`, beyond the
@@ -42,10 +42,13 @@ zeros by an arbitrary finite list or introduce a new L-function model.
 | `SmoothedCubic.lean` | The actual correlation equals the exact truncated cube sum for every real argument and natural `X > 1`. All seven closed polynomial cells agree with it, including both evaluations at every shared endpoint. |
 | `SmoothedArch.lean` | Absolute integrability and the exact row bound `J ≤ 14/(3N)`. The height-60 theorem uses this bound, the verifier’s low-loss coefficient and the proven high-zero estimate. |
 | `SmoothedLow.lean` | The exact low-zero bound for every row cutoff through one million. Each of the four listed rows discharges both transform estimates and the inert cutoff in the height-60 theorem. |
+| `CosineLaplace.lean` | The compact cosine–Laplace transform is entire in the damping parameter. Two spatial integrations by parts give uniform inverse-square decay on bounded parameter sets. The row cubic is twice continuously differentiable at every knot. |
+| `PoissonLaplace.lean` | In the positive-width region the Poisson pairing equals the compact spatial integral, including its exact normalization. |
+| `Undamped.lean` | The zero series is entire in the damping parameter. Multiplicity-preserving reflection gives the actual undamped row formula. Each of the four rows then needs only its strict margin. |
 | `Rows.lean` | The four exact integer intervals cover `[39*10^29, 10^162]`, each cutoff satisfies `4*X^7 < Qmin`, and every hypothetical exponent-seven field in the range supplies an inert row. |
 
-There are 135 named theorems, plus three exact numerical regression examples.
-`Checks.lean` prints all 135 theorem axiom dependencies. The only permitted
+There are 143 named theorems, plus three exact numerical regression examples.
+`Checks.lean` prints all 143 theorem axiom dependencies. The only permitted
 axioms are `propext`, `Classical.choice`, and `Quot.sound`. Hypotheses of the
 conditional assembly theorem are still hypotheses even though they do not
 appear in the axiom list.
@@ -76,11 +79,10 @@ Complex sinc is defined by the analytic divided difference of sine, so these
 formulas include zero without a division-by-zero convention. For nonzero z,
 Lean proves the equivalent closed formulas in the historical audit.
 
-For each of the four listed rows, `zeroRow_height60_obstruction` requires
-two inputs: the undamped explicit formula and a strict numerical margin
-involving the exact zero masses. The theorem takes `IsExp7 q` and the
-row's lower conductor bound, obtains the inert cutoff, and supplies the
-archimedean, low-zero and high-zero estimates for the actual transform.
+For each listed row, `zeroRow_height60_of_margin` takes `IsExp7 q`, the
+lower conductor bound, and the strict margin involving `logDerivativeMass q 2`
+and `logDerivativeMass q 61`. It yields a zero of the actual L-function with
+`Re ρ > 0.51` and `|Im ρ| ≤ 60`.
 
 For `x >= 0`, the spatial function is `-x/b` on `[0,b]`, `-1` on
 `[b,a-b]`, `(x-a-b)/(2b)` on `[a-b,a+b]`, and zero beyond. Its squared
@@ -89,11 +91,22 @@ Oddness doubles their sum to `2a-2b`; this establishes `f(0)=1` for the
 actual convolution. Fourier inversion then proves the existing
 `WeilAdmissible` interface.
 
-`smoothed_row_damped_formula` uses exactly `a=99*log(X)/200` and
-`b=log(X)/200`. Its assumptions are prime `q`, `q % 4 = 3`, natural
-`X > 1`, and real damping `delta > 1/2`. It does not ask the caller to
-supply normalization, support, admissibility, or a transform identity.
-It still does not assert the undamped zero-sum identity.
+For the undamped proof, put `L = log X` and write a zero as `ρ = β + iγ`.
+The spatial transform is
+
+```text
+Q(w,γ) = 2 ∫₀ᴸ f(u) exp(-wu) cos(γu) du.
+```
+
+For real `δ > 1/2` the term `Q(δ + 1/2 - β, γ)` equals the existing
+Poisson pairing by Fourier inversion and Fubini. On each bounded set of
+complex damping parameters, two integrations by parts bound the term by
+`K/(1+γ²)`. The weighted zero-density theorem then gives locally uniform
+convergence of the series with multiplicities. The identity theorem extends
+agreement with the arithmetic side to `Re δ > 0`, and right continuity
+gives its value at zero. Pairing `ρ` with `1 - conj ρ` combines the two
+opposite horizontal shifts into `Re H((ρ-1/2)/i)`. This gives
+`smoothed_row_undamped_formula` for every `X > 1`.
 
 `smoothCorrelation_row_eq_truncatedCubic` expresses the autocorrelation as a
 sum of translated positive-part cubes at `t = u/log X`. The proof integrates
@@ -123,27 +136,22 @@ integer cutoff from 2 to one million at `d = 1/100`.
 
 ## What remains
 
-1. Derive the undamped identity retaining the full zero sum. Continue an
-   appropriate analytic transform, with locally uniform convergence proved,
-   rather than substituting zero damping into the positive-width Poisson formula.
-   Absolute convergence at the final zero sum is proved, but does not by itself
-   justify analytic continuation.
-2. Bound the real logarithmic derivatives and gamma terms numerically to
+1. Bound the real logarithmic derivatives and gamma terms numerically to
    convert `logDerivativeMass q 2` and `logDerivativeMass q 61` into the
    conductor-only mass bounds used by the integer verifier. The current
    mass theorems retain the exact analytic quantities.
-3. Certify the four finite prime-power sums and strict row margins in Lean,
+2. Certify the four finite prime-power sums and strict row margins in Lean,
    including a prime table through one million.
-4. Apply the height-60 row theorem with those proofs across the covered
+3. Apply the height-60 row theorem with those proofs across the covered
    intervals, then connect the existing fundamental-discriminant reduction.
 
 Even after these steps, excluding the forced low, off-line zero uniformly is
 a further mathematical problem. The necessary-condition theorem would not
 itself prove unconditional exclusion of exponent-seven fields.
 
-The classical target identity is consistent with the normalization in
+The normalization of the undamped identity agrees with the normalization in
 [Carneiro et al., Lemma 9, equation (3.1)](https://arxiv.org/html/2404.08380v2#S3).
-This source guides the target statement; it is not an imported Lean axiom.
+The Lean proof derives the identity from the project’s unconditional pointwise formula.
 
 ## Verification
 
@@ -154,7 +162,7 @@ python3 frontier/zero-obstruction/verify.py
 ```
 
 The script builds the focused frontier target, checks the root import,
-replays all 20 frontier modules with `leanchecker` against compiled imports, audits
+replays all 23 frontier modules with `leanchecker` against compiled imports, audits
 the printed axiom dependencies, runs the seven integer arithmetic tests,
 and reproduces all four rows. It records source hashes, commands, results
 and logs in `verification/`. This does not rebuild the old class-group search
