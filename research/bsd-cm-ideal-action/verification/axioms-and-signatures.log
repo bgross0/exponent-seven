@@ -1,0 +1,970 @@
+'Exp7.K71CMInvariant.curve_variableChange_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.curve_j_eq_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.curve_j_eq_of_classGroup_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.latticeJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.latticeJ_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ_arithmeticEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ_mk_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ_mul_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.latticeJ_normTwo_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.levelJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.levelJ_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.classJ_levelClass_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.levelJ_eq_classJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.ideal_power_j_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CMInvariant.levelJ_positive_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.sourceTorusEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.sourceTorusEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.torusMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.torusMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.torusMap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.torusMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.torusMap_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_pointEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_complexRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71CurveStep.curveMap_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.omegaComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.omegaComplex_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.omegaComplex_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.omegaComplex_im_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.omegaComplex_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.embedding_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.embedding_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.embedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.fieldEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.fieldEmbedding_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.fieldEmbedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderEmbedding_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderEmbedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.period_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderPeriods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealPeriods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.mem_orderLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderLattice_eq_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderLattice_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderLattice_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.mem_idealLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealLattice_eq_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealLattice_le_orderLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealLattice_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealLattice_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderEquivLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealEquivLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.latticeHomothetyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.latticeHomothetyEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.G_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.g₂_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.g₃_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.weierstrassP_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.derivWeierstrassP_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_variableChange_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.j_eq_of_homothety_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.lattice_map_eq_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.j_eq_of_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.unitSubmodule_div_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.multiplier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.multiplierRing' depends on axioms: [propext, Quot.sound]
+'Exp7.CMIdealAction.multiplierRing_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.integralIdeal_mul_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.integralIdeal_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.ideal_action_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.invertible_quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.HomothetyClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.latticeClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.classGroupEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.latticeClass_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.classGroupEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.classGroup_mk_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.classGroup_mk_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.action_simply_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.embedding_image_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.embedding_homothety_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.classGroup_eq_iff_embedded_homothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.invertible_submodule_step_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.normTwo_quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CMIdealAction.normTwo_submodule_step_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.periods_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.curve_isElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.curve_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.periodTorusEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.periodTorusEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.parametrization_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.pointEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.pointEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.pointEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.pointEquiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.pointEquiv_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealCurve.curve_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.complexHomothety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.LatticeClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.classOf_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticClass_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticClass_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticEquiv_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.multiplyIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.multiplyIdeal_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticEquiv_multiplyIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.arithmeticEquiv_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.act_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.act_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.act_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.act_simply_transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwoUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.coe_normTwoUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwoUnit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwoUnit_mul_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwo_action_orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.levelUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.levelUnit_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.levelUnit_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.orbitCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.orbitCoordinates_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.latticeClasses_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.powers_homothetic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwo_orbit_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.orbit_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.normTwo_neighbors_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.stepIdeal_levelPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.orbitStep_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.fivePrimaryLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.fivePrimaryLabel_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.fivePrimaryLabel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.fivePrimaryLabel_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.fivePrimaryLabel_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71IdealOrbit.conductor25_latticeClasses_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.fieldEmbedding_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.fieldLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.fieldLinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.mem_idealLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.coe_idealLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealEmbedding_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealEmbedding_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealEmbedding_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealEquivLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealLattice_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealLattice_span_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.idealLattice_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.unitIdealLattice_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.multiplier_mem_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.multiplier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.multiplierRing_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Lattice.classGroup_eq_iff_homothetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_a₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_a₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_a₃' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_a₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_a₆' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_isElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_c₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_c₆' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_eq_of_lattice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.weierstrassP_eq_of_lattice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.derivWeierstrassP_eq_of_lattice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_equation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.equation_weierstrass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.curve_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_of_notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_surjective_of_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_surjective_of_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.LatticePeriods.integerBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.LatticePeriods.realBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.LatticePeriods.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.LatticePeriods.periods_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mk_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mk_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.continuous_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.t2Space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.compactSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.map_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.map_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.continuous_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.map_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.map_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelProjection_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelProjection_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernelEquiv_apply_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.equivOfLinearEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.equivOfLinearEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.homothetyEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.homothetyEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelProjection_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelProjection_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedKernelEquiv_apply_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.embeddedMap_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mappedKernelProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mappedKernelProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mappedKernelProjection_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mappedKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.Torus.mappedMap_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderTorus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealTorus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelEquivZModTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoMap_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelPoint_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelPoint_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.normTwoKernelPoint_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderTorus_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealTorus_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.orderTorus_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Complex.idealTorus_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.ofIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.stepIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.stepIdeal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.stepLattice_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.normTwoStepMap_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.stepIdeal_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.ofUnitIdeal_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.ofStepIdeal_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.K71Torus.ofIdeal_hausdorff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.derivative_order_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.second_deriv_weierstrass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.order_eq_top_of_second_order_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.sub_mem_lattice_of_weierstrass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.point_eq_point_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.torusPoint_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.pointEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.pointEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.pointEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.pointEquiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.pointEquiv_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.reciprocal_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.reciprocal_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.analyticAt_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.exists_weierstrassP_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.shifted_order_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.cubic_root_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.CM.PeriodCurve.discriminant_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CMInvariant.curve_variableChange_of_homothety (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) (a : ℂˣ)
+  (h : ↑a • ↑(Exp7.K71Lattice.idealLattice f ↑U) = ↑(Exp7.K71Lattice.idealLattice f ↑V)) :
+  Exp7.K71IdealCurve.curve f V = { u := a, r := 0, s := 0, t := 0 } • Exp7.K71IdealCurve.curve f U
+Exp7.K71CMInvariant.curve_j_eq_of_homothety (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) (a : ℂˣ)
+  (h : ↑a • ↑(Exp7.K71Lattice.idealLattice f ↑U) = ↑(Exp7.K71Lattice.idealLattice f ↑V)) :
+  (Exp7.K71IdealCurve.curve f U).j = (Exp7.K71IdealCurve.curve f V).j
+Exp7.K71CMInvariant.curve_j_eq_of_classGroup_eq (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ)
+  (h : (ClassGroup.mk Exp7.K71CMInvariant.K✝) U = (ClassGroup.mk Exp7.K71CMInvariant.K✝) V) :
+  (Exp7.K71IdealCurve.curve f U).j = (Exp7.K71IdealCurve.curve f V).j
+Exp7.K71CMInvariant.latticeJ (f : ℕ) [NeZero f] : Exp7.K71IdealOrbit.LatticeClasses f → ℂ
+Exp7.K71CMInvariant.latticeJ_classOf (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) :
+  Exp7.K71CMInvariant.latticeJ f (Exp7.K71IdealOrbit.classOf f U) = (Exp7.K71IdealCurve.curve f U).j
+Exp7.K71CMInvariant.classJ (f : ℕ) [NeZero f] : ClassGroup ↥(Exp7.K71Order.order f) → ℂ
+Exp7.K71CMInvariant.classJ_mk (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) :
+  Exp7.K71CMInvariant.classJ f ((ClassGroup.mk Exp7.K71CMInvariant.K✝) U) = (Exp7.K71IdealCurve.curve f U).j
+Exp7.K71CMInvariant.classJ_arithmeticEquiv (f : ℕ) [NeZero f] (x : Exp7.K71IdealOrbit.LatticeClasses f) :
+  Exp7.K71CMInvariant.classJ f ((Exp7.K71IdealOrbit.arithmeticEquiv f) x) = Exp7.K71CMInvariant.latticeJ f x
+Exp7.K71CMInvariant.classJ_mk_formula (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) :
+  Exp7.K71CMInvariant.classJ f ((ClassGroup.mk Exp7.K71CMInvariant.K✝) U) =
+    1728 * (Exp7.K71IdealCurve.periods f U).g₂ ^ 3 /
+      ((Exp7.K71IdealCurve.periods f U).g₂ ^ 3 - 27 * (Exp7.K71IdealCurve.periods f U).g₃ ^ 2)
+Exp7.K71CMInvariant.classJ_mul_mk (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) :
+  Exp7.K71CMInvariant.classJ f ((ClassGroup.mk Exp7.K71CMInvariant.K✝) U * (ClassGroup.mk Exp7.K71CMInvariant.K✝) V) =
+    (Exp7.K71IdealCurve.curve f (U * V)).j
+Exp7.K71CMInvariant.latticeJ_normTwo_action (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CMInvariant.K✝)ˣ) :
+  Exp7.K71CMInvariant.latticeJ f
+      (Exp7.K71IdealOrbit.act f (Exp7.K71ClassMap.twoClass f hf) (Exp7.K71IdealOrbit.classOf f U)) =
+    (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).j
+Exp7.K71CMInvariant.levelJ (n : ℕ) : ZMod (28 * 5 ^ n) → ℂ
+Exp7.K71CMInvariant.levelJ_intCast (n : ℕ) (i : ℤ) :
+  Exp7.K71CMInvariant.levelJ n ↑i = (Exp7.K71IdealCurve.curve (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)).j
+Exp7.K71CMInvariant.classJ_levelClass_zpow (n : ℕ) (i : ℤ) :
+  Exp7.K71CMInvariant.classJ (5 ^ (n + 1)) (Exp7.K71Transitions.levelClass (n + 1) ^ i) =
+    (Exp7.K71IdealCurve.curve (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)).j
+Exp7.K71CMInvariant.levelJ_eq_classJ (n : ℕ) (r : ZMod (28 * 5 ^ n)) :
+  Exp7.K71CMInvariant.levelJ n r =
+    Exp7.K71CMInvariant.classJ (5 ^ (n + 1)) ((Exp7.K71Boundary.normTwoCoordinates n) (Multiplicative.ofAdd r))
+Exp7.K71CMInvariant.ideal_power_j_periodic (n : ℕ) (i : ℤ) :
+  (Exp7.K71IdealCurve.curve (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ (i + ↑(28 * 5 ^ n)))).j =
+    (Exp7.K71IdealCurve.curve (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)).j
+Exp7.K71CMInvariant.levelJ_positive_step (n : ℕ) (i : ℤ) :
+  Exp7.K71CMInvariant.latticeJ (5 ^ (n + 1))
+      (Exp7.K71IdealOrbit.multiplyIdeal (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n)
+        ((Exp7.K71IdealOrbit.orbitCoordinates n) ↑i)) =
+    Exp7.K71CMInvariant.levelJ n ↑(i + 1)
+Exp7.K71CurveStep.sourceTorusEquiv (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Exp7.K71Torus.ofIdeal f ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U) ≃ₜ+
+    Exp7.K71Torus.ofIdeal f (Exp7.K71Torus.stepIdeal f ↑U)
+Exp7.K71CurveStep.sourceTorusEquiv_mk (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) (z : ℂ) :
+  (Exp7.K71CurveStep.sourceTorusEquiv f hf U)
+      ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U))) z) =
+    (Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f (Exp7.K71Torus.stepIdeal f ↑U))) z
+Exp7.K71CurveStep.torusMap (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Exp7.K71Torus.ofIdeal f ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U) →+ Exp7.K71Torus.ofIdeal f ↑U
+Exp7.K71CurveStep.torusMap_mk (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) (z : ℂ) :
+  (Exp7.K71CurveStep.torusMap f hf U)
+      ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U))) z) =
+    (Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑U)) z
+Exp7.K71CurveStep.torusMap_continuous (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Continuous ⇑(Exp7.K71CurveStep.torusMap f hf U)
+Exp7.K71CurveStep.torusMap_surjective (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Function.Surjective ⇑(Exp7.K71CurveStep.torusMap f hf U)
+Exp7.K71CurveStep.torusMap_fiber_card (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) : Nat.card ↑(⇑(Exp7.K71CurveStep.torusMap f hf U) ⁻¹' {z}) = 2
+Exp7.K71CurveStep.curveMap (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).toAffine.Point →
+    (Exp7.K71IdealCurve.curve f U).toAffine.Point
+Exp7.K71CurveStep.curveMap_pointEquiv (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U)) :
+  Exp7.K71CurveStep.curveMap f hf U ((Exp7.K71IdealCurve.pointEquiv f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)) z) =
+    (Exp7.K71IdealCurve.pointEquiv f U) ((Exp7.K71CurveStep.torusMap f hf U) z)
+Exp7.K71CurveStep.curveMap_complexRepresentative (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) (z : ℂ) :
+  Exp7.K71CurveStep.curveMap f hf U
+      (Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)) z) =
+    Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f U) z
+Exp7.K71CurveStep.curveMap_surjective (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Function.Surjective (Exp7.K71CurveStep.curveMap f hf U)
+Exp7.K71CurveStep.curveMap_fiber_card (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ)
+  (P : (Exp7.K71IdealCurve.curve f U).toAffine.Point) : Nat.card ↑(Exp7.K71CurveStep.curveMap f hf U ⁻¹' {P}) = 2
+Exp7.K71CurveStep.curveMap_zero (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) :
+  Exp7.K71CurveStep.curveMap f hf U 0 = 0
+Exp7.K71CurveStep.curveMap_neg (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ)
+  (P : (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).toAffine.Point) :
+  Exp7.K71CurveStep.curveMap f hf U (-P) = -Exp7.K71CurveStep.curveMap f hf U P
+Exp7.K71Complex.omegaComplex : ℂ
+Exp7.K71Complex.omegaComplex_re : Exp7.K71Complex.omegaComplex.re = 1 / 2
+Exp7.K71Complex.omegaComplex_im : Exp7.K71Complex.omegaComplex.im = √71 / 2
+Exp7.K71Complex.omegaComplex_im_pos : 0 < Exp7.K71Complex.omegaComplex.im
+Exp7.K71Complex.omegaComplex_relation : Exp7.K71Complex.omegaComplex ^ 2 = Exp7.K71Complex.omegaComplex - 18
+Exp7.K71Complex.embedding : Exp7.OK 71 →ₐ[ℤ] ℂ
+Exp7.K71Complex.embedding_omega : Exp7.K71Complex.embedding QuadraticAlgebra.omega = Exp7.K71Complex.omegaComplex
+Exp7.K71Complex.embedding_apply (z : Exp7.OK 71) :
+  Exp7.K71Complex.embedding z = ↑z.re + ↑z.im * Exp7.K71Complex.omegaComplex
+Exp7.K71Complex.embedding_injective : Function.Injective ⇑Exp7.K71Complex.embedding
+Exp7.K71Complex.fieldEmbedding : FractionRing (Exp7.OK 71) →+* ℂ
+Exp7.K71Complex.fieldEmbedding_algebraMap (z : Exp7.OK 71) :
+  Exp7.K71Complex.fieldEmbedding ((algebraMap (Exp7.OK 71) (FractionRing (Exp7.OK 71))) z) = Exp7.K71Complex.embedding z
+Exp7.K71Complex.fieldEmbedding_injective : Function.Injective ⇑Exp7.K71Complex.fieldEmbedding
+Exp7.K71Complex.orderEmbedding (f : ℕ) : ↥(Exp7.K71Order.order f) →ₐ[ℤ] ℂ
+Exp7.K71Complex.orderEmbedding_apply (f : ℕ) (z : ↥(Exp7.K71Order.order f)) :
+  (Exp7.K71Complex.orderEmbedding f) z = Exp7.K71Complex.embedding ↑z
+Exp7.K71Complex.orderEmbedding_injective (f : ℕ) : Function.Injective ⇑(Exp7.K71Complex.orderEmbedding f)
+Exp7.K71Complex.period_independent {f : ℕ} (hf : f ≠ 0) {a : ℝ} (ha : a ≠ 0) :
+  LinearIndependent ℝ ![↑a, ↑f * Exp7.K71Complex.omegaComplex]
+Exp7.K71Complex.orderPeriods (f : ℕ) (hf : f ≠ 0) : PeriodPair
+Exp7.K71Complex.idealPeriods (f : ℕ) (hf : f ≠ 0) : PeriodPair
+Exp7.K71Complex.orderLattice (f : ℕ) : Submodule ℤ ℂ
+Exp7.K71Complex.mem_orderLattice (f : ℕ) (z : ℂ) :
+  z ∈ Exp7.K71Complex.orderLattice f ↔ ∃ a b, ↑a + ↑b * (↑f * Exp7.K71Complex.omegaComplex) = z
+Exp7.K71Complex.orderLattice_eq_periods (f : ℕ) (hf : f ≠ 0) :
+  Exp7.K71Complex.orderLattice f = (Exp7.K71Complex.orderPeriods f hf).lattice
+Exp7.K71Complex.orderLattice_discrete (f : ℕ) [NeZero f] : DiscreteTopology ↥(Exp7.K71Complex.orderLattice f)
+Exp7.K71Complex.orderLattice_full (f : ℕ) [NeZero f] : IsZLattice ℝ (Exp7.K71Complex.orderLattice f)
+Exp7.K71Complex.idealLattice (f : ℕ) : Submodule ℤ ℂ
+Exp7.K71Complex.mem_idealLattice (f : ℕ) (z : ℂ) :
+  z ∈ Exp7.K71Complex.idealLattice f ↔ ∃ a b, ↑a * 2 + ↑b * (↑f * Exp7.K71Complex.omegaComplex) = z
+Exp7.K71Complex.idealLattice_eq_periods (f : ℕ) (hf : f ≠ 0) :
+  Exp7.K71Complex.idealLattice f = (Exp7.K71Complex.idealPeriods f hf).lattice
+Exp7.K71Complex.idealLattice_le_orderLattice (f : ℕ) : Exp7.K71Complex.idealLattice f ≤ Exp7.K71Complex.orderLattice f
+Exp7.K71Complex.idealLattice_discrete (f : ℕ) [NeZero f] : DiscreteTopology ↥(Exp7.K71Complex.idealLattice f)
+Exp7.K71Complex.idealLattice_full (f : ℕ) [NeZero f] : IsZLattice ℝ (Exp7.K71Complex.idealLattice f)
+Exp7.K71Complex.orderEquivLattice (f : ℕ) : ↥(Exp7.K71Order.order f) ≃ₗ[ℤ] ↥(Exp7.K71Complex.orderLattice f)
+Exp7.K71Complex.idealEquivLattice (f : ℕ) : ↥(Exp7.K71ClassMap.idealTwo f) ≃ₗ[ℤ] ↥(Exp7.K71Complex.idealLattice f)
+Exp7.CM.PeriodCurve.latticeHomothetyEquiv (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) : ↥L.lattice ≃ₗ[ℤ] ↥M.lattice
+Exp7.CM.PeriodCurve.latticeHomothetyEquiv_apply (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) (z : ↥L.lattice) :
+  ↑((Exp7.CM.PeriodCurve.latticeHomothetyEquiv L M a h) z) = ↑a * ↑z
+Exp7.CM.PeriodCurve.G_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) (n : ℕ) : M.G n = (↑a ^ n)⁻¹ * L.G n
+Exp7.CM.PeriodCurve.g₂_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) : M.g₂ = (↑a ^ 4)⁻¹ * L.g₂
+Exp7.CM.PeriodCurve.g₃_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) : M.g₃ = (↑a ^ 6)⁻¹ * L.g₃
+Exp7.CM.PeriodCurve.weierstrassP_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) (z : ℂ) :
+  M.weierstrassP (↑a * z) = (↑a ^ 2)⁻¹ * L.weierstrassP z
+Exp7.CM.PeriodCurve.derivWeierstrassP_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) (z : ℂ) :
+  M.derivWeierstrassP (↑a * z) = (↑a ^ 3)⁻¹ * L.derivWeierstrassP z
+Exp7.CM.PeriodCurve.curve_variableChange_of_homothety (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) :
+  Exp7.CM.PeriodCurve.curve M = { u := a, r := 0, s := 0, t := 0 } • Exp7.CM.PeriodCurve.curve L
+Exp7.CM.PeriodCurve.j_eq_of_homothety_map (L M : PeriodPair) (a : ℂˣ)
+  (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice) :
+  (Exp7.CM.PeriodCurve.curve L).j = (Exp7.CM.PeriodCurve.curve M).j
+Exp7.CM.PeriodCurve.lattice_map_eq_of_homothety (L M : PeriodPair) (a : ℂˣ) (h : ↑a • ↑L.lattice = ↑M.lattice) :
+  Submodule.map (LinearMap.mulLeft ℤ ↑a) L.lattice = M.lattice
+Exp7.CM.PeriodCurve.j_eq_of_homothety (L M : PeriodPair) (a : ℂˣ) (h : ↑a • ↑L.lattice = ↑M.lattice) :
+  (Exp7.CM.PeriodCurve.curve L).j = (Exp7.CM.PeriodCurve.curve M).j
+Exp7.CMIdealAction.unitSubmodule_div_self.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K]
+  [Algebra R K] (I : (Submodule R K)ˣ) : ↑I / ↑I = 1
+Exp7.CMIdealAction.multiplier_iff.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K] [Algebra R K]
+  (I : (Submodule R K)ˣ) (x : K) : (∀ y ∈ ↑I, x * y ∈ ↑I) ↔ ∃ r, (algebraMap R K) r = x
+Exp7.CMIdealAction.multiplierRing.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K] [Algebra R K]
+  (I : Submodule R K) : Subring K
+Exp7.CMIdealAction.multiplierRing_eq_range.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K]
+  [Algebra R K] (I : (Submodule R K)ˣ) : Exp7.CMIdealAction.multiplierRing ↑I = (algebraMap R K).range
+Exp7.CMIdealAction.integralIdeal_mul_eq_smul.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K]
+  [Algebra R K] (J : Ideal R) (I : Submodule R K) : ↑↑J * I = J • I
+Exp7.CMIdealAction.integralIdeal_mul_le.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K] [Algebra R K]
+  (J : Ideal R) (I : Submodule R K) : ↑↑J * I ≤ I
+Exp7.CMIdealAction.ideal_action_internal.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K]
+  [Algebra R K] (J : Ideal R) (I : Submodule R K) : J • ⊤ = Submodule.comap I.subtype (↑↑J * I)
+Exp7.CMIdealAction.invertible_quotient_card.{u_1, u_2} {R : Type u_1} {M : Type u_2} [CommRing R] [AddCommGroup M]
+  [Module R M] [Module.Invertible R M] (J : Ideal R) [J.IsMaximal] : Nat.card (M ⧸ J • ⊤) = Nat.card (R ⧸ J)
+Exp7.CMIdealAction.HomothetyClasses.{u_1, u_2} (R : Type u_1) (K : Type u_2) [CommRing R] [Field K] [Algebra R K]
+  [IsFractionRing R K] : Type u_2
+Exp7.CMIdealAction.latticeClass.{u_1, u_2} (R : Type u_1) (K : Type u_2) [CommRing R] [Field K] [Algebra R K]
+  [IsFractionRing R K] (I : (FractionalIdeal (nonZeroDivisors R) K)ˣ) : Exp7.CMIdealAction.HomothetyClasses R K
+Exp7.CMIdealAction.classGroupEquiv.{u_1, u_2} (R : Type u_1) (K : Type u_2) [CommRing R] [IsDomain R] [Field K]
+  [Algebra R K] [IsFractionRing R K] : ClassGroup R ≃* Exp7.CMIdealAction.HomothetyClasses R K
+Exp7.CMIdealAction.latticeClass_eq_iff.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [Field K] [Algebra R K]
+  [IsFractionRing R K] (I J : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  Exp7.CMIdealAction.latticeClass R K I = Exp7.CMIdealAction.latticeClass R K J ↔ ∃ a, ↑a • ↑↑I = ↑↑J
+Exp7.CMIdealAction.classGroupEquiv_mk.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [IsDomain R] [Field K]
+  [Algebra R K] [IsFractionRing R K] (I : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (Exp7.CMIdealAction.classGroupEquiv R K) ((ClassGroup.mk K) I) = Exp7.CMIdealAction.latticeClass R K I
+Exp7.CMIdealAction.classGroup_mk_eq_iff.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [IsDomain R] [Field K]
+  [Algebra R K] [IsFractionRing R K] (I J : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (ClassGroup.mk K) I = (ClassGroup.mk K) J ↔ ∃ a, ↑a • ↑↑I = ↑↑J
+Exp7.CMIdealAction.classGroup_mk_smul.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [IsDomain R] [Field K]
+  [Algebra R K] [IsFractionRing R K] (I J : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (ClassGroup.mk K) I • Exp7.CMIdealAction.latticeClass R K J = Exp7.CMIdealAction.latticeClass R K (I * J)
+Exp7.CMIdealAction.action_simply_transitive.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [IsDomain R] [Field K]
+  [Algebra R K] [IsFractionRing R K] (x y : Exp7.CMIdealAction.HomothetyClasses R K) : ∃! c, c • x = y
+Exp7.CMIdealAction.embedding_image_smul.{u_1, u_2} {K : Type u_1} {L : Type u_2} [Field K] [Field L] (e : K →+* L)
+  (a : K) (S : Set K) : ⇑e '' (a • S) = e a • ⇑e '' S
+Exp7.CMIdealAction.embedding_homothety_iff.{u_1, u_2} {K : Type u_1} {L : Type u_2} [Field K] [Field L] (e : K →+* L)
+  (S T : Set K) (hS : ∃ b ∈ S, b ≠ 0) : (∃ z, ↑z • ⇑e '' S = ⇑e '' T) ↔ ∃ a, ↑a • S = T
+Exp7.CMIdealAction.classGroup_eq_iff_embedded_homothety.{u_1, u_2, u_3} {R : Type u_1} {K : Type u_2} {L : Type u_3}
+  [CommRing R] [IsDomain R] [Field K] [Field L] [Algebra R K] [IsFractionRing R K] (e : K →+* L)
+  (I J : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (ClassGroup.mk K) I = (ClassGroup.mk K) J ↔ ∃ z, ↑z • ⇑e '' ↑↑I = ⇑e '' ↑↑J
+Exp7.CMIdealAction.invertible_submodule_step_card.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [CommRing K]
+  [Algebra R K] [FaithfulSMul R K] (J : Ideal R) [J.IsMaximal] (I : (Submodule R K)ˣ) :
+  Nat.card (↥↑I ⧸ Submodule.comap (↑I).subtype (↑↑J * ↑I)) = Nat.card (R ⧸ J)
+Exp7.CMIdealAction.normTwo_quotient_card.{u_1} (f : ℕ) (M : Type u_1) [AddCommGroup M]
+  [Module (↥(Exp7.K71Order.order f)) M] [Module.Invertible (↥(Exp7.K71Order.order f)) M] :
+  Nat.card (M ⧸ Exp7.K71ClassMap.idealTwo f • ⊤) = 2
+Exp7.CMIdealAction.normTwo_submodule_step_card.{u_1} (f : ℕ) {K : Type u_1} [CommRing K]
+  [Algebra (↥(Exp7.K71Order.order f)) K] [FaithfulSMul (↥(Exp7.K71Order.order f)) K]
+  (I : (Submodule (↥(Exp7.K71Order.order f)) K)ˣ) :
+  Nat.card (↥↑I ⧸ Submodule.comap (↑I).subtype (↑↑(Exp7.K71ClassMap.idealTwo f) * ↑I)) = 2
+Exp7.K71IdealCurve.periods (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) : PeriodPair
+Exp7.K71IdealCurve.periods_lattice (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  (Exp7.K71IdealCurve.periods f U).lattice = Exp7.K71Lattice.idealLattice f ↑U
+Exp7.K71IdealCurve.curve (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) : WeierstrassCurve ℂ
+Exp7.K71IdealCurve.curve_isElliptic (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  (Exp7.K71IdealCurve.curve f U).IsElliptic
+Exp7.K71IdealCurve.curve_delta (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  (Exp7.K71IdealCurve.curve f U).Δ =
+    (Exp7.K71IdealCurve.periods f U).g₂ ^ 3 - 27 * (Exp7.K71IdealCurve.periods f U).g₃ ^ 2
+Exp7.K71IdealCurve.periodTorusEquiv (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Exp7.K71Torus.ofIdeal f ↑U ≃ₜ+ Exp7.CM.Torus (Exp7.K71IdealCurve.periods f U).lattice
+Exp7.K71IdealCurve.periodTorusEquiv_mk (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) (z : ℂ) :
+  (Exp7.K71IdealCurve.periodTorusEquiv f U) ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑U)) z) =
+    (Exp7.CM.Torus.mk (Exp7.K71IdealCurve.periods f U).lattice) z
+Exp7.K71IdealCurve.parametrization (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Exp7.K71Torus.ofIdeal f ↑U → (Exp7.K71IdealCurve.curve f U).toAffine.Point
+Exp7.K71IdealCurve.parametrization_mk (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) (z : ℂ) :
+  Exp7.K71IdealCurve.parametrization f U ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑U)) z) =
+    Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f U) z
+Exp7.K71IdealCurve.parametrization_zero (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Exp7.K71IdealCurve.parametrization f U 0 = 0
+Exp7.K71IdealCurve.parametrization_eq_zero (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) : Exp7.K71IdealCurve.parametrization f U z = 0 ↔ z = 0
+Exp7.K71IdealCurve.parametrization_neg (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) :
+  Exp7.K71IdealCurve.parametrization f U (-z) = -Exp7.K71IdealCurve.parametrization f U z
+Exp7.K71IdealCurve.parametrization_surjective (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Function.Surjective (Exp7.K71IdealCurve.parametrization f U)
+Exp7.K71IdealCurve.parametrization_injective (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Function.Injective (Exp7.K71IdealCurve.parametrization f U)
+Exp7.K71IdealCurve.pointEquiv (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  Exp7.K71Torus.ofIdeal f ↑U ≃ (Exp7.K71IdealCurve.curve f U).toAffine.Point
+Exp7.K71IdealCurve.pointEquiv_apply (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) : (Exp7.K71IdealCurve.pointEquiv f U) z = Exp7.K71IdealCurve.parametrization f U z
+Exp7.K71IdealCurve.pointEquiv_mk (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) (z : ℂ) :
+  (Exp7.K71IdealCurve.pointEquiv f U) ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f ↑U)) z) =
+    Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f U) z
+Exp7.K71IdealCurve.pointEquiv_zero (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  (Exp7.K71IdealCurve.pointEquiv f U) 0 = 0
+Exp7.K71IdealCurve.pointEquiv_neg (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) : (Exp7.K71IdealCurve.pointEquiv f U) (-z) = -(Exp7.K71IdealCurve.pointEquiv f U) z
+Exp7.K71IdealCurve.curve_j (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealCurve.K✝)ˣ) :
+  (Exp7.K71IdealCurve.curve f U).j =
+    1728 * (Exp7.K71IdealCurve.periods f U).g₂ ^ 3 /
+      ((Exp7.K71IdealCurve.periods f U).g₂ ^ 3 - 27 * (Exp7.K71IdealCurve.periods f U).g₃ ^ 2)
+Exp7.K71IdealOrbit.complexHomothety (f : ℕ) [NeZero f] :
+  Setoid (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ
+Exp7.K71IdealOrbit.LatticeClasses (f : ℕ) [NeZero f] : Type
+Exp7.K71IdealOrbit.classOf (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.LatticeClasses f
+Exp7.K71IdealOrbit.classOf_eq_iff (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.classOf f U = Exp7.K71IdealOrbit.classOf f V ↔
+    ∃ z, ↑z • ↑(Exp7.K71Lattice.idealLattice f ↑U) = ↑(Exp7.K71Lattice.idealLattice f ↑V)
+Exp7.K71IdealOrbit.arithmeticClass (f : ℕ) [NeZero f] :
+  Exp7.K71IdealOrbit.LatticeClasses f → ClassGroup ↥(Exp7.K71Order.order f)
+Exp7.K71IdealOrbit.arithmeticClass_classOf (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.arithmeticClass f (Exp7.K71IdealOrbit.classOf f U) = (ClassGroup.mk Exp7.K71IdealOrbit.K✝) U
+Exp7.K71IdealOrbit.arithmeticClass_bijective (f : ℕ) [NeZero f] :
+  Function.Bijective (Exp7.K71IdealOrbit.arithmeticClass f)
+Exp7.K71IdealOrbit.arithmeticEquiv (f : ℕ) [NeZero f] :
+  Exp7.K71IdealOrbit.LatticeClasses f ≃ ClassGroup ↥(Exp7.K71Order.order f)
+Exp7.K71IdealOrbit.arithmeticEquiv_classOf (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  (Exp7.K71IdealOrbit.arithmeticEquiv f) (Exp7.K71IdealOrbit.classOf f U) = (ClassGroup.mk Exp7.K71IdealOrbit.K✝) U
+Exp7.K71IdealOrbit.multiplyIdeal (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.LatticeClasses f → Exp7.K71IdealOrbit.LatticeClasses f
+Exp7.K71IdealOrbit.multiplyIdeal_classOf (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.multiplyIdeal f U (Exp7.K71IdealOrbit.classOf f V) = Exp7.K71IdealOrbit.classOf f (U * V)
+Exp7.K71IdealOrbit.arithmeticEquiv_multiplyIdeal (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ)
+  (x : Exp7.K71IdealOrbit.LatticeClasses f) :
+  (Exp7.K71IdealOrbit.arithmeticEquiv f) (Exp7.K71IdealOrbit.multiplyIdeal f U x) =
+    (ClassGroup.mk Exp7.K71IdealOrbit.K✝) U * (Exp7.K71IdealOrbit.arithmeticEquiv f) x
+Exp7.K71IdealOrbit.act (f : ℕ) [NeZero f] (c : ClassGroup ↥(Exp7.K71Order.order f))
+  (x : Exp7.K71IdealOrbit.LatticeClasses f) : Exp7.K71IdealOrbit.LatticeClasses f
+Exp7.K71IdealOrbit.arithmeticEquiv_act (f : ℕ) [NeZero f] (c : ClassGroup ↥(Exp7.K71Order.order f))
+  (x : Exp7.K71IdealOrbit.LatticeClasses f) :
+  (Exp7.K71IdealOrbit.arithmeticEquiv f) (Exp7.K71IdealOrbit.act f c x) = c * (Exp7.K71IdealOrbit.arithmeticEquiv f) x
+Exp7.K71IdealOrbit.act_classOf (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.act f ((ClassGroup.mk Exp7.K71IdealOrbit.K✝) U) (Exp7.K71IdealOrbit.classOf f V) =
+    Exp7.K71IdealOrbit.classOf f (U * V)
+Exp7.K71IdealOrbit.act_one (f : ℕ) [NeZero f] (x : Exp7.K71IdealOrbit.LatticeClasses f) :
+  Exp7.K71IdealOrbit.act f 1 x = x
+Exp7.K71IdealOrbit.act_mul (f : ℕ) [NeZero f] (c d : ClassGroup ↥(Exp7.K71Order.order f))
+  (x : Exp7.K71IdealOrbit.LatticeClasses f) :
+  Exp7.K71IdealOrbit.act f (c * d) x = Exp7.K71IdealOrbit.act f c (Exp7.K71IdealOrbit.act f d x)
+Exp7.K71IdealOrbit.act_simply_transitive (f : ℕ) [NeZero f] (x y : Exp7.K71IdealOrbit.LatticeClasses f) :
+  ∃! c, Exp7.K71IdealOrbit.act f c x = y
+Exp7.K71IdealOrbit.normTwoUnit (f : ℕ) [NeZero f] (hf : Odd f) :
+  (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ
+Exp7.K71IdealOrbit.coe_normTwoUnit (f : ℕ) [NeZero f] (hf : Odd f) :
+  ↑(Exp7.K71IdealOrbit.normTwoUnit f hf) = ↑(Exp7.K71ClassMap.idealTwo f)
+Exp7.K71IdealOrbit.normTwoUnit_class (f : ℕ) [NeZero f] (hf : Odd f) :
+  (ClassGroup.mk Exp7.K71IdealOrbit.K✝) (Exp7.K71IdealOrbit.normTwoUnit f hf) = Exp7.K71ClassMap.twoClass f hf
+Exp7.K71IdealOrbit.normTwoUnit_mul_val (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  ↑(Exp7.K71IdealOrbit.normTwoUnit f hf * U) = Exp7.K71Torus.stepIdeal f ↑U
+Exp7.K71IdealOrbit.normTwo_action_orientation (f : ℕ) [NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.act f (Exp7.K71ClassMap.twoClass f hf) (Exp7.K71IdealOrbit.classOf f U) =
+    Exp7.K71IdealOrbit.classOf f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)
+Exp7.K71IdealOrbit.levelUnit (n : ℕ) :
+  (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order (5 ^ (n + 1)))) Exp7.K71IdealOrbit.K✝)ˣ
+Exp7.K71IdealOrbit.levelUnit_class (n : ℕ) :
+  (ClassGroup.mk Exp7.K71IdealOrbit.K✝) (Exp7.K71IdealOrbit.levelUnit n) = Exp7.K71Transitions.levelClass (n + 1)
+Exp7.K71IdealOrbit.levelUnit_val (n : ℕ) :
+  ↑(Exp7.K71IdealOrbit.levelUnit n) = ↑(Exp7.K71ClassMap.idealTwo (5 ^ (n + 1)))
+Exp7.K71IdealOrbit.orbitCoordinates (n : ℕ) : ZMod (28 * 5 ^ n) ≃ Exp7.K71IdealOrbit.LatticeClasses (5 ^ (n + 1))
+Exp7.K71IdealOrbit.orbitCoordinates_intCast (n : ℕ) (i : ℤ) :
+  (Exp7.K71IdealOrbit.orbitCoordinates n) ↑i =
+    Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)
+Exp7.K71IdealOrbit.latticeClasses_card (n : ℕ) : Nat.card (Exp7.K71IdealOrbit.LatticeClasses (5 ^ (n + 1))) = 28 * 5 ^ n
+Exp7.K71IdealOrbit.powers_homothetic_iff (n : ℕ) (i j : ℤ) :
+  (∃ z,
+      ↑z • ↑(Exp7.K71Lattice.idealLattice (5 ^ (n + 1)) ↑(Exp7.K71IdealOrbit.levelUnit n ^ i)) =
+        ↑(Exp7.K71Lattice.idealLattice (5 ^ (n + 1)) ↑(Exp7.K71IdealOrbit.levelUnit n ^ j))) ↔
+    ↑i = ↑j
+Exp7.K71IdealOrbit.normTwo_orbit_surjective (n : ℕ) :
+  Function.Surjective fun i => Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)
+Exp7.K71IdealOrbit.orbit_step (n : ℕ) (i : ℤ) :
+  Exp7.K71IdealOrbit.multiplyIdeal (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n)
+      (Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)) =
+    Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ (i + 1))
+Exp7.K71IdealOrbit.normTwo_neighbors_distinct (n : ℕ)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order (5 ^ (n + 1)))) Exp7.K71IdealOrbit.K✝)ˣ) :
+  Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n * U) ≠
+    Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) ((Exp7.K71IdealOrbit.levelUnit n)⁻¹ * U)
+Exp7.K71IdealOrbit.stepIdeal_levelPower (n : ℕ) (i : ℤ) :
+  Exp7.K71Torus.stepIdeal (5 ^ (n + 1)) ↑(Exp7.K71IdealOrbit.levelUnit n ^ i) =
+    ↑(Exp7.K71IdealOrbit.levelUnit n ^ (i + 1))
+Exp7.K71IdealOrbit.orbitStep_fiber_card (n : ℕ) (i : ℤ)
+  (z : Exp7.K71Torus.ofIdeal (5 ^ (n + 1)) ↑(Exp7.K71IdealOrbit.levelUnit n ^ i)) :
+  Nat.card ↑(⇑(Exp7.K71Torus.normTwoStepMap (5 ^ (n + 1)) ↑(Exp7.K71IdealOrbit.levelUnit n ^ i)) ⁻¹' {z}) = 2
+Exp7.K71IdealOrbit.fivePrimaryLabel (n : ℕ) :
+  Exp7.K71IdealOrbit.LatticeClasses (5 ^ (n + 1)) → Multiplicative (ZMod (5 ^ n))
+Exp7.K71IdealOrbit.fivePrimaryLabel_power (n : ℕ) (i : ℤ) :
+  Exp7.K71IdealOrbit.fivePrimaryLabel n
+      (Exp7.K71IdealOrbit.classOf (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n ^ i)) =
+    Multiplicative.ofAdd ↑i
+Exp7.K71IdealOrbit.fivePrimaryLabel_step (n : ℕ) (x : Exp7.K71IdealOrbit.LatticeClasses (5 ^ (n + 1))) :
+  Exp7.K71IdealOrbit.fivePrimaryLabel n
+      (Exp7.K71IdealOrbit.multiplyIdeal (5 ^ (n + 1)) (Exp7.K71IdealOrbit.levelUnit n) x) =
+    Multiplicative.ofAdd 1 * Exp7.K71IdealOrbit.fivePrimaryLabel n x
+Exp7.K71IdealOrbit.fivePrimaryLabel_surjective (n : ℕ) : Function.Surjective (Exp7.K71IdealOrbit.fivePrimaryLabel n)
+Exp7.K71IdealOrbit.fivePrimaryLabel_fiber_card (n : ℕ) (r : Multiplicative (ZMod (5 ^ n))) :
+  Nat.card ↑(Exp7.K71IdealOrbit.fivePrimaryLabel n ⁻¹' {r}) = 28
+Exp7.K71IdealOrbit.conductor25_latticeClasses_card : Nat.card (Exp7.K71IdealOrbit.LatticeClasses 25) = 140
+Exp7.K71Lattice.fieldEmbedding_order (f : ℕ) (r : ↥(Exp7.K71Order.order f)) :
+  Exp7.K71Complex.fieldEmbedding ((algebraMap (↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) r) =
+    (Exp7.K71Complex.orderEmbedding f) r
+Exp7.K71Lattice.fieldLinear : Exp7.K71Lattice.K✝ →ₗ[ℤ] ℂ
+Exp7.K71Lattice.fieldLinear_apply (x : Exp7.K71Lattice.K✝) :
+  Exp7.K71Lattice.fieldLinear x = Exp7.K71Complex.fieldEmbedding x
+Exp7.K71Lattice.idealLattice (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) : Submodule ℤ ℂ
+Exp7.K71Lattice.mem_idealLattice (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) (z : ℂ) :
+  z ∈ Exp7.K71Lattice.idealLattice f I ↔ ∃ x ∈ I, Exp7.K71Complex.fieldEmbedding x = z
+Exp7.K71Lattice.coe_idealLattice (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) :
+  ↑(Exp7.K71Lattice.idealLattice f I) = ⇑Exp7.K71Complex.fieldEmbedding '' ↑I
+Exp7.K71Lattice.idealEmbedding (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) : ↥↑I →ₗ[ℤ] ℂ
+Exp7.K71Lattice.idealEmbedding_apply (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) (x : ↥I) :
+  (Exp7.K71Lattice.idealEmbedding f I) x = Exp7.K71Complex.fieldEmbedding ↑x
+Exp7.K71Lattice.idealEmbedding_injective (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) :
+  Function.Injective ⇑(Exp7.K71Lattice.idealEmbedding f I)
+Exp7.K71Lattice.idealEmbedding_range (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) :
+  (Exp7.K71Lattice.idealEmbedding f I).range = Exp7.K71Lattice.idealLattice f I
+Exp7.K71Lattice.idealEquivLattice (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) :
+  ↥↑I ≃ₗ[ℤ] ↥(Exp7.K71Lattice.idealLattice f I)
+Exp7.K71Lattice.idealLattice_discrete (f : ℕ) [NeZero f]
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) :
+  DiscreteTopology ↥(Exp7.K71Lattice.idealLattice f I)
+Exp7.K71Lattice.idealLattice_span_top (f : ℕ) [NeZero f]
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) (hI : I ≠ 0) :
+  Submodule.span ℝ ↑(Exp7.K71Lattice.idealLattice f I) = ⊤
+Exp7.K71Lattice.idealLattice_full (f : ℕ) [NeZero f]
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) (hI : I ≠ 0) :
+  IsZLattice ℝ (Exp7.K71Lattice.idealLattice f I)
+Exp7.K71Lattice.unitIdealLattice_full (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝)ˣ) :
+  IsZLattice ℝ (Exp7.K71Lattice.idealLattice f ↑U)
+Exp7.K71Lattice.multiplier_mem_field (f : ℕ) [NeZero f]
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝) (hI : I ≠ 0) (z : ℂ)
+  (hz : ∀ w ∈ Exp7.K71Lattice.idealLattice f I, z * w ∈ Exp7.K71Lattice.idealLattice f I) :
+  ∃ a, Exp7.K71Complex.fieldEmbedding a = z
+Exp7.K71Lattice.multiplier_iff (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝)ˣ) (z : ℂ) :
+  (∀ w ∈ Exp7.K71Lattice.idealLattice f ↑U, z * w ∈ Exp7.K71Lattice.idealLattice f ↑U) ↔
+    ∃ r, (Exp7.K71Complex.orderEmbedding f) r = z
+Exp7.K71Lattice.multiplierRing_eq_range (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝)ˣ) :
+  Exp7.CMIdealAction.multiplierRing (Exp7.K71Lattice.idealLattice f ↑U) = (Exp7.K71Complex.orderEmbedding f).range
+Exp7.K71Lattice.classGroup_eq_iff_homothetic (f : ℕ) [NeZero f]
+  (U V : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Lattice.K✝)ˣ) :
+  (ClassGroup.mk Exp7.K71Lattice.K✝) U = (ClassGroup.mk Exp7.K71Lattice.K✝) V ↔
+    ∃ z, ↑z • ↑(Exp7.K71Lattice.idealLattice f ↑U) = ↑(Exp7.K71Lattice.idealLattice f ↑V)
+Exp7.CM.PeriodCurve.curve (L : PeriodPair) : WeierstrassCurve ℂ
+Exp7.CM.PeriodCurve.curve_a₁ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).a₁ = 0
+Exp7.CM.PeriodCurve.curve_a₂ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).a₂ = 0
+Exp7.CM.PeriodCurve.curve_a₃ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).a₃ = 0
+Exp7.CM.PeriodCurve.curve_a₄ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).a₄ = -L.g₂ / 4
+Exp7.CM.PeriodCurve.curve_a₆ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).a₆ = -L.g₃ / 4
+Exp7.CM.PeriodCurve.curve_delta (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).Δ = L.g₂ ^ 3 - 27 * L.g₃ ^ 2
+Exp7.CM.PeriodCurve.curve_isElliptic (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).IsElliptic
+Exp7.CM.PeriodCurve.curve_c₄ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).c₄ = 12 * L.g₂
+Exp7.CM.PeriodCurve.curve_c₆ (L : PeriodPair) : (Exp7.CM.PeriodCurve.curve L).c₆ = 216 * L.g₃
+Exp7.CM.PeriodCurve.curve_eq_of_lattice_eq (L : PeriodPair) {M : PeriodPair} (h : L.lattice = M.lattice) :
+  Exp7.CM.PeriodCurve.curve L = Exp7.CM.PeriodCurve.curve M
+Exp7.CM.PeriodCurve.weierstrassP_eq_of_lattice_eq (L : PeriodPair) {M : PeriodPair} (h : L.lattice = M.lattice) :
+  L.weierstrassP = M.weierstrassP
+Exp7.CM.PeriodCurve.derivWeierstrassP_eq_of_lattice_eq (L : PeriodPair) {M : PeriodPair} (h : L.lattice = M.lattice) :
+  L.derivWeierstrassP = M.derivWeierstrassP
+Exp7.CM.PeriodCurve.curve_equation_iff (L : PeriodPair) (x y : ℂ) :
+  (Exp7.CM.PeriodCurve.curve L).toAffine.Equation x y ↔ y ^ 2 = x ^ 3 - L.g₂ / 4 * x - L.g₃ / 4
+Exp7.CM.PeriodCurve.equation_weierstrass (L : PeriodPair) (z : ℂ) (hz : z ∉ L.lattice) :
+  (Exp7.CM.PeriodCurve.curve L).toAffine.Equation (L.weierstrassP z) (L.derivWeierstrassP z / 2)
+Exp7.CM.PeriodCurve.curve_j (L : PeriodPair) :
+  (Exp7.CM.PeriodCurve.curve L).j = 1728 * L.g₂ ^ 3 / (L.g₂ ^ 3 - 27 * L.g₃ ^ 2)
+Exp7.CM.PeriodCurve.point (L : PeriodPair) (z : ℂ) : (Exp7.CM.PeriodCurve.curve L).toAffine.Point
+Exp7.CM.PeriodCurve.point_of_mem (L : PeriodPair) (z : ℂ) (hz : z ∈ L.lattice) : Exp7.CM.PeriodCurve.point L z = 0
+Exp7.CM.PeriodCurve.point_of_notMem (L : PeriodPair) (z : ℂ) (hz : z ∉ L.lattice) :
+  Exp7.CM.PeriodCurve.point L z = WeierstrassCurve.Affine.Point.mk ⋯
+Exp7.CM.PeriodCurve.point_zero (L : PeriodPair) : Exp7.CM.PeriodCurve.point L 0 = 0
+Exp7.CM.PeriodCurve.point_eq_zero (L : PeriodPair) (z : ℂ) : Exp7.CM.PeriodCurve.point L z = 0 ↔ z ∈ L.lattice
+Exp7.CM.PeriodCurve.point_periodic (L : PeriodPair) (z : ℂ) (w : ↥L.lattice) :
+  Exp7.CM.PeriodCurve.point L (z + ↑w) = Exp7.CM.PeriodCurve.point L z
+Exp7.CM.PeriodCurve.point_neg (L : PeriodPair) (z : ℂ) :
+  Exp7.CM.PeriodCurve.point L (-z) = -Exp7.CM.PeriodCurve.point L z
+Exp7.CM.PeriodCurve.point_surjective_of_exists (L : PeriodPair)
+  (hsurj : ∀ (x : ℂ), ∃ z ∉ L.lattice, L.weierstrassP z = x) : Function.Surjective (Exp7.CM.PeriodCurve.point L)
+Exp7.CM.PeriodCurve.point_surjective (L : PeriodPair) : Function.Surjective (Exp7.CM.PeriodCurve.point L)
+Exp7.CM.PeriodCurve.torusPoint (L : PeriodPair) : Exp7.CM.Torus L.lattice → (Exp7.CM.PeriodCurve.curve L).toAffine.Point
+Exp7.CM.PeriodCurve.torusPoint_mk (L : PeriodPair) (z : ℂ) :
+  Exp7.CM.PeriodCurve.torusPoint L ((Exp7.CM.Torus.mk L.lattice) z) = Exp7.CM.PeriodCurve.point L z
+Exp7.CM.PeriodCurve.torusPoint_zero (L : PeriodPair) : Exp7.CM.PeriodCurve.torusPoint L 0 = 0
+Exp7.CM.PeriodCurve.torusPoint_eq_zero (L : PeriodPair) (z : Exp7.CM.Torus L.lattice) :
+  Exp7.CM.PeriodCurve.torusPoint L z = 0 ↔ z = 0
+Exp7.CM.PeriodCurve.torusPoint_neg (L : PeriodPair) (z : Exp7.CM.Torus L.lattice) :
+  Exp7.CM.PeriodCurve.torusPoint L (-z) = -Exp7.CM.PeriodCurve.torusPoint L z
+Exp7.CM.PeriodCurve.torusPoint_surjective_of_exists (L : PeriodPair)
+  (hsurj : ∀ (x : ℂ), ∃ z ∉ L.lattice, L.weierstrassP z = x) : Function.Surjective (Exp7.CM.PeriodCurve.torusPoint L)
+Exp7.CM.PeriodCurve.torusPoint_surjective (L : PeriodPair) : Function.Surjective (Exp7.CM.PeriodCurve.torusPoint L)
+Exp7.CM.LatticePeriods.integerBasis (Λ : Submodule ℤ ℂ) [DiscreteTopology ↥Λ] [IsZLattice ℝ Λ] :
+  Module.Basis (Fin 2) ℤ ↥Λ
+Exp7.CM.LatticePeriods.realBasis (Λ : Submodule ℤ ℂ) [DiscreteTopology ↥Λ] [IsZLattice ℝ Λ] : Module.Basis (Fin 2) ℝ ℂ
+Exp7.CM.LatticePeriods.periods (Λ : Submodule ℤ ℂ) [DiscreteTopology ↥Λ] [IsZLattice ℝ Λ] : PeriodPair
+Exp7.CM.LatticePeriods.periods_lattice (Λ : Submodule ℤ ℂ) [DiscreteTopology ↥Λ] [IsZLattice ℝ Λ] :
+  (Exp7.CM.LatticePeriods.periods Λ).lattice = Λ
+Exp7.CM.Torus (L : Submodule ℤ ℂ) : Type
+Exp7.CM.Torus.mk (L : Submodule ℤ ℂ) : ℂ →+ Exp7.CM.Torus L
+Exp7.CM.Torus.mk_surjective (L : Submodule ℤ ℂ) : Function.Surjective ⇑(Exp7.CM.Torus.mk L)
+Exp7.CM.Torus.mk_eq_zero (L : Submodule ℤ ℂ) (z : ℂ) : (Exp7.CM.Torus.mk L) z = 0 ↔ z ∈ L
+Exp7.CM.Torus.continuous_mk (L : Submodule ℤ ℂ) : Continuous ⇑(Exp7.CM.Torus.mk L)
+Exp7.CM.Torus.t2Space (L : Submodule ℤ ℂ) [DiscreteTopology ↥L] : T2Space (Exp7.CM.Torus L)
+Exp7.CM.Torus.compactSpace (L : Submodule ℤ ℂ) [DiscreteTopology ↥L] [IsZLattice ℝ L] : CompactSpace (Exp7.CM.Torus L)
+Exp7.CM.Torus.map {L L' : Submodule ℤ ℂ} (h : L' ≤ L) : Exp7.CM.Torus L' →+ Exp7.CM.Torus L
+Exp7.CM.Torus.map_mk {L L' : Submodule ℤ ℂ} (h : L' ≤ L) (z : ℂ) :
+  (Exp7.CM.Torus.map h) ((Exp7.CM.Torus.mk L') z) = (Exp7.CM.Torus.mk L) z
+Exp7.CM.Torus.map_surjective {L L' : Submodule ℤ ℂ} (h : L' ≤ L) : Function.Surjective ⇑(Exp7.CM.Torus.map h)
+Exp7.CM.Torus.continuous_map {L L' : Submodule ℤ ℂ} (h : L' ≤ L) : Continuous ⇑(Exp7.CM.Torus.map h)
+Exp7.CM.Torus.map_self {L : Submodule ℤ ℂ} (z : Exp7.CM.Torus L) : (Exp7.CM.Torus.map ⋯) z = z
+Exp7.CM.Torus.map_comp {L L' L'' : Submodule ℤ ℂ} (h : L' ≤ L) (h' : L'' ≤ L') :
+  (Exp7.CM.Torus.map h).comp (Exp7.CM.Torus.map h') = Exp7.CM.Torus.map ⋯
+Exp7.CM.Torus.kernelProjection {L L' : Submodule ℤ ℂ} (h : L' ≤ L) : ↥L →+ ↥(Exp7.CM.Torus.map h).ker
+Exp7.CM.Torus.kernelProjection_val {L L' : Submodule ℤ ℂ} (h : L' ≤ L) (z : ↥L) :
+  ↑((Exp7.CM.Torus.kernelProjection h) z) = (Exp7.CM.Torus.mk L') ↑z
+Exp7.CM.Torus.kernelProjection_surjective {L L' : Submodule ℤ ℂ} (h : L' ≤ L) :
+  Function.Surjective ⇑(Exp7.CM.Torus.kernelProjection h)
+Exp7.CM.Torus.kernelProjection_ker {L L' : Submodule ℤ ℂ} (h : L' ≤ L) :
+  (Exp7.CM.Torus.kernelProjection h).ker = (Submodule.comap L.subtype L').toAddSubgroup
+Exp7.CM.Torus.kernelEquiv {L L' : Submodule ℤ ℂ} (h : L' ≤ L) :
+  ↥L ⧸ Submodule.comap L.subtype L' ≃+ ↥(Exp7.CM.Torus.map h).ker
+Exp7.CM.Torus.kernelEquiv_apply_mk {L L' : Submodule ℤ ℂ} (h : L' ≤ L) (z : ↥L) :
+  (Exp7.CM.Torus.kernelEquiv h) (Submodule.Quotient.mk z) = (Exp7.CM.Torus.kernelProjection h) z
+Exp7.CM.Torus.kernel_card {L L' : Submodule ℤ ℂ} (h : L' ≤ L) :
+  Nat.card ↥(Exp7.CM.Torus.map h).ker = Nat.card (↥L ⧸ Submodule.comap L.subtype L')
+Exp7.CM.Torus.equivOfLinearEquiv {L L' : Submodule ℤ ℂ} (e : ℂ ≃ₗ[ℤ] ℂ) (he : Continuous ⇑e) (he' : Continuous ⇑e.symm)
+  (h : Submodule.map (↑e) L = L') : Exp7.CM.Torus L ≃ₜ+ Exp7.CM.Torus L'
+Exp7.CM.Torus.equivOfLinearEquiv_mk {L L' : Submodule ℤ ℂ} (e : ℂ ≃ₗ[ℤ] ℂ) (he : Continuous ⇑e)
+  (he' : Continuous ⇑e.symm) (h : Submodule.map (↑e) L = L') (z : ℂ) :
+  (Exp7.CM.Torus.equivOfLinearEquiv e he he' h) ((Exp7.CM.Torus.mk L) z) = (Exp7.CM.Torus.mk L') (e z)
+Exp7.CM.Torus.homothetyEquiv {L L' : Submodule ℤ ℂ} (a : ℂˣ) (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L = L') :
+  Exp7.CM.Torus L ≃ₜ+ Exp7.CM.Torus L'
+Exp7.CM.Torus.homothetyEquiv_mk {L L' : Submodule ℤ ℂ} (a : ℂˣ) (h : Submodule.map (LinearMap.mulLeft ℤ ↑a) L = L')
+  (z : ℂ) : (Exp7.CM.Torus.homothetyEquiv a h) ((Exp7.CM.Torus.mk L) z) = (Exp7.CM.Torus.mk L') (↑a * z)
+Exp7.CM.Torus.embeddedMap.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ) (J : Submodule ℤ M) :
+  Exp7.CM.Torus (Submodule.map e J) →+ Exp7.CM.Torus e.range
+Exp7.CM.Torus.embeddedMap_mk.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ) (J : Submodule ℤ M)
+  (z : ℂ) : (Exp7.CM.Torus.embeddedMap e J) ((Exp7.CM.Torus.mk (Submodule.map e J)) z) = (Exp7.CM.Torus.mk e.range) z
+Exp7.CM.Torus.embeddedKernelProjection.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (J : Submodule ℤ M) : M →+ ↥(Exp7.CM.Torus.embeddedMap e J).ker
+Exp7.CM.Torus.embeddedKernelProjection_val.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (J : Submodule ℤ M) (z : M) :
+  ↑((Exp7.CM.Torus.embeddedKernelProjection e J) z) = (Exp7.CM.Torus.mk (Submodule.map e J)) (e z)
+Exp7.CM.Torus.embeddedKernelProjection_surjective.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (J : Submodule ℤ M) : Function.Surjective ⇑(Exp7.CM.Torus.embeddedKernelProjection e J)
+Exp7.CM.Torus.embeddedKernelProjection_ker.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) (J : Submodule ℤ M) : (Exp7.CM.Torus.embeddedKernelProjection e J).ker = J.toAddSubgroup
+Exp7.CM.Torus.embeddedKernelEquiv.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) (J : Submodule ℤ M) : M ⧸ J ≃+ ↥(Exp7.CM.Torus.embeddedMap e J).ker
+Exp7.CM.Torus.embeddedKernelEquiv_apply_mk.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) (J : Submodule ℤ M) (z : M) :
+  (Exp7.CM.Torus.embeddedKernelEquiv e he J) (Submodule.Quotient.mk z) = (Exp7.CM.Torus.embeddedKernelProjection e J) z
+Exp7.CM.Torus.embeddedMap_kernel_card.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) (J : Submodule ℤ M) : Nat.card ↥(Exp7.CM.Torus.embeddedMap e J).ker = Nat.card (M ⧸ J)
+Exp7.CM.Torus.mappedKernelProjection.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  {P Q : Submodule ℤ M} (h : P ≤ Q) : ↥Q →+ ↥(Exp7.CM.Torus.map ⋯).ker
+Exp7.CM.Torus.mappedKernelProjection_surjective.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  {P Q : Submodule ℤ M} (h : P ≤ Q) : Function.Surjective ⇑(Exp7.CM.Torus.mappedKernelProjection e h)
+Exp7.CM.Torus.mappedKernelProjection_ker.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) {P Q : Submodule ℤ M} (h : P ≤ Q) :
+  (Exp7.CM.Torus.mappedKernelProjection e h).ker = AddSubgroup.comap Q.toAddSubgroup.subtype P.toAddSubgroup
+Exp7.CM.Torus.mappedKernelEquiv.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) {P Q : Submodule ℤ M} (h : P ≤ Q) :
+  ↥Q ⧸ AddSubgroup.comap Q.toAddSubgroup.subtype P.toAddSubgroup ≃+ ↥(Exp7.CM.Torus.map ⋯).ker
+Exp7.CM.Torus.mappedMap_kernel_card.{u_1} {M : Type u_1} [AddCommGroup M] [Module ℤ M] (e : M →ₗ[ℤ] ℂ)
+  (he : Function.Injective ⇑e) {P Q : Submodule ℤ M} (h : P ≤ Q) :
+  Nat.card ↥(Exp7.CM.Torus.map ⋯).ker = Nat.card (↥Q ⧸ AddSubgroup.comap Q.toAddSubgroup.subtype P.toAddSubgroup)
+Exp7.K71Complex.orderTorus (f : ℕ) : Type
+Exp7.K71Complex.idealTorus (f : ℕ) : Type
+Exp7.K71Complex.normTwoMap (f : ℕ) : Exp7.K71Complex.idealTorus f →+ Exp7.K71Complex.orderTorus f
+Exp7.K71Complex.normTwoMap_mk (f : ℕ) (z : ℂ) :
+  (Exp7.K71Complex.normTwoMap f) ((Exp7.CM.Torus.mk (Exp7.K71Complex.idealLattice f)) z) =
+    (Exp7.CM.Torus.mk (Exp7.K71Complex.orderLattice f)) z
+Exp7.K71Complex.normTwoMap_surjective (f : ℕ) : Function.Surjective ⇑(Exp7.K71Complex.normTwoMap f)
+Exp7.K71Complex.normTwoMap_continuous (f : ℕ) : Continuous ⇑(Exp7.K71Complex.normTwoMap f)
+Exp7.K71Complex.normTwoKernelEquiv (f : ℕ) :
+  ↥(Exp7.K71Order.order f) ⧸ Exp7.K71ClassMap.idealTwo f ≃+ ↥(Exp7.K71Complex.normTwoMap f).ker
+Exp7.K71Complex.normTwoKernelEquivZModTwo (f : ℕ) : ↥(Exp7.K71Complex.normTwoMap f).ker ≃+ ZMod 2
+Exp7.K71Complex.normTwoMap_kernel_card (f : ℕ) : Nat.card ↥(Exp7.K71Complex.normTwoMap f).ker = 2
+Exp7.K71Complex.normTwoMap_fiber_card (f : ℕ) (z : Exp7.K71Complex.orderTorus f) :
+  Nat.card ↑(⇑(Exp7.K71Complex.normTwoMap f) ⁻¹' {z}) = 2
+Exp7.K71Complex.normTwoKernelPoint (f : ℕ) : ↥(Exp7.K71Complex.normTwoMap f).ker
+Exp7.K71Complex.normTwoKernelPoint_val (f : ℕ) :
+  ↑(Exp7.K71Complex.normTwoKernelPoint f) = (Exp7.CM.Torus.mk (Exp7.K71Complex.idealLattice f)) 1
+Exp7.K71Complex.normTwoKernelPoint_residue (f : ℕ) :
+  (Exp7.K71Complex.normTwoKernelEquivZModTwo f) (Exp7.K71Complex.normTwoKernelPoint f) = 1
+Exp7.K71Complex.normTwoKernelPoint_ne_zero (f : ℕ) : Exp7.K71Complex.normTwoKernelPoint f ≠ 0
+Exp7.K71Complex.orderTorus_compact (f : ℕ) [NeZero f] : CompactSpace (Exp7.K71Complex.orderTorus f)
+Exp7.K71Complex.idealTorus_compact (f : ℕ) [NeZero f] : CompactSpace (Exp7.K71Complex.idealTorus f)
+Exp7.K71Complex.orderTorus_hausdorff (f : ℕ) [NeZero f] : T2Space (Exp7.K71Complex.orderTorus f)
+Exp7.K71Complex.idealTorus_hausdorff (f : ℕ) [NeZero f] : T2Space (Exp7.K71Complex.idealTorus f)
+Exp7.K71Torus.ofIdeal (f : ℕ) (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) : Type
+Exp7.K71Torus.stepIdeal (f : ℕ) (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝
+Exp7.K71Torus.stepIdeal_le (f : ℕ) (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  ↑(Exp7.K71Torus.stepIdeal f I) ≤ ↑I
+Exp7.K71Torus.stepLattice_le (f : ℕ) (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  Exp7.K71Lattice.idealLattice f (Exp7.K71Torus.stepIdeal f I) ≤ Exp7.K71Lattice.idealLattice f I
+Exp7.K71Torus.normTwoStepMap (f : ℕ) (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  Exp7.K71Torus.ofIdeal f (Exp7.K71Torus.stepIdeal f I) →+ Exp7.K71Torus.ofIdeal f I
+Exp7.K71Torus.normTwoStepMap_mk (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) (z : ℂ) :
+  (Exp7.K71Torus.normTwoStepMap f I)
+      ((Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f (Exp7.K71Torus.stepIdeal f I))) z) =
+    (Exp7.CM.Torus.mk (Exp7.K71Lattice.idealLattice f I)) z
+Exp7.K71Torus.normTwoStepMap_surjective (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  Function.Surjective ⇑(Exp7.K71Torus.normTwoStepMap f I)
+Exp7.K71Torus.normTwoStepMap_continuous (f : ℕ)
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  Continuous ⇑(Exp7.K71Torus.normTwoStepMap f I)
+Exp7.K71Torus.normTwoStepMap_kernel_card (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝)ˣ) :
+  Nat.card ↥(Exp7.K71Torus.normTwoStepMap f ↑U).ker = 2
+Exp7.K71Torus.normTwoStepMap_fiber_card (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝)ˣ)
+  (z : Exp7.K71Torus.ofIdeal f ↑U) : Nat.card ↑(⇑(Exp7.K71Torus.normTwoStepMap f ↑U) ⁻¹' {z}) = 2
+Exp7.K71Torus.stepIdeal_ne_zero (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝)ˣ) :
+  Exp7.K71Torus.stepIdeal f ↑U ≠ 0
+Exp7.K71Torus.ofUnitIdeal_compact (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝)ˣ) :
+  CompactSpace (Exp7.K71Torus.ofIdeal f ↑U)
+Exp7.K71Torus.ofStepIdeal_compact (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝)ˣ) :
+  CompactSpace (Exp7.K71Torus.ofIdeal f (Exp7.K71Torus.stepIdeal f ↑U))
+Exp7.K71Torus.ofIdeal_hausdorff (f : ℕ) [NeZero f]
+  (I : FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71Torus.K✝) :
+  T2Space (Exp7.K71Torus.ofIdeal f I)
+Exp7.CM.PeriodCurve.derivative_order_ne_top (L : PeriodPair) (z : ℂ) : meromorphicOrderAt L.derivWeierstrassP z ≠ ⊤
+Exp7.CM.PeriodCurve.second_deriv_weierstrass (L : PeriodPair) (z : ℂ) (hz : z ∉ L.lattice) :
+  deriv L.derivWeierstrassP z = 6 * L.weierstrassP z ^ 2 - L.g₂ / 2
+Exp7.CM.PeriodCurve.order_eq_top_of_second_order_equation (D G : ℂ → ℂ) (z : ℂ) (hD : AnalyticAt ℂ D z)
+  (hG : AnalyticAt ℂ G z) (hD₀ : D z = 0) (hD₁ : deriv D z = 0) (hODE : deriv (deriv D) =ᶠ[nhdsWithin z {z}ᶜ] G * D) :
+  meromorphicOrderAt D z = ⊤
+Exp7.CM.PeriodCurve.sub_mem_lattice_of_weierstrass_eq (L : PeriodPair) (z w : ℂ) (hz : z ∉ L.lattice)
+  (hw : w ∉ L.lattice) (h₀ : L.weierstrassP z = L.weierstrassP w) (h₁ : L.derivWeierstrassP z = L.derivWeierstrassP w) :
+  z - w ∈ L.lattice
+Exp7.CM.PeriodCurve.point_eq_point_iff (L : PeriodPair) (z w : ℂ) :
+  Exp7.CM.PeriodCurve.point L z = Exp7.CM.PeriodCurve.point L w ↔ z - w ∈ L.lattice
+Exp7.CM.PeriodCurve.torusPoint_injective (L : PeriodPair) : Function.Injective (Exp7.CM.PeriodCurve.torusPoint L)
+Exp7.CM.PeriodCurve.pointEquiv (L : PeriodPair) : Exp7.CM.Torus L.lattice ≃ (Exp7.CM.PeriodCurve.curve L).toAffine.Point
+Exp7.CM.PeriodCurve.pointEquiv_apply (L : PeriodPair) (z : Exp7.CM.Torus L.lattice) :
+  (Exp7.CM.PeriodCurve.pointEquiv L) z = Exp7.CM.PeriodCurve.torusPoint L z
+Exp7.CM.PeriodCurve.pointEquiv_mk (L : PeriodPair) (z : ℂ) :
+  (Exp7.CM.PeriodCurve.pointEquiv L) ((Exp7.CM.Torus.mk L.lattice) z) = Exp7.CM.PeriodCurve.point L z
+Exp7.CM.PeriodCurve.pointEquiv_zero (L : PeriodPair) : (Exp7.CM.PeriodCurve.pointEquiv L) 0 = 0
+Exp7.CM.PeriodCurve.pointEquiv_neg (L : PeriodPair) (z : Exp7.CM.Torus L.lattice) :
+  (Exp7.CM.PeriodCurve.pointEquiv L) (-z) = -(Exp7.CM.PeriodCurve.pointEquiv L) z
+Exp7.CM.PeriodCurve.reciprocal (L : PeriodPair) (a z : ℂ) : ℂ
+Exp7.CM.PeriodCurve.reciprocal_coe (L : PeriodPair) (a : ℂ) (z : ↥L.lattice) : Exp7.CM.PeriodCurve.reciprocal L a ↑z = 0
+Exp7.CM.PeriodCurve.reciprocal_periodic (L : PeriodPair) (a z : ℂ) (w : ↥L.lattice) :
+  Exp7.CM.PeriodCurve.reciprocal L a (z + ↑w) = Exp7.CM.PeriodCurve.reciprocal L a z
+Exp7.CM.PeriodCurve.analyticAt_reciprocal (L : PeriodPair) (a : ℂ) (ha : ∀ z ∉ L.lattice, L.weierstrassP z ≠ a)
+  (x : ℂ) : AnalyticAt ℂ (Exp7.CM.PeriodCurve.reciprocal L a) x
+Exp7.CM.PeriodCurve.exists_weierstrassP_eq (L : PeriodPair) (a : ℂ) : ∃ z ∉ L.lattice, L.weierstrassP z = a
+Exp7.CM.PeriodCurve.shifted_order_ne_top (L : PeriodPair) (a z : ℂ) :
+  meromorphicOrderAt (fun w => L.weierstrassP w - a) z ≠ ⊤
+Exp7.CM.PeriodCurve.cubic_root_simple (L : PeriodPair) (a : ℂ) (ha : 4 * a ^ 3 - L.g₂ * a - L.g₃ = 0) :
+  12 * a ^ 2 - L.g₂ ≠ 0
+Exp7.CM.PeriodCurve.discriminant_ne_zero (L : PeriodPair) : L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0

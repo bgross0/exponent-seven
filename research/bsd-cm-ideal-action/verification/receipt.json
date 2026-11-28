@@ -1,0 +1,3771 @@
+{
+  "base_head_before_verification": "116c75221a7f6a5ff4ffcd75d9debd9dccf1842c",
+  "commands": [
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 0.669,
+      "exit_code": 0,
+      "label": "lean-version",
+      "log": "verification/lean-version.log",
+      "log_sha256": "91cb3661433be8a70db28be8ac1889777bc65ed26eafa0e835f229b4e0e4baae"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "--rehash",
+        "build",
+        "Exp7Lean.CM.Checks"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 12.433,
+      "exit_code": 0,
+      "label": "build",
+      "log": "verification/build.log",
+      "log_sha256": "1cabeef5b93234914cfcbaa6a5c54c6a8f504d4218c9f7d838c4736fad106366"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "lean",
+        "Exp7Lean/CM/Checks.lean"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 17.577,
+      "exit_code": 0,
+      "label": "axioms-and-signatures",
+      "log": "verification/axioms-and-signatures.log",
+      "log_sha256": "6e3e1fef6c5c7857f31b37d40b5f0e142b5bf3cc693224a371e9b835c586c586"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Weierstrass"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.063,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Weierstrass",
+      "log": "verification/kernel-Exp7Lean.CM.Weierstrass.log",
+      "log_sha256": "812d699de5d566fec32cdbed9255888acfbb3542f4c24e70a8eba2f88fac673a"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Torus"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.497,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Torus",
+      "log": "verification/kernel-Exp7Lean.CM.Torus.log",
+      "log_sha256": "2d917b5d4d12dec87241247b06c6667fd63cf086b67d867db84ff39823da2411"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Parametrization"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.335,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Parametrization",
+      "log": "verification/kernel-Exp7Lean.CM.Parametrization.log",
+      "log_sha256": "d57cc50695aff566763ae9bedb201c6e2ae4b57e62b377a7bdc93ee16c4e622e"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Homothety"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.288,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Homothety",
+      "log": "verification/kernel-Exp7Lean.CM.Homothety.log",
+      "log_sha256": "6924f9b8605b58e3b8b488c2b4af5d5acc935dec33db050265b2fd79d523c7a5"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Periods"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.686,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Periods",
+      "log": "verification/kernel-Exp7Lean.CM.Periods.log",
+      "log_sha256": "1d84c31375fa5745b1971a74c1e61fdccdf171a7c200848892594da1d53ab31e"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Uniformization"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.359,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Uniformization",
+      "log": "verification/kernel-Exp7Lean.CM.Uniformization.log",
+      "log_sha256": "640fc56a47d86ea203bcb8560a10bf1dd98999f87c1d40f9a7e4538eadcbb62c"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Basic"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 9.348,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Basic",
+      "log": "verification/kernel-Exp7Lean.Basic.log",
+      "log_sha256": "1ba7a1f6e49ae905f4864640dcbaf0ead95303a4cb32f4f903d5c8b16831fcc9"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Main"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.048,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Main",
+      "log": "verification/kernel-Exp7Lean.Main.log",
+      "log_sha256": "5a557c0ce50c1b16ef3b854073d790163ded528df38d35779b13518aba004a57"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Above"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.248,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Above",
+      "log": "verification/kernel-Exp7Lean.Above.log",
+      "log_sha256": "a0ccd2370028e9f59b2bea0f030f1fcd84a4c0bd0cf70a0eb1f6235bf284260e"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Low"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.311,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Low",
+      "log": "verification/kernel-Exp7Lean.Low.log",
+      "log_sha256": "aa1d4a658b212b4cb47adbab72b7f01a225aed70e482a3d0b0eb75335ce50e02"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Step1"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.244,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Step1",
+      "log": "verification/kernel-Exp7Lean.Step1.log",
+      "log_sha256": "693d3b09d813f6ed6656b31be67c97b6ded31710641a972518ab552ad2366ffe"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Final"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.207,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Final",
+      "log": "verification/kernel-Exp7Lean.Final.log",
+      "log_sha256": "1fa92edd5a80ac275486b1268e595493545f5cb5c6ba47968fe085a572a0fcec"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Defs"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 3.895,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Defs",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Defs.log",
+      "log_sha256": "018ee4a7ea728cc44eb7e61d2a47570123162baac890176e30c9c5901b180c2f"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Converse"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.305,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Converse",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Converse.log",
+      "log_sha256": "dc176268785f5c58fc1dab40420ba1f784891cc7cc06e8e8b10a16706a1d41bb"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Criterion"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.159,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Criterion",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Criterion.log",
+      "log_sha256": "2389d3bfe45203e83bd0dd32cc12f9dffb07fef26acd05fa058c687ae84def06"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.GenBoundProof"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.026,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.GenBoundProof",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.GenBoundProof.log",
+      "log_sha256": "c297cf3ec66a4f92ca43c0d9cf26e52769da576f05c8eaca9bb1a66e4ca8f09a"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.SeventyOneLocal"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.686,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.SeventyOneLocal",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.SeventyOneLocal.log",
+      "log_sha256": "8e3b2e53bd8826d9ffc3ec18571f5a5bec9a07886287c61e32ad53e9d282b7d9"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.SeventyOne"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.822,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.SeventyOne",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.SeventyOne.log",
+      "log_sha256": "c6de439ba264c1ecaf2e90a046cc5fa7057014021383258b470bad4886cc22b7"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Order71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.962,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Order71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Order71.log",
+      "log_sha256": "4cffcd8ae3a8e6974a4271b55f927e66ca4b849afe64d4d56ec6859e5b6d8d7b"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.ClassMap71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.319,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.ClassMap71",
+      "log": "verification/kernel-Exp7Lean.RingClass.ClassMap71.log",
+      "log_sha256": "4f1f6c859dafcde28b6c17a0b1eb56c6402bcac93faf174f5d4daed01e49b83b"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.NormTwoIndex71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.219,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.NormTwoIndex71",
+      "log": "verification/kernel-Exp7Lean.RingClass.NormTwoIndex71.log",
+      "log_sha256": "58688bf61f37c678fd0c4fb72a27e70b381042a6390908886ca460e0ff5d14d3"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Embedding71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.977,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Embedding71",
+      "log": "verification/kernel-Exp7Lean.CM.Embedding71.log",
+      "log_sha256": "0bb4157ddf2a1890fec714a4cbf3fecefacdd4be1c8af3bceb91f3b634a87e0a"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.IdealAction"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.404,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.IdealAction",
+      "log": "verification/kernel-Exp7Lean.CM.IdealAction.log",
+      "log_sha256": "e86a8059d8b05ec889d7b7bfa82b0ec1a31d4ba57ac6355d61f659b8ebb0a6fb"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Lattice71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.608,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Lattice71",
+      "log": "verification/kernel-Exp7Lean.CM.Lattice71.log",
+      "log_sha256": "87599bbc3aa30f641f3b06cab74fce77e3b0c5f11d7190985fc6b8e9b611634b"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Torus71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.887,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Torus71",
+      "log": "verification/kernel-Exp7Lean.CM.Torus71.log",
+      "log_sha256": "90748527b81c44a6ce3cd27bb6a4fb21ea777dc355bdb0adf5d19032a716bd51"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.IdealCurve71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.481,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.IdealCurve71",
+      "log": "verification/kernel-Exp7Lean.CM.IdealCurve71.log",
+      "log_sha256": "7199b4425c1e9c134b4c7a33a1d1a1fcd68b5589c213c356c02f0ca97e6b4554"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.FivePowerUnits"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.424,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.FivePowerUnits",
+      "log": "verification/kernel-Exp7Lean.RingClass.FivePowerUnits.log",
+      "log_sha256": "7148f26cff0d740adde0de2dcced9b05fe550e3875bcf0ed5aef40676ef91f79"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.SplitSubmodules"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.63,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.SplitSubmodules",
+      "log": "verification/kernel-Exp7Lean.RingClass.SplitSubmodules.log",
+      "log_sha256": "b3ffca4b81be0f3843a586ac433fccea4eebae2b56be2ec23b0720d7f246c6d8"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Split71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.4,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Split71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Split71.log",
+      "log_sha256": "cb7058a9c9df72fbef2353590143af9f876c418a3d9f27841849daec98ec893c"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Relative71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.148,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Relative71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Relative71.log",
+      "log_sha256": "8770344f657abcef400df08c000414855421af4c7d0b8033cb86dc31c57be3dc"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.RingClass71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.567,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.RingClass71",
+      "log": "verification/kernel-Exp7Lean.RingClass.RingClass71.log",
+      "log_sha256": "04e5d9b3132114362b319a0202699b4b14e3eb2b29cac087cc624ec1878c2739"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.NormTwoBoundary71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.73,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.NormTwoBoundary71",
+      "log": "verification/kernel-Exp7Lean.RingClass.NormTwoBoundary71.log",
+      "log_sha256": "29569bbdc824504b88ca7dea59c2fda445f4afd716a23dc338cf8836dd19db1f"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Transitions71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.391,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Transitions71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Transitions71.log",
+      "log_sha256": "c4c1b76633848cca917257229982085c75af94e4d8dfcbe02e3c8937114136d1"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Tower71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.204,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Tower71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Tower71.log",
+      "log_sha256": "1e2d2beca407a76d94092894de5430a8721b84bdac7314ce3c9a38503d28d0bc"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.IdealOrbit71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.757,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.IdealOrbit71",
+      "log": "verification/kernel-Exp7Lean.CM.IdealOrbit71.log",
+      "log_sha256": "8e1bd9b818ecf6893a7a0f7a2c17b06aa6724618d085610d35d2976793012218"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.CMInvariant71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.993,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.CMInvariant71",
+      "log": "verification/kernel-Exp7Lean.CM.CMInvariant71.log",
+      "log_sha256": "f0e19d249ae3c19a44f6fce6a0b0258e9f17b94d790f1b9b44d3c5b8a99c6732"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.CurveStep71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.768,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.CurveStep71",
+      "log": "verification/kernel-Exp7Lean.CM.CurveStep71.log",
+      "log_sha256": "e81f0574525b5ca7e8cc9d604b2984aa7a01cc818cb409d7afcc5712705eee43"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.All"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.19,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.All",
+      "log": "verification/kernel-Exp7Lean.CM.All.log",
+      "log_sha256": "ef8735506e580e5647aabe14b94d4de0a79498bcbe18eb55143b4aa013387540"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.CM.Checks"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.734,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.CM.Checks",
+      "log": "verification/kernel-Exp7Lean.CM.Checks.log",
+      "log_sha256": "4948fdc838b1de74c25505d67e8cb7dc85e38db4b24eaa6faef9822970e62649"
+    }
+  ],
+  "compiled_objects_stable_during_audit_and_replay": true,
+  "declaration_axioms": {
+    "Exp7.CM.LatticePeriods.integerBasis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.LatticePeriods.periods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.LatticePeriods.periods_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.LatticePeriods.realBasis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.G_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.analyticAt_reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.cubic_root_simple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_a\u2081": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_a\u2082": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_a\u2083": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_a\u2084": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_a\u2086": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_c\u2084": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_c\u2086": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_delta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_eq_of_lattice_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_equation_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_isElliptic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_j": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.curve_variableChange_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.derivWeierstrassP_eq_of_lattice_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.derivWeierstrassP_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.derivative_order_ne_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.discriminant_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.equation_weierstrass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.exists_weierstrassP_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.g\u2082_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.g\u2083_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.j_eq_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.j_eq_of_homothety_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.latticeHomothetyEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.latticeHomothetyEquiv_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.lattice_map_eq_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.order_eq_top_of_second_order_equation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.pointEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.pointEquiv_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.pointEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.pointEquiv_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.pointEquiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_eq_point_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_of_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_of_notMem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_surjective_of_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.point_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.reciprocal_coe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.reciprocal_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.second_deriv_weierstrass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.shifted_order_ne_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.sub_mem_lattice_of_weierstrass_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_surjective_of_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.torusPoint_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.weierstrassP_eq_of_lattice_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.PeriodCurve.weierstrassP_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.compactSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.continuous_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.continuous_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelEquiv_apply_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelProjection_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelProjection_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedKernelProjection_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedMap_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.embeddedMap_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.equivOfLinearEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.equivOfLinearEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.homothetyEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.homothetyEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelEquiv_apply_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelProjection_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelProjection_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernelProjection_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.map_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.map_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.map_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.map_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mappedKernelEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mappedKernelProjection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mappedKernelProjection_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mappedKernelProjection_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mappedMap_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mk_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.mk_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CM.Torus.t2Space": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.HomothetyClasses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.action_simply_transitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.classGroupEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.classGroupEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.classGroup_eq_iff_embedded_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.classGroup_mk_eq_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.classGroup_mk_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.embedding_homothety_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.embedding_image_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.ideal_action_internal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.integralIdeal_mul_eq_smul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.integralIdeal_mul_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.invertible_quotient_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.invertible_submodule_step_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.latticeClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.latticeClass_eq_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.multiplierRing": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.multiplierRing_eq_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.multiplier_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.normTwo_quotient_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.normTwo_submodule_step_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.CMIdealAction.unitSubmodule_div_self": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ_arithmeticEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ_levelClass_zpow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ_mk_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.classJ_mul_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.curve_j_eq_of_classGroup_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.curve_j_eq_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.curve_variableChange_of_homothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.ideal_power_j_periodic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.latticeJ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.latticeJ_classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.latticeJ_normTwo_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.levelJ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.levelJ_eq_classJ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.levelJ_intCast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CMInvariant.levelJ_positive_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.embedding_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.embedding_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.embedding_omega": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.fieldEmbedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.fieldEmbedding_algebraMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.fieldEmbedding_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealEquivLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealLattice_discrete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealLattice_eq_periods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealLattice_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealLattice_le_orderLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealPeriods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealTorus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealTorus_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.idealTorus_hausdorff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.mem_idealLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.mem_orderLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelEquivZModTwo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelPoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelPoint_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelPoint_residue": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoKernelPoint_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.normTwoMap_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.omegaComplex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.omegaComplex_im": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.omegaComplex_im_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.omegaComplex_re": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.omegaComplex_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderEmbedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderEmbedding_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderEmbedding_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderEquivLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderLattice_discrete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderLattice_eq_periods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderLattice_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderPeriods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderTorus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderTorus_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.orderTorus_hausdorff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Complex.period_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_complexRepresentative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_pointEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.curveMap_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.sourceTorusEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.sourceTorusEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.torusMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.torusMap_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.torusMap_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.torusMap_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71CurveStep.torusMap_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.curve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.curve_delta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.curve_isElliptic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.curve_j": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.parametrization_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.periodTorusEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.periodTorusEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.periods": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.periods_lattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.pointEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.pointEquiv_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.pointEquiv_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.pointEquiv_neg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealCurve.pointEquiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.LatticeClasses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.act": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.act_classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.act_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.act_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.act_simply_transitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticClass_bijective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticClass_classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticEquiv_act": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticEquiv_classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.arithmeticEquiv_multiplyIdeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.classOf_eq_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.coe_normTwoUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.complexHomothety": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.conductor25_latticeClasses_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.fivePrimaryLabel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.fivePrimaryLabel_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.fivePrimaryLabel_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.fivePrimaryLabel_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.fivePrimaryLabel_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.latticeClasses_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.levelUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.levelUnit_class": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.levelUnit_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.multiplyIdeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.multiplyIdeal_classOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwoUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwoUnit_class": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwoUnit_mul_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwo_action_orientation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwo_neighbors_distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.normTwo_orbit_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.orbitCoordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.orbitCoordinates_intCast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.orbitStep_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.orbit_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.powers_homothetic_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71IdealOrbit.stepIdeal_levelPower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.classGroup_eq_iff_homothetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.coe_idealLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.fieldEmbedding_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.fieldLinear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.fieldLinear_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealEmbedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealEmbedding_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealEmbedding_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealEmbedding_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealEquivLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealLattice_discrete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealLattice_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.idealLattice_span_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.mem_idealLattice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.multiplierRing_eq_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.multiplier_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.multiplier_mem_field": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Lattice.unitIdealLattice_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap_fiber_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.normTwoStepMap_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.ofIdeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.ofIdeal_hausdorff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.ofStepIdeal_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.ofUnitIdeal_compact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.stepIdeal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.stepIdeal_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.stepIdeal_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Torus.stepLattice_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "finished_utc": "2026-11-28T23:25:48.245958+00:00",
+  "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "module_olean_sha256": {
+    "Exp7Lean.Above": "e8466b57f9baea7649ac640f14f2dd40daf9dffeea47a280adf533bae578f0a7",
+    "Exp7Lean.Basic": "fdc31cdb33b8cd05e559f7a74ad637507f7cef8539347cd4e753a2a8aa26c5a2",
+    "Exp7Lean.CM.All": "43f13455b19252ccfd82fb171ea421e9e770e5a670a0175cba52418509068b9f",
+    "Exp7Lean.CM.CMInvariant71": "0dea9a240e118dde97e4ac1124609d707a782d1b8918d55aa5fe3778baf6e7a3",
+    "Exp7Lean.CM.Checks": "a6abdc5060866e4c0d0324d854317c328474cbe499b32a69ec60606121d7c55b",
+    "Exp7Lean.CM.CurveStep71": "5680a9fc95720195375c3b5b8e2b3f614688146ec8bedf35cbbdee8231e6d325",
+    "Exp7Lean.CM.Embedding71": "603e20ebcb327979994639a47d747bceefe7003f6e8690d833bc0d759d126e5a",
+    "Exp7Lean.CM.Homothety": "ed40821d14e36991d97c6c80a27c93a52143be5f255f606e8ed01875d8a48d29",
+    "Exp7Lean.CM.IdealAction": "2de2ba1b40d07b7143204300bdc9ebdc24b4f89586b0eeb7ce02db26b00f8288",
+    "Exp7Lean.CM.IdealCurve71": "d10f7fe45b798db9600f33bb553292e5ea4c002f0e25237aac77868fd0c70f56",
+    "Exp7Lean.CM.IdealOrbit71": "267b76210a3a491b7dbd4454180140683efa88be31c3e17a94d1cb9b31b2a60c",
+    "Exp7Lean.CM.Lattice71": "5f73ebc23c665506d0500c0b4f9b53e00e40770a4e47f8167e762070dde8df08",
+    "Exp7Lean.CM.Parametrization": "382038f4e28cdb5d70a998deee2a3ded25c97ce19c9c175b902ddacf0197ae00",
+    "Exp7Lean.CM.Periods": "0832a8c27c7e6ed6538d8864b39eec842f48e9efd4dc741b36e550564e709482",
+    "Exp7Lean.CM.Torus": "fddb860aa12d53e4b200fc4d90fa4555b9136165c76cbf879ded1174942d8269",
+    "Exp7Lean.CM.Torus71": "cf62a6227f1688f558192803b648751d78dd323c154f3a7e77aa072c67a02a7d",
+    "Exp7Lean.CM.Uniformization": "a34192c746830c865d211ec5094751e2f7391ddaf2b5df4b7950b00b590aeabb",
+    "Exp7Lean.CM.Weierstrass": "93407f3f768bb92c1fee71b0ca5029bcbab3d949f4f2c560bb481e1bedc1eaf3",
+    "Exp7Lean.ClassGroup.Converse": "6ba712b2911cc0277a6a1942730dcd8669b0004e6bc46d7500abb4cf9945c3a0",
+    "Exp7Lean.ClassGroup.Criterion": "2e117fa5481c6da427d237cf13cc2cb839e78312b4766290c48de68b962e3d4d",
+    "Exp7Lean.ClassGroup.Defs": "7b09f139f74cd673f76059348954e16cbdb68ecb6fb5cc05e3a03408933aae17",
+    "Exp7Lean.ClassGroup.GenBoundProof": "5a8142851fe5dcb7f05da60698b4e68aab21a219a8a898248425b3d594b42956",
+    "Exp7Lean.ClassGroup.SeventyOne": "8ee11ed449a6d996ff4e3238a44abdb168f2d4b4be0932ec6275cf6ed743c632",
+    "Exp7Lean.ClassGroup.SeventyOneLocal": "78733d191af6d36ff990cd4fbc4ec77816af6a6e4a64f2ee0bcd61b8094cf2bb",
+    "Exp7Lean.Final": "0df2f250eee8a8356ba039b727a5dd9f56b1099aecc210ed9da360553a2e11b0",
+    "Exp7Lean.Low": "37802a734eee5ed876b9892d09236714dfec2763349e6e9c00299bce624812ce",
+    "Exp7Lean.Main": "48db08f2dba9a3ec98f5d0a748f7b9724a4af1d51a01ed39c87c308d2fc16e5b",
+    "Exp7Lean.RingClass.ClassMap71": "3e0799f9730d4c5541927485becdd729d82a2e2da73e78205da6188f892e0676",
+    "Exp7Lean.RingClass.FivePowerUnits": "17258245dbb4b0d3fdf95c31c298ae4c295493e91cc0927b91d407bbfd6a4423",
+    "Exp7Lean.RingClass.NormTwoBoundary71": "a3038927a5c9a8602129038a6b17fb4e3c34a7b356c7ea7c07e0ae42309315cf",
+    "Exp7Lean.RingClass.NormTwoIndex71": "78203e69eeeecbe65968b8e2b2950865cf6903f44f9e1d47e0f25f1452e55f27",
+    "Exp7Lean.RingClass.Order71": "e9705e2c206a9d14b47731e4758d839a029128bd44424471385db2062c3a052e",
+    "Exp7Lean.RingClass.Relative71": "c5d27fb5f28275d2de7cb93a5090e0a70bd4601d302d93366b7b49b7986cc7b9",
+    "Exp7Lean.RingClass.RingClass71": "81fd28965e0d912e76a292dd0922b2371a6252015698b5e7d2220e8f120aa022",
+    "Exp7Lean.RingClass.Split71": "8dfbdd1b417449bd60a272b3435a84de7dda21094dd9afee368b772f6e68c903",
+    "Exp7Lean.RingClass.SplitSubmodules": "babe813ddb75234c5a82948b7452acf3f021a1fcaa894728c48850d26810fa10",
+    "Exp7Lean.RingClass.Tower71": "1b4730702a0a319ac68299bf838041a6f5992f8cdeb7c3178ece3d52e91ce878",
+    "Exp7Lean.RingClass.Transitions71": "735b12fcf04f51ed4506276f2296211107f60352de3db06699b802249f19577e",
+    "Exp7Lean.Step1": "98f317b90e79efe162c705f3a29f2bd04df576712a10bd35a4b09063fb10b9ab"
+  },
+  "project_modules_replayed": [
+    "Exp7Lean.CM.Weierstrass",
+    "Exp7Lean.CM.Torus",
+    "Exp7Lean.CM.Parametrization",
+    "Exp7Lean.CM.Homothety",
+    "Exp7Lean.CM.Periods",
+    "Exp7Lean.CM.Uniformization",
+    "Exp7Lean.Basic",
+    "Exp7Lean.Main",
+    "Exp7Lean.Above",
+    "Exp7Lean.Low",
+    "Exp7Lean.Step1",
+    "Exp7Lean.Final",
+    "Exp7Lean.ClassGroup.Defs",
+    "Exp7Lean.ClassGroup.Converse",
+    "Exp7Lean.ClassGroup.Criterion",
+    "Exp7Lean.ClassGroup.GenBoundProof",
+    "Exp7Lean.ClassGroup.SeventyOneLocal",
+    "Exp7Lean.ClassGroup.SeventyOne",
+    "Exp7Lean.RingClass.Order71",
+    "Exp7Lean.RingClass.ClassMap71",
+    "Exp7Lean.RingClass.NormTwoIndex71",
+    "Exp7Lean.CM.Embedding71",
+    "Exp7Lean.CM.IdealAction",
+    "Exp7Lean.CM.Lattice71",
+    "Exp7Lean.CM.Torus71",
+    "Exp7Lean.CM.IdealCurve71",
+    "Exp7Lean.RingClass.FivePowerUnits",
+    "Exp7Lean.RingClass.SplitSubmodules",
+    "Exp7Lean.RingClass.Split71",
+    "Exp7Lean.RingClass.Relative71",
+    "Exp7Lean.RingClass.RingClass71",
+    "Exp7Lean.RingClass.NormTwoBoundary71",
+    "Exp7Lean.RingClass.Transitions71",
+    "Exp7Lean.RingClass.Tower71",
+    "Exp7Lean.CM.IdealOrbit71",
+    "Exp7Lean.CM.CMInvariant71",
+    "Exp7Lean.CM.CurveStep71",
+    "Exp7Lean.CM.All",
+    "Exp7Lean.CM.Checks"
+  ],
+  "public_declarations": [
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.curve_variableChange_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.curve_j_eq_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.curve_j_eq_of_classGroup_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CMInvariant.latticeJ",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.latticeJ_classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CMInvariant.classJ",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.classJ_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.classJ_arithmeticEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.classJ_mk_formula",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.classJ_mul_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.latticeJ_normTwo_action",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CMInvariant.levelJ",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.levelJ_intCast",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.classJ_levelClass_zpow",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.levelJ_eq_classJ",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.ideal_power_j_periodic",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CMInvariant.levelJ_positive_step",
+      "source": "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CurveStep.sourceTorusEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.sourceTorusEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CurveStep.torusMap",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.torusMap_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.torusMap_continuous",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.torusMap_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.torusMap_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71CurveStep.curveMap",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_pointEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_complexRepresentative",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71CurveStep.curveMap_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/CurveStep71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.omegaComplex",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.omegaComplex_re",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.omegaComplex_im",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.omegaComplex_im_pos",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.omegaComplex_relation",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.embedding",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.embedding_omega",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.embedding_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.embedding_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.fieldEmbedding",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.fieldEmbedding_algebraMap",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.fieldEmbedding_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.orderEmbedding",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.orderEmbedding_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.orderEmbedding_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.period_independent",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.orderPeriods",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.idealPeriods",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.orderLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.mem_orderLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.orderLattice_eq_periods",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Complex.orderLattice_discrete",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Complex.orderLattice_full",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.idealLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.mem_idealLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.idealLattice_eq_periods",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.idealLattice_le_orderLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Complex.idealLattice_discrete",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Complex.idealLattice_full",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.orderEquivLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.idealEquivLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Embedding71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.latticeHomothetyEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.latticeHomothetyEquiv_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.G_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.g\u2082_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.g\u2083_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.weierstrassP_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.derivWeierstrassP_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_variableChange_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.j_eq_of_homothety_map",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.lattice_map_eq_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.j_eq_of_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/Homothety.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.unitSubmodule_div_self",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.multiplier_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CMIdealAction.multiplierRing",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.multiplierRing_eq_range",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.integralIdeal_mul_eq_smul",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.integralIdeal_mul_le",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.ideal_action_internal",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.invertible_quotient_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "abbrev",
+      "name": "Exp7.CMIdealAction.HomothetyClasses",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CMIdealAction.latticeClass",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CMIdealAction.classGroupEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.latticeClass_eq_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.classGroupEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.classGroup_mk_eq_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.classGroup_mk_smul",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.action_simply_transitive",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.embedding_image_smul",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.embedding_homothety_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.classGroup_eq_iff_embedded_homothety",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.invertible_submodule_step_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.normTwo_quotient_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CMIdealAction.normTwo_submodule_step_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealAction.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealCurve.periods",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.periods_lattice",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealCurve.curve",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71IdealCurve.curve_isElliptic",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.curve_delta",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealCurve.periodTorusEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.periodTorusEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealCurve.parametrization",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_eq_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.parametrization_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealCurve.pointEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.pointEquiv_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.pointEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.pointEquiv_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.pointEquiv_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealCurve.curve_j",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.complexHomothety",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.LatticeClasses",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.classOf_eq_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.arithmeticClass",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.arithmeticClass_classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.arithmeticClass_bijective",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.arithmeticEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.arithmeticEquiv_classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.multiplyIdeal",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.multiplyIdeal_classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.arithmeticEquiv_multiplyIdeal",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.act",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.arithmeticEquiv_act",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.act_classOf",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.act_one",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.act_mul",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.act_simply_transitive",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.normTwoUnit",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.coe_normTwoUnit",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.normTwoUnit_class",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.normTwoUnit_mul_val",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.normTwo_action_orientation",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.levelUnit",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.levelUnit_class",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.levelUnit_val",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.orbitCoordinates",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.orbitCoordinates_intCast",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.latticeClasses_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.powers_homothetic_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.normTwo_orbit_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.orbit_step",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.normTwo_neighbors_distinct",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.stepIdeal_levelPower",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.orbitStep_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71IdealOrbit.fivePrimaryLabel",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.fivePrimaryLabel_power",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.fivePrimaryLabel_step",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.fivePrimaryLabel_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.fivePrimaryLabel_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71IdealOrbit.conductor25_latticeClasses_card",
+      "source": "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.fieldEmbedding_order",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Lattice.fieldLinear",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.fieldLinear_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Lattice.idealLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.mem_idealLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.coe_idealLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Lattice.idealEmbedding",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.idealEmbedding_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.idealEmbedding_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.idealEmbedding_range",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Lattice.idealEquivLattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Lattice.idealLattice_discrete",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.idealLattice_span_top",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.idealLattice_full",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.K71Lattice.unitIdealLattice_full",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.multiplier_mem_field",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.multiplier_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.multiplierRing_eq_range",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Lattice.classGroup_eq_iff_homothetic",
+      "source": "Exp7Lean/Exp7Lean/CM/Lattice71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.curve",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_a\u2081",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_a\u2082",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_a\u2083",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_a\u2084",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_a\u2086",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_delta",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.CM.PeriodCurve.curve_isElliptic",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_c\u2084",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_c\u2086",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_eq_of_lattice_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.weierstrassP_eq_of_lattice_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.derivWeierstrassP_eq_of_lattice_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_equation_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.equation_weierstrass",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.curve_j",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.point",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_of_mem",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_of_notMem",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_eq_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_periodic",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_surjective_of_exists",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.torusPoint",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_eq_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_surjective_of_exists",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Parametrization.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.LatticePeriods.integerBasis",
+      "source": "Exp7Lean/Exp7Lean/CM/Periods.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.LatticePeriods.realBasis",
+      "source": "Exp7Lean/Exp7Lean/CM/Periods.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.LatticePeriods.periods",
+      "source": "Exp7Lean/Exp7Lean/CM/Periods.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.LatticePeriods.periods_lattice",
+      "source": "Exp7Lean/Exp7Lean/CM/Periods.lean"
+    },
+    {
+      "kind": "abbrev",
+      "name": "Exp7.CM.Torus",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.mk_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.mk_eq_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.continuous_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.CM.Torus.t2Space",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "instance",
+      "name": "Exp7.CM.Torus.compactSpace",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.map",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.map_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.map_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.continuous_map",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.map_self",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.map_comp",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.kernelProjection",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.kernelProjection_val",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.kernelProjection_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.kernelProjection_ker",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.kernelEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.kernelEquiv_apply_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.kernel_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.equivOfLinearEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.equivOfLinearEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.homothetyEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.homothetyEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.embeddedMap",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedMap_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.embeddedKernelProjection",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedKernelProjection_val",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedKernelProjection_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedKernelProjection_ker",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.embeddedKernelEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedKernelEquiv_apply_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.embeddedMap_kernel_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.mappedKernelProjection",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.mappedKernelProjection_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.mappedKernelProjection_ker",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.Torus.mappedKernelEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.Torus.mappedMap_kernel_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus.lean"
+    },
+    {
+      "kind": "abbrev",
+      "name": "Exp7.K71Complex.orderTorus",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "abbrev",
+      "name": "Exp7.K71Complex.idealTorus",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.normTwoMap",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoMap_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoMap_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoMap_continuous",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.normTwoKernelEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.normTwoKernelEquivZModTwo",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoMap_kernel_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoMap_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Complex.normTwoKernelPoint",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoKernelPoint_val",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoKernelPoint_residue",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.normTwoKernelPoint_ne_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.orderTorus_compact",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.idealTorus_compact",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.orderTorus_hausdorff",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Complex.idealTorus_hausdorff",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "abbrev",
+      "name": "Exp7.K71Torus.ofIdeal",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Torus.stepIdeal",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.stepIdeal_le",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.stepLattice_le",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.K71Torus.normTwoStepMap",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.normTwoStepMap_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.normTwoStepMap_surjective",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.normTwoStepMap_continuous",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.normTwoStepMap_kernel_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.normTwoStepMap_fiber_card",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.stepIdeal_ne_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.ofUnitIdeal_compact",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.ofStepIdeal_compact",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.K71Torus.ofIdeal_hausdorff",
+      "source": "Exp7Lean/Exp7Lean/CM/Torus71.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.derivative_order_ne_top",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.second_deriv_weierstrass",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.order_eq_top_of_second_order_equation",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.sub_mem_lattice_of_weierstrass_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.point_eq_point_iff",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.torusPoint_injective",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.pointEquiv",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.pointEquiv_apply",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.pointEquiv_mk",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.pointEquiv_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.pointEquiv_neg",
+      "source": "Exp7Lean/Exp7Lean/CM/Uniformization.lean"
+    },
+    {
+      "kind": "def",
+      "name": "Exp7.CM.PeriodCurve.reciprocal",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.reciprocal_coe",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.reciprocal_periodic",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.analyticAt_reciprocal",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.exists_weierstrassP_eq",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.shifted_order_ne_top",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.cubic_root_simple",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exp7.CM.PeriodCurve.discriminant_ne_zero",
+      "source": "Exp7Lean/Exp7Lean/CM/Weierstrass.lean"
+    }
+  ],
+  "public_theorem_count": 220,
+  "scope": "Source-rehashed build, named public declaration axiom audit, and serial kernel replay of the complete project import closure for the complex-lattice CM bridge, against compiled pinned Mathlib imports. This is not a fresh kernel replay of all Mathlib or a terminal BSD theorem.",
+  "source_sha256": {
+    "Exp7Lean/Exp7Lean/Above.lean": "8b837400b6887ae821eca70d8be6fc2139910d6c59333f564c2c73b6818da494",
+    "Exp7Lean/Exp7Lean/Basic.lean": "f9425547cb760648e8df0c11978767442986bd464fb81e1eee29035f0fc93081",
+    "Exp7Lean/Exp7Lean/CM/All.lean": "a3b49df7e069e8055a0045b4995edc2e6336e41c0bfcd72558522491f1577723",
+    "Exp7Lean/Exp7Lean/CM/CMInvariant71.lean": "2245ece4f056ea53473697c3dda27c0bbebfce42e81568023c37aed699a2a302",
+    "Exp7Lean/Exp7Lean/CM/Checks.lean": "e87d46200586d5c6254fd21eafb205bacd6db9bb566ee03dc8d9fea2cadb9025",
+    "Exp7Lean/Exp7Lean/CM/CurveStep71.lean": "f6f166c0ed098dd34ab16a31d164bd238dde11a37cf2c2a44eb529d106f43926",
+    "Exp7Lean/Exp7Lean/CM/Embedding71.lean": "a48a77108b65b34858bdfefd7bcec9399be3491a29b1fcdd924abbe4358bca9f",
+    "Exp7Lean/Exp7Lean/CM/Homothety.lean": "b1a768ff0becb94ae371ce695be170f26eea98a52ec72df841df1f571d60311d",
+    "Exp7Lean/Exp7Lean/CM/IdealAction.lean": "9ebb621e2dc25c6fbb067e3c94668955ebd744d0792fc356f45e149feb5b43b0",
+    "Exp7Lean/Exp7Lean/CM/IdealCurve71.lean": "e356dab028778a6d1ca558df183caba49253371dc3307e7fed6edcf5c79d44e8",
+    "Exp7Lean/Exp7Lean/CM/IdealOrbit71.lean": "783f1f9807bafbdb03886296b7b090d7e23a5e91a6fdd4d15859544036e8d8cf",
+    "Exp7Lean/Exp7Lean/CM/Lattice71.lean": "3aab88a855ddd577a8439e45aab235c769cb54b16232a4da411f8cd4fed73300",
+    "Exp7Lean/Exp7Lean/CM/Parametrization.lean": "f60a03819c708021db55031dccd8737cca5198924c5499e28fcc4c8127732fd0",
+    "Exp7Lean/Exp7Lean/CM/Periods.lean": "3e24d53fc0d53a253a84f7c225fe539e243b0681bdb7172cce5d30d3decd29ed",
+    "Exp7Lean/Exp7Lean/CM/Torus.lean": "ecbb5b46e488125e4234e554aaf4bfddb19e4b01f73b0e86f4003c60830815a0",
+    "Exp7Lean/Exp7Lean/CM/Torus71.lean": "0523149377d69c1ab67d0f35a4a371f5d229c99d8468cfc88d8e430b2eafd700",
+    "Exp7Lean/Exp7Lean/CM/Uniformization.lean": "03b1b14d2792c975b9300c432c88d78a32c1ff046d1ec49aad26038ca1be2d01",
+    "Exp7Lean/Exp7Lean/CM/Weierstrass.lean": "abbcf3aaec38afa146204ee55ca995af42ad84e4c5dd0ed362adb3ae41d97af1",
+    "Exp7Lean/Exp7Lean/ClassGroup/Converse.lean": "61aa5a337dfd17010cd91402484c511ffc3ce32d4aa64861847a17a60ca7be56",
+    "Exp7Lean/Exp7Lean/ClassGroup/Criterion.lean": "9e61a45a6600c5f79950c5c3b0efb608872ee3281d101400bc3f1016782f4a0c",
+    "Exp7Lean/Exp7Lean/ClassGroup/Defs.lean": "3a3ebc321d7c804f42259282f10336ab60b670248b0ec20e0b2961cc1ca67d35",
+    "Exp7Lean/Exp7Lean/ClassGroup/GenBoundProof.lean": "3a9e71b6c808be34ca01a45e47e4a23ec8e2e7b651fd1414ce2f5cfd2f91cd05",
+    "Exp7Lean/Exp7Lean/ClassGroup/SeventyOne.lean": "937f9af1b17c84b5adf50844d6a45af475261be5b637e6fcc4123337ec630e7a",
+    "Exp7Lean/Exp7Lean/ClassGroup/SeventyOneLocal.lean": "efec87a9364cfe8d1944eb05efc9f137084c484f7538e9659126de57b203a601",
+    "Exp7Lean/Exp7Lean/Final.lean": "b227b1f9926dc87b8a33ad99bbb747a6e2cdf01724fe0d35b6dc9695f4474178",
+    "Exp7Lean/Exp7Lean/Low.lean": "255d2255c0c949e354afd798fd7b042b4c8540349abad5f38f300268edbe6032",
+    "Exp7Lean/Exp7Lean/Main.lean": "feb65f24525b4ebf346cf22c627ec826f91ef46a777c7173cc37c32fbdde553c",
+    "Exp7Lean/Exp7Lean/RingClass/ClassMap71.lean": "92e8d0166c1c90ce480b12ef316a147f518f9acc15249ae695820abd9ed261f3",
+    "Exp7Lean/Exp7Lean/RingClass/FivePowerUnits.lean": "2f2107fbd9bc25fd031606c0a1327647fb57cbfd1cc8efbe328596a6a619cbf1",
+    "Exp7Lean/Exp7Lean/RingClass/NormTwoBoundary71.lean": "21fb8c794c3df222a19dd25bc0f49d7254bdde08d6fdd707814ee8068a0094be",
+    "Exp7Lean/Exp7Lean/RingClass/NormTwoIndex71.lean": "e64b95fb5aab2dfd41b8d999803407ed05c2e6073afa0f3715fbcd3d3a4cc8d7",
+    "Exp7Lean/Exp7Lean/RingClass/Order71.lean": "d33d1c817064bd899d874c66b609dda34afa3de59b6ba3da1966a68fe10f84c4",
+    "Exp7Lean/Exp7Lean/RingClass/Relative71.lean": "37010df379c50fead9c1db9d073b0f2b060dc39fb556fc4ac24e6ecbb8e14186",
+    "Exp7Lean/Exp7Lean/RingClass/RingClass71.lean": "94aaed340bf468d43b9243de08a09a45de068177305a6cdf6e21a71d2f6c2ae5",
+    "Exp7Lean/Exp7Lean/RingClass/Split71.lean": "949d4c8ef00616fb71cc25963b75df25a02541bef23578b5c13848982868a6e9",
+    "Exp7Lean/Exp7Lean/RingClass/SplitSubmodules.lean": "60af7e56eda4cacafe2772ada7d18e323c1717a730dde936bb603d8506c01a3a",
+    "Exp7Lean/Exp7Lean/RingClass/Tower71.lean": "427fcba3443db0a1ca05cdbe2e27544d89e797ea960eb6bfc73dbee8c0d103c0",
+    "Exp7Lean/Exp7Lean/RingClass/Transitions71.lean": "4afba2ab6f1ed620827c51cfc17b6bb07b0137a0ec4bd4c39533fe91a580e924",
+    "Exp7Lean/Exp7Lean/Step1.lean": "a1e03fdd665d455f9c3b66fb8fb050149af809417323e1c78cde59d8e4f56d7d",
+    "Exp7Lean/lake-manifest.json": "76c5d718f19542e45bcb03c0c338d12aaacb91db84c1168b8e1ce96b52f7245c",
+    "Exp7Lean/lakefile.toml": "d2878f98323d801fce464d1aae6a5929597e57f213e907afbde6bb7840f4d0f8",
+    "Exp7Lean/lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "research/bsd-cm-ideal-action/verify.py": "c07fe34d3b065a9ddb47cacf94c2f9584e5d977018ca3fea88a26908d530687b"
+  },
+  "started_utc": "2026-11-28T23:22:15.967923+00:00",
+  "status": "passed",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1"
+}
