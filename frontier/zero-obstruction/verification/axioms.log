@@ -125,3 +125,8 @@
 'Exp7.Frontier.rowCubicPieces_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exp7.Frontier.rowTruncatedCubic_zero_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exp7.Frontier.smoothCorrelation_row_eq_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.rowTruncatedCubic_deficit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.smoothCorrelation_row_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.aKer_mul_le_arch_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.smoothCorrelation_row_arch_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.row_height60_zero_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
