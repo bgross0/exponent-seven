@@ -151,4 +151,8 @@ example : 1 / (60 : ℝ) ^ 4 ≤ (7321 / 12960000) / (61 ^ 2 + 60 ^ 2) := by
 #print axioms smoothCorrelation_row_arch_estimate
 #print axioms row_height60_zero_obstruction
 
+#print axioms smoothH_low_strip
+#print axioms smoothH_row_low_zero
+#print axioms zeroRow_height60_obstruction
+
 end Exp7.Frontier

@@ -41,10 +41,11 @@ zeros by an arbitrary finite list or introduce a new L-function model.
 | `SmoothedAdmissible.lean` | Fourier and cosine inversion; spectral integral `2*pi`; `abs f <= 1`; `WeilAdmissible` for the concrete kernel and the exact row parameters. The unconditional damped formula is instantiated for every natural `X > 1`. |
 | `SmoothedCubic.lean` | The actual correlation equals the exact truncated cube sum for every real argument and natural `X > 1`. All seven closed polynomial cells agree with it, including both evaluations at every shared endpoint. |
 | `SmoothedArch.lean` | Absolute integrability and the exact row bound `J ≤ 14/(3N)`. The height-60 theorem uses this bound, the verifier’s low-loss coefficient and the proven high-zero estimate. |
+| `SmoothedLow.lean` | The exact low-zero bound for every row cutoff through one million. Each of the four listed rows discharges both transform estimates and the inert cutoff in the height-60 theorem. |
 | `Rows.lean` | The four exact integer intervals cover `[39*10^29, 10^162]`, each cutoff satisfies `4*X^7 < Qmin`, and every hypothetical exponent-seven field in the range supplies an inert row. |
 
-There are 132 named theorems, plus three exact numerical regression examples.
-`Checks.lean` prints all 132 theorem axiom dependencies. The only permitted
+There are 135 named theorems, plus three exact numerical regression examples.
+`Checks.lean` prints all 135 theorem axiom dependencies. The only permitted
 axioms are `propext`, `Classical.choice`, and `Quot.sound`. Hypotheses of the
 conditional assembly theorem are still hypotheses even though they do not
 appear in the axiom list.
@@ -75,11 +76,11 @@ Complex sinc is defined by the analytic divided difference of sine, so these
 formulas include zero without a division-by-zero convention. For nonzero z,
 Lean proves the equivalent closed formulas in the historical audit.
 
-The row theorem `row_height60_zero_obstruction` uses the real correlation and
-the real part of the smoothed transform evaluated at each actual zero. Its
-analytic inputs are the undamped explicit formula and the low-zero estimate.
-Its numerical input is a strict margin involving the exact zero masses.
-The high-zero estimate and the archimedean bound follow from proved theorems.
+For each of the four listed rows, `zeroRow_height60_obstruction` requires
+two inputs: the undamped explicit formula and a strict numerical margin
+involving the exact zero masses. The theorem takes `IsExp7 q` and the
+row's lower conductor bound, obtains the inert cutoff, and supplies the
+archimedean, low-zero and high-zero estimates for the actual transform.
 
 For `x >= 0`, the spatial function is `-x/b` on `[0,b]`, `-1` on
 `[b,a-b]`, `(x-a-b)/(2b)` on `[a-b,a+b]`, and zero beyond. Its squared
@@ -109,6 +110,17 @@ Beyond the support, the same inequality follows from `f(u)=0`. For positive
 `14/9` on the positive half-line. Combining the two bounds proves absolute
 integrability and `Jterm f ≤ 14/(3N)`, the budget used by the integer verifier.
 
+For a complex frequency `z = t + iη`, oddness expresses the real part of
+`G(z)` as twice a cosine integral on the positive half-line. Its weight
+at `e = |η|` is `-g(x) sinh(e x)`. Taking absolute values and evaluating
+at `z = i d` gives the first term of `haarLowLoss` after squaring and
+dividing by `N`. The weight rises to `sinh(e(a-b))` at `a-b`, then falls
+to zero. Applying the second mean value theorem on both intervals cancels
+the common endpoint and proves `|t Re G(z)| ≤ 4 sinh(d(a-b))`. These two
+bounds give the verifier's exact coefficient even at `t = 0`. Lean checks
+the sufficient taper conditions `7b ≤ a` and `d(a+b) ≤ 1` for every
+integer cutoff from 2 to one million at `d = 1/100`.
+
 ## What remains
 
 1. Derive the undamped identity retaining the full zero sum. Continue an
@@ -116,17 +128,13 @@ integrability and `Jterm f ≤ 14/(3N)`, the budget used by the integer verifier
    rather than substituting zero damping into the positive-width Poisson formula.
    Absolute convergence at the final zero sum is proved, but does not by itself
    justify analytic continuation.
-2. Prove the exact low-zero shape and total-variation bound. The high-zero
-   quartic bound is already proved and supplied by
-   `smoothH_zero_obstruction_of_inert_certificate`; the low-zero estimate
-   remains an explicit hypothesis.
-3. Bound the real logarithmic derivatives and gamma terms numerically to
+2. Bound the real logarithmic derivatives and gamma terms numerically to
    convert `logDerivativeMass q 2` and `logDerivativeMass q 61` into the
    conductor-only mass bounds used by the integer verifier. The current
    mass theorems retain the exact analytic quantities.
-4. Certify the four finite prime-power sums and strict row margins in Lean,
+3. Certify the four finite prime-power sums and strict row margins in Lean,
    including a prime table through one million.
-5. Apply the height-60 row theorem with those proofs across the covered
+4. Apply the height-60 row theorem with those proofs across the covered
    intervals, then connect the existing fundamental-discriminant reduction.
 
 Even after these steps, excluding the forced low, off-line zero uniformly is
@@ -146,7 +154,7 @@ python3 frontier/zero-obstruction/verify.py
 ```
 
 The script builds the focused frontier target, checks the root import,
-replays all 19 frontier modules with `leanchecker` against compiled imports, audits
+replays all 20 frontier modules with `leanchecker` against compiled imports, audits
 the printed axiom dependencies, runs the seven integer arithmetic tests,
 and reproduces all four rows. It records source hashes, commands, results
 and logs in `verification/`. This does not rebuild the old class-group search
