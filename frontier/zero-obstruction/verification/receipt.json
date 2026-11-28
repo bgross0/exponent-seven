@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "started_utc": "2026-11-28T22:21:50.093442+00:00",
-  "head_before_verification": "f535fa09169a5c8da511ac4bc1f0d740837a3154",
+  "started_utc": "2026-11-28T22:55:48.798892+00:00",
+  "head_before_verification": "81eaef9611b8505b8ce9c1e52f6f50c85dcbc431",
   "toolchain": "leanprover/lean4:v4.37.0-rc1",
   "historical_frontier_commit": "462b231fb1fdd3133de798e2d89501434a86e1a3",
   "scope": "Focused build and new-module kernel replay against compiled imports; no fresh class-group search rebuild; no full height-60 formalization",
@@ -24,12 +24,15 @@
     "Exp7Lean/Exp7Lean/Frontier/SmoothedCubic.lean": "84a251c05a378df642432b93290abc0a49a31fe894c8fac72f069adb5ff9af34",
     "Exp7Lean/Exp7Lean/Frontier/SmoothedArch.lean": "de9ecbb95e359071ed36596f5b370dce4090ec73ec82725299fa185c9764b856",
     "Exp7Lean/Exp7Lean/Frontier/SmoothedLow.lean": "0810b5d8a2de236eef4ebe563712675867f73b924948c728f72d0e5c4f7b9082",
-    "Exp7Lean/Exp7Lean/Frontier/All.lean": "560297de86e2c098b790fa317e5153609b67aa769823e9a7416b9f50cc251f33",
-    "Exp7Lean/Exp7Lean/Frontier/Checks.lean": "d852e40f27573e7968a6dac9cbbfb469d8986c53dbc78fa684cec6888d61253e",
+    "Exp7Lean/Exp7Lean/Frontier/CosineLaplace.lean": "a4357511d1169569ee116482000eebc402808be9d8b427e65c2481db8613979d",
+    "Exp7Lean/Exp7Lean/Frontier/PoissonLaplace.lean": "4f0e877b7979d005efae237d52ea09038bcab5a4b630801961782fd32ee76b5f",
+    "Exp7Lean/Exp7Lean/Frontier/Undamped.lean": "06579aeeff35fa7d06c914038ba00b04a506c41f52a4bb22f4b1b69a50fa2d47",
+    "Exp7Lean/Exp7Lean/Frontier/All.lean": "beba869394a12112781abe4ba999889f3210e0eb1c4a3fa61aa8b3d875a706c3",
+    "Exp7Lean/Exp7Lean/Frontier/Checks.lean": "8c60e49a37573ad80a9ab59d8187bc84130bc0bdc6bed5e4b696685abe4cb505",
     "Exp7Lean/Exp7Lean.lean": "386a4f0d962fd3d93fb2a35ed1ea027ab08e31c1de7d37215661c4fedad7e007",
     "Exp7Lean/lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
     "Exp7Lean/lake-manifest.json": "76c5d718f19542e45bcb03c0c338d12aaacb91db84c1168b8e1ce96b52f7245c",
-    "frontier/zero-obstruction/verify.py": "bcfbfeb87a9760c0fdb08d5942cb6ce40ddcabf4db2966cf13fdd6e8379b2b47",
+    "frontier/zero-obstruction/verify.py": "943bf8b081ef53df6b8d8461674d395d103560c1e44b2fbdb281664da8d3e0c1",
     "frontier/zero-integer/verify.py": "8da1ed4d73b4782c2815f6afe0b3a29dc3c2bea2134db99dce39775eb2f4c2b0",
     "frontier/zero-integer/test_verify.py": "4978d2139b36f8d6f68da5b52334b1ad2cfca8a9e5a5fdbd2fbb273a6e91d93d",
     "frontier/zero-integer/result.json": "572a14fba5ec54ef214ed0095d16632b6f2ef541f2cd16170d870cd34ba4afc6",
@@ -45,7 +48,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 10.837,
+      "seconds": 19.302,
       "log": "verification/build.log"
     },
     {
@@ -58,7 +61,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 1.601,
+      "seconds": 3.227,
       "log": "verification/root-import.log"
     },
     {
@@ -71,7 +74,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 1.822,
+      "seconds": 2.278,
       "log": "verification/axioms.log"
     },
     {
@@ -85,7 +88,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.762,
+      "seconds": 3.079,
       "log": "verification/kernel-Pointwise.log"
     },
     {
@@ -99,7 +102,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.842,
+      "seconds": 2.827,
       "log": "verification/kernel-DampedFormula.log"
     },
     {
@@ -113,7 +116,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.819,
+      "seconds": 2.798,
       "log": "verification/kernel-ZeroMass.log"
     },
     {
@@ -141,7 +144,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.792,
+      "seconds": 2.785,
       "log": "verification/kernel-Obstruction.log"
     },
     {
@@ -155,7 +158,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.751,
+      "seconds": 4.89,
       "log": "verification/kernel-Rows.log"
     },
     {
@@ -169,7 +172,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.802,
+      "seconds": 2.83,
       "log": "verification/kernel-ComplexTransform.log"
     },
     {
@@ -183,7 +186,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 4.617,
+      "seconds": 4.912,
       "log": "verification/kernel-SmoothedKernel.log"
     },
     {
@@ -197,7 +200,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 3.184,
+      "seconds": 2.736,
       "log": "verification/kernel-SmoothedCorrelation.log"
     },
     {
@@ -211,7 +214,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.798,
+      "seconds": 2.728,
       "log": "verification/kernel-SmoothedDecay.log"
     },
     {
@@ -225,7 +228,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.804,
+      "seconds": 2.756,
       "log": "verification/kernel-SmoothedSum.log"
     },
     {
@@ -239,7 +242,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.779,
+      "seconds": 2.765,
       "log": "verification/kernel-SmoothedShape.log"
     },
     {
@@ -253,7 +256,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.765,
+      "seconds": 2.781,
       "log": "verification/kernel-SmoothedNorm.log"
     },
     {
@@ -267,7 +270,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 3.498,
+      "seconds": 2.729,
       "log": "verification/kernel-SmoothedSupport.log"
     },
     {
@@ -281,7 +284,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 4.137,
+      "seconds": 2.785,
       "log": "verification/kernel-SmoothedAdmissible.log"
     },
     {
@@ -295,7 +298,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.976,
+      "seconds": 2.924,
       "log": "verification/kernel-SmoothedCubic.log"
     },
     {
@@ -309,7 +312,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.904,
+      "seconds": 2.829,
       "log": "verification/kernel-SmoothedArch.log"
     },
     {
@@ -323,8 +326,50 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.873,
+      "seconds": 2.859,
       "log": "verification/kernel-SmoothedLow.log"
+    },
+    {
+      "label": "kernel-CosineLaplace",
+      "command": [
+        "/home/ben/exp7-bridge30000/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Frontier.CosineLaplace"
+      ],
+      "cwd": "Exp7Lean",
+      "exit_code": 0,
+      "seconds": 2.817,
+      "log": "verification/kernel-CosineLaplace.log"
+    },
+    {
+      "label": "kernel-PoissonLaplace",
+      "command": [
+        "/home/ben/exp7-bridge30000/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Frontier.PoissonLaplace"
+      ],
+      "cwd": "Exp7Lean",
+      "exit_code": 0,
+      "seconds": 4.953,
+      "log": "verification/kernel-PoissonLaplace.log"
+    },
+    {
+      "label": "kernel-Undamped",
+      "command": [
+        "/home/ben/exp7-bridge30000/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Frontier.Undamped"
+      ],
+      "cwd": "Exp7Lean",
+      "exit_code": 0,
+      "seconds": 2.844,
+      "log": "verification/kernel-Undamped.log"
     },
     {
       "label": "kernel-All",
@@ -337,7 +382,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.705,
+      "seconds": 2.68,
       "log": "verification/kernel-All.log"
     },
     {
@@ -351,7 +396,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.879,
+      "seconds": 2.694,
       "log": "verification/kernel-Checks.log"
     },
     {
@@ -364,7 +409,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 4.295,
+      "seconds": 2.437,
       "log": "verification/cubic-binding.log"
     },
     {
@@ -375,7 +420,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "seconds": 0.312,
+      "seconds": 0.316,
       "log": "verification/integer-tests.log"
     },
     {
@@ -386,7 +431,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "seconds": 2.385,
+      "seconds": 2.39,
       "log": "verification/integer-replay.log"
     }
   ],
@@ -1061,6 +1106,46 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "differentiable_cosineLaplace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "contDiff_rowCorrelation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "cosineLaplace_weight_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "poisson_pair_eq_cosine_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "cosineLaplace_ofReal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "differentiable_continuedZeroSide": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "smoothed_row_undamped_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "zeroRow_height60_of_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "integer_replay_matches_historical_result_except_timings": true,
@@ -1101,8 +1186,11 @@
     "SmoothedCubic": "9043af24e49ce0c00cef70042c7c3d38076a13513fc8bdbccda65bb21f433dab",
     "SmoothedArch": "623f40077fcb9cee9d134ffe48147ad1ff84837c4e85773fbfe1a8d90485c3b3",
     "SmoothedLow": "dcb848ce87602709f83e56b5a717ae7c196b3a333101a80cd7d64845e07d15ff",
-    "All": "ad4a3552c88692fa55055dff99f059cfed86435e84b7eaebb1e70e53e418b3e6",
-    "Checks": "b8339c8271f31f377d03a389fc90a548ef029dcb07513ba6eb16b56a9b85f41e"
+    "CosineLaplace": "e67457a8d2d12bedfc7377f1739dda9035ea47febb60fa894081834226998851",
+    "PoissonLaplace": "16b0515defa14f5519ef6eacc196283ae86262dd189d6a2e7e43896e539cacc3",
+    "Undamped": "7d4e20f3744dab58012d2670d5be6a77eadaab86a9a796ff7713065a1068d951",
+    "All": "3e746b4437de33d12a8d0c4c7080f81ed25f143626d62898195861e665dcdc9b",
+    "Checks": "161fba1d146c86a678a36ec66bb121ec2498607518c8a15a3144ae58b8b04bef"
   },
-  "finished_utc": "2026-11-28T22:23:11.860355+00:00"
+  "finished_utc": "2026-11-28T22:57:29.569736+00:00"
 }
