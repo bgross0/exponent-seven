@@ -1,11 +1,13 @@
 # Zero obstruction with the certified smoothed Haar cubic
 
-Lean proves the **undamped explicit formula without GRH** for the smoothed
-Haar kernel used by the integer verifier. For every prime `q ≡ 3 (mod 4)`
-and integer cutoff `X > 1`, the sum over the actual L-function zeros,
-with multiplicity and horizontal position retained, equals the arithmetic
-side. For each of the four rows, a strict margin involving the exact zero
-masses is the remaining input to the height-60 obstruction theorem.
+For any negative fundamental discriminant `D` with
+`39 × 10^29 ≤ |D| ≤ 10^162`, Lean proves that class group exponent seven
+forces `D = -q` for a prime `q ≡ 3 (mod 4)` and forces a zero of the actual
+quadratic Dirichlet L-function of that conductor with **`0.51 < Re ρ < 1`
+and `|Im ρ| ≤ 60`**. The proof uses neither GRH nor an external zero table.
+The prime-conductor theorem is `exp7_forces_height60_zero` and the
+discriminant theorem is `fundamental_exp7_forces_height60_zero`.
+Both are in [Height60.lean](../../Exp7Lean/Exp7Lean/Frontier/Height60.lean).
 
 This work continues the height-60 argument in commit
 `462b231fb1fdd3133de798e2d89501434a86e1a3` on `grh-import-audit`, beyond the
@@ -44,11 +46,15 @@ zeros by an arbitrary finite list or introduce a new L-function model.
 | `SmoothedLow.lean` | The exact low-zero bound for every row cutoff through one million. Each of the four listed rows discharges both transform estimates and the inert cutoff in the height-60 theorem. |
 | `CosineLaplace.lean` | The compact cosine–Laplace transform is entire in the damping parameter. Two spatial integrations by parts give uniform inverse-square decay on bounded parameter sets. The row cubic is twice continuously differentiable at every knot. |
 | `PoissonLaplace.lean` | In the positive-width region the Poisson pairing equals the compact spatial integral, including its exact normalization. |
-| `Undamped.lean` | The zero series is entire in the damping parameter. Multiplicity-preserving reflection gives the actual undamped row formula. Each of the four rows then needs only its strict margin. |
+| `Undamped.lean` | The zero series is entire in the damping parameter. Multiplicity-preserving reflection gives the actual undamped row formula. The resulting identity supplies the analytic side of each row inequality. |
+| `ConductorMass.lean` | Conductor-only upper bounds at 2 and 61 using the actual logarithmic derivative and digamma values. A single strict inequality for the inert sum suffices on each conductor interval. |
+| `RowBudgets.lean` | Four kernel-checked sufficient thresholds for those inequalities. |
+| `FinitePrimeSum.lean`, `PrimeTotals/` | The certified integer evaluator bounds the real von Mangoldt sum. The eleven certificate modules check every prime base and supported power through the four cutoffs. |
+| `Height60.lean` | The uniform obstruction for prime conductors and fundamental discriminants, with all row estimates supplied. |
 | `Rows.lean` | The four exact integer intervals cover `[39*10^29, 10^162]`, each cutoff satisfies `4*X^7 < Qmin`, and every hypothetical exponent-seven field in the range supplies an inert row. |
 
-There are 143 named theorems, plus three exact numerical regression examples.
-`Checks.lean` prints all 143 theorem axiom dependencies. The only permitted
+There are 166 named theorems, plus three exact numerical regression examples.
+`Checks.lean` prints all 166 theorem axiom dependencies. The only permitted
 axioms are `propext`, `Classical.choice`, and `Quot.sound`. Hypotheses of the
 conditional assembly theorem are still hypotheses even though they do not
 appear in the axiom list.
@@ -79,10 +85,26 @@ Complex sinc is defined by the analytic divided difference of sine, so these
 formulas include zero without a division-by-zero convention. For nonzero z,
 Lean proves the equivalent closed formulas in the historical audit.
 
-For each listed row, `zeroRow_height60_of_margin` takes `IsExp7 q`, the
-lower conductor bound, and the strict margin involving `logDerivativeMass q 2`
-and `logDerivativeMass q 61`. It yields a zero of the actual L-function with
-`Re ρ > 0.51` and `|Im ρ| ≤ 60`.
+For `σ ≥ 2`, the absolutely convergent Dirichlet series gives
+`|Re (L′/L)(σ)| ≤ 1/2 + 3 log(2)/4` by summing `log(n)/n²`.
+Evaluating the gamma factor gives `2 M(2) ≤ log(q) + 1` and
+`M(61)/60 ≤ (log(q) − log(π) + H₃₀ − γ + 4)/120`, where
+`M(σ) = logDerivativeMass q σ`. Substitution at the upper endpoint of
+each row gives the strict thresholds below.
+
+| Prime cutoff X | Upper conductor endpoint | Sufficient threshold | Integer lower endpoint for the inert sum, rounded down to six decimals |
+| ---: | ---: | ---: | ---: |
+| 19,000 | 10³² | 76 | 76.650521 |
+| 30,000 | 10⁴⁰ | 95.25 | 95.424837 |
+| 100,000 | 10⁶⁰ | 150 | 168.193072 |
+| 1,000,000 | 10¹⁶² | 420 | 484.511342 |
+
+At scale `10²⁰`, each block checks the integer lower endpoint of the signed
+sum over its prime powers. Twice the block total divided by the scale gives
+the lower endpoint displayed above. The verifier checks primality for every
+base below the cutoff. For bases above 1000 it uses the fact that every
+composite up to one million has a divisor in `1000!`. The Lean proof of
+`inertSum_four_rows` uses the exact integers before decimal rounding.
 
 For `x >= 0`, the spatial function is `-x/b` on `[0,b]`, `-1` on
 `[b,a-b]`, `(x-a-b)/(2b)` on `[a-b,a+b]`, and zero beyond. Its squared
@@ -136,18 +158,11 @@ integer cutoff from 2 to one million at `d = 1/100`.
 
 ## What remains
 
-1. Bound the real logarithmic derivatives and gamma terms numerically to
-   convert `logDerivativeMass q 2` and `logDerivativeMass q 61` into the
-   conductor-only mass bounds used by the integer verifier. The current
-   mass theorems retain the exact analytic quantities.
-2. Certify the four finite prime-power sums and strict row margins in Lean,
-   including a prime table through one million.
-3. Apply the height-60 row theorem with those proofs across the covered
-   intervals, then connect the existing fundamental-discriminant reduction.
-
-Even after these steps, excluding the forced low, off-line zero uniformly is
-a further mathematical problem. The necessary-condition theorem would not
-itself prove unconditional exclusion of exponent-seven fields.
+The implication gives a finite-height target for any proposed counterexample
+in the stated conductor range. To exclude exponent seven there without GRH,
+one must still rule out such zeros for the relevant characters or exclude the
+fields by a different arithmetic argument. The theorem does not exhibit a
+field of exponent seven in this range or an off-line zero.
 
 The normalization of the undamped identity agrees with the normalization in
 [Carneiro et al., Lemma 9, equation (3.1)](https://arxiv.org/html/2404.08380v2#S3).
@@ -162,7 +177,7 @@ python3 frontier/zero-obstruction/verify.py
 ```
 
 The script builds the focused frontier target, checks the root import,
-replays all 23 frontier modules with `leanchecker` against compiled imports, audits
+replays all 38 frontier modules with `leanchecker` against compiled imports, audits
 the printed axiom dependencies, runs the seven integer arithmetic tests,
 and reproduces all four rows. It records source hashes, commands, results
 and logs in `verification/`. This does not rebuild the old class-group search
@@ -178,5 +193,6 @@ The reproduced height-60 residual lower endpoints are:
 | 100,000 | 23.119888 |
 | 1,000,000 | 75.929004 |
 
-These are outward-rounded Python integer-interval results, not yet formally
-certified inequalities. `integer-replay.json` retains the complete run.
+These residuals come from the independent outward-rounded Python computation.
+The Lean proof certifies the sufficient thresholds in the table above.
+`integer-replay.json` retains the complete Python run.

@@ -7,3 +7,4 @@ import Exp7Lean.Frontier.SmoothedCubic
 import Exp7Lean.Frontier.SmoothedArch
 import Exp7Lean.Frontier.SmoothedLow
 import Exp7Lean.Frontier.Undamped
+import Exp7Lean.Frontier.Height60

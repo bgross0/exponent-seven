@@ -20,7 +20,7 @@ private lemma coeff_zero : coeff q 0 = 0 := by
   simp [coeff]
 
 /-- `|Λ(n) χ(n)| ≤ Λ(n)` since the Legendre symbol takes values in `{-1, 0, 1}`. -/
-private lemma abs_coeff_le (n : ℕ) : |coeff q n| ≤ ArithmeticFunction.vonMangoldt n := by
+lemma abs_coeff_le (n : ℕ) : |coeff q n| ≤ ArithmeticFunction.vonMangoldt n := by
   have hΛ : (0 : ℝ) ≤ ArithmeticFunction.vonMangoldt n := ArithmeticFunction.vonMangoldt_nonneg
   have hχ : |(legendreSym q n : ℝ)| ≤ 1 := by
     have hdef : legendreSym q n = quadraticChar (ZMod q) ((n : ℤ) : ZMod q) := rfl

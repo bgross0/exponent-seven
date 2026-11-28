@@ -210,7 +210,7 @@ The search prints one line per prime and ends with `DONE survivors 0`. The Lean 
 
 Research branches and ongoing work:
 
-- `frontier-zero-obstruction`: the original draft was strengthened to height 60 on `grh-import-audit`, with an analytic audit and an independent integer verifier. The [formal continuation](frontier/zero-obstruction/README.md) proves the undamped explicit formula without GRH for the actual row kernel, the smoothed-Haar complex transform, exact normalization, Fourier inversion and admissibility, the exact seven-cell cubic and its archimedean bound, absolute convergence, the exact low-zero bound for all four rows, high-zero decay, zero-mass bounds, reflection, row coverage and conditional obstruction assembly. The remaining input to the height-60 theorem is a strict margin for each row. Its Lean certificate requires conductor-only bounds for the zero masses and certified finite prime-power sums.
+- `frontier-zero-obstruction`: the [formal height-60 theorem](frontier/zero-obstruction/README.md) proves, without GRH, that every negative fundamental discriminant of class group exponent seven in `39 × 10^29 ≤ |D| ≤ 10^162` would force a zero of its own quadratic Dirichlet L-function with `Re ρ > 0.51` and `|Im ρ| ≤ 60`. The proof includes the undamped explicit formula, conductor bounds for the zero masses, and four kernel-checked prime-power sums. Excluding such a field unconditionally in this range still requires an additional argument.
 - `explicit-formula-wip`, `lean-sieve-handoff`, `sieve-reduction-audit`, `independent-audit`: earlier working branches, merged into `main`.
 
 ## License

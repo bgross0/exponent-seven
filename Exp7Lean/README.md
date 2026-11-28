@@ -24,7 +24,7 @@ In a Lean 4.35 workspace that builds `grh-compact` at `lsernau/grh-lean@72fead1`
 
 | Step | Status |
 |---|---|
-| Low-height zero obstruction: unconditional analytic foundation | **proved** (`Frontier/All.lean`): undamped explicit formula without GRH for the row kernel, the actual smoothed-Haar complex transform, entire extension, exact normalization, Fourier inversion, admissibility, the exact seven-cell cubic and its archimedean bound, absolute zero-sum convergence, the exact four-row low-zero bound, high-zero decay, weighted zero masses and conditional obstruction assembly. The remaining row-margin certificates require conductor-only zero-mass bounds and finite prime-power sums. [Proof boundary and verification](../frontier/zero-obstruction/README.md) |
+| Low-height zero obstruction for exponent seven, without GRH | **proved** (`Frontier/Height60.lean`). Any negative fundamental discriminant with `39 × 10^29 ≤ abs D ≤ 10^162` and class group exponent seven forces a zero of its quadratic L-function with `Re ρ > 0.51` and `abs (Im ρ) ≤ 60`. All four prime-power estimates are kernel-checked. [Proof and verification](../frontier/zero-obstruction/README.md) |
 | Least split prime: no norm representations or trivial class powers at exponents 1, 3, 5, 7, for every prime conductor `q >= QLOW`, assuming GRH | **proved** (`Arithmetic/LeastSplitFull.lean`), with the existing high search supplied; the order-at-least-nine conclusion still takes oddness of the order as an explicit input. [Proof and validation](../frontier/least-split-exclusion/README.md) |
 | Step 0, genus theory (fundamental `D` to prime `q`) | **proved** (`Genus/Main.lean`) |
 | Step 1, class group to norm equation | **proved** for Mathlib's `ClassGroup` (`Step1.lean`) |

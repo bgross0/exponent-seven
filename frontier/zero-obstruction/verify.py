@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Reproduce the frontier milestone without rebuilding class-group searches."""
 
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import re
@@ -17,12 +18,16 @@ ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "Exp7Lean"
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "verification"
+PRIME_MODULES = [f"PrimeTotals.Row{x}" for x in (19000, 30000, 100000)] + [
+    f"PrimeTotals.Million{i}" for i in range(8)
+]
 MODULES = [
     "Pointwise", "DampedFormula", "ZeroMass", "ZeroLoss", "Obstruction", "Rows",
     "ComplexTransform", "SmoothedKernel", "SmoothedCorrelation", "SmoothedDecay",
     "SmoothedSum", "SmoothedShape", "SmoothedNorm", "SmoothedSupport",
     "SmoothedAdmissible", "SmoothedCubic", "SmoothedArch", "SmoothedLow",
-    "CosineLaplace", "PoissonLaplace", "Undamped", "All", "Checks"
+    "CosineLaplace", "PoissonLaplace", "Undamped", "ConductorMass", "RowBudgets",
+    "FinitePrimeSum", *PRIME_MODULES, "Height60", "All", "Checks"
 ]
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
@@ -73,9 +78,12 @@ theorem verifier_hornerCells (t : ℝ) : rowCubicPieces t = [{", ".join(cells)}]
 def main():
     lake = shutil.which("lake") or str(Path.home() / ".elan/bin/lake")
     OUT.mkdir(exist_ok=True)
-    paths = [PROJECT / "Exp7Lean/Frontier" / f"{m}.lean" for m in MODULES]
+    paths = [PROJECT / "Exp7Lean/Frontier" / (m.replace(".", "/") + ".lean") for m in MODULES]
     paths += [PROJECT / "Exp7Lean.lean", PROJECT / "lean-toolchain",
-              PROJECT / "lake-manifest.json", Path(__file__),
+              PROJECT / "lake-manifest.json", PROJECT / "Exp7Lean/Analytic/EF/DirichletSeries.lean",
+              PROJECT / "Exp7Lean/Fundamental.lean", PROJECT / "Exp7Lean/Rows/InertSum.lean",
+              PROJECT / "Exp7Lean/Numerics/Interval.lean", PROJECT / "Exp7Lean/Numerics/PrimeSum.lean",
+              Path(__file__),
               ROOT / "frontier/zero-integer/verify.py",
               ROOT / "frontier/zero-integer/test_verify.py",
               ROOT / "frontier/zero-integer/result.json",
@@ -88,8 +96,8 @@ def main():
             ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
         "toolchain": (PROJECT / "lean-toolchain").read_text().strip(),
         "historical_frontier_commit": "462b231fb1fdd3133de798e2d89501434a86e1a3",
-        "scope": "Focused build and new-module kernel replay against compiled imports; "
-                 "no fresh class-group search rebuild; no full height-60 formalization",
+        "scope": "Height-60 implication for fundamental discriminants, including all four prime sums. "
+                 "Focused kernel replay against compiled imports. Class-group searches use the existing build.",
         "source_sha256": source_hashes,
         "commands": [],
     }
@@ -111,6 +119,10 @@ def main():
         return log.read_text()
 
     try:
+        # Bound memory on a fresh build of the independent numerical blocks.
+        for i in range(0, len(PRIME_MODULES), 3):
+            targets = ["Exp7Lean.Frontier." + m for m in PRIME_MODULES[i:i + 3]]
+            run(f"build-prime-group-{i // 3 + 1}", [lake, "build", *targets], PROJECT)
         run("build", [lake, "build", "Exp7Lean.Frontier.Checks"], PROJECT)
         run("root-import", [lake, "env", "lean", "Exp7Lean.lean"], PROJECT)
         axioms = run("axioms", [lake, "env", "lean", "Exp7Lean/Frontier/Checks.lean"], PROJECT)
@@ -133,9 +145,18 @@ def main():
         if declarations != expected:
             raise RuntimeError("Not every declared frontier theorem has an axiom check")
         receipt["theorem_axioms"] = found
+
+        def replay(module):
+            name = f"Exp7Lean.Frontier.{module}"
+            log = run(f"kernel-{module}", [lake, "env", "leanchecker", "-v", name], PROJECT)
+            if f"replaying {name}" not in log.splitlines():
+                raise RuntimeError(f"Kernel replay missing for {name}")
+
         for module in MODULES:
-            run(f"kernel-{module}", [lake, "env", "leanchecker", "-v",
-                                     f"Exp7Lean.Frontier.{module}"], PROJECT)
+            if module not in PRIME_MODULES:
+                replay(module)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            list(pool.map(replay, PRIME_MODULES))
         run("cubic-binding", [lake, "env", "lean", "--stdin"], PROJECT, stdin=cubic_table_checks())
         run("integer-tests", [sys.executable, "frontier/zero-integer/test_verify.py"], ROOT)
         numeric_text = run("integer-replay", [sys.executable, "frontier/zero-integer/verify.py"], ROOT)
@@ -150,8 +171,9 @@ def main():
         }
         if {str(p.relative_to(ROOT)): digest(p) for p in paths} != source_hashes:
             raise RuntimeError("A source file changed during verification")
+        olean_root = PROJECT / ".lake/build/lib/lean/Exp7Lean/Frontier"
         receipt["module_olean_sha256"] = {
-            m: digest(PROJECT / ".lake/build/lib/lean/Exp7Lean/Frontier" / f"{m}.olean")
+            m: digest(olean_root / (m.replace(".", "/") + ".olean"))
             for m in MODULES
         }
         receipt["status"] = "passed"

@@ -164,4 +164,28 @@ example : 1 / (60 : ℝ) ^ 4 ≤ (7321 / 12960000) / (61 ^ 2 + 60 ^ 2) := by
 #print axioms smoothed_row_undamped_formula
 #print axioms zeroRow_height60_of_margin
 
+#print axioms re_logDerivative_le
+#print axioms conductorMass_two_le
+#print axioms conductorMass_sixtyOne_le
+#print axioms zeroRow_height60_of_prime_sum
+#print axioms requiredPrimeSum_bounds
+#print axioms primeChunk_split
+#print axioms primeChunk_join
+#print axioms inertSum_ge_of_primeChunk
+#print axioms primeTotal19000
+#print axioms primeTotal30000
+#print axioms primeTotal100000
+#print axioms primeTotal1000000Part0
+#print axioms primeTotal1000000Part1
+#print axioms primeTotal1000000Part2
+#print axioms primeTotal1000000Part3
+#print axioms primeTotal1000000Part4
+#print axioms primeTotal1000000Part5
+#print axioms primeTotal1000000Part6
+#print axioms primeTotal1000000Part7
+#print axioms primeTotal1000000
+#print axioms inertSum_four_rows
+#print axioms exp7_forces_height60_zero
+#print axioms fundamental_exp7_forces_height60_zero
+
 end Exp7.Frontier
