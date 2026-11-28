@@ -130,3 +130,6 @@
 'Exp7.Frontier.aKer_mul_le_arch_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exp7.Frontier.smoothCorrelation_row_arch_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exp7.Frontier.row_height60_zero_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.smoothH_low_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.smoothH_row_low_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.zeroRow_height60_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

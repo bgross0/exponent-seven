@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "started_utc": "2026-11-28T22:08:03.575235+00:00",
-  "head_before_verification": "a3555e34e56102d8d5941d958d0214bf7d964bf6",
+  "started_utc": "2026-11-28T22:21:50.093442+00:00",
+  "head_before_verification": "f535fa09169a5c8da511ac4bc1f0d740837a3154",
   "toolchain": "leanprover/lean4:v4.37.0-rc1",
   "historical_frontier_commit": "462b231fb1fdd3133de798e2d89501434a86e1a3",
   "scope": "Focused build and new-module kernel replay against compiled imports; no fresh class-group search rebuild; no full height-60 formalization",
@@ -23,12 +23,13 @@
     "Exp7Lean/Exp7Lean/Frontier/SmoothedAdmissible.lean": "a880f258ccfc525f33f2166acdf4b565168316dd76d05af792cdb4e8fc53f119",
     "Exp7Lean/Exp7Lean/Frontier/SmoothedCubic.lean": "84a251c05a378df642432b93290abc0a49a31fe894c8fac72f069adb5ff9af34",
     "Exp7Lean/Exp7Lean/Frontier/SmoothedArch.lean": "de9ecbb95e359071ed36596f5b370dce4090ec73ec82725299fa185c9764b856",
-    "Exp7Lean/Exp7Lean/Frontier/All.lean": "28ecc385e57f7a460b8b231f74cfd98a30b037b1873aac3c869fa92d6118aa5d",
-    "Exp7Lean/Exp7Lean/Frontier/Checks.lean": "2b837e82ab2c614c52fd4c8d5589f74aa1c778193cc64997ca67271044a80571",
+    "Exp7Lean/Exp7Lean/Frontier/SmoothedLow.lean": "0810b5d8a2de236eef4ebe563712675867f73b924948c728f72d0e5c4f7b9082",
+    "Exp7Lean/Exp7Lean/Frontier/All.lean": "560297de86e2c098b790fa317e5153609b67aa769823e9a7416b9f50cc251f33",
+    "Exp7Lean/Exp7Lean/Frontier/Checks.lean": "d852e40f27573e7968a6dac9cbbfb469d8986c53dbc78fa684cec6888d61253e",
     "Exp7Lean/Exp7Lean.lean": "386a4f0d962fd3d93fb2a35ed1ea027ab08e31c1de7d37215661c4fedad7e007",
     "Exp7Lean/lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
     "Exp7Lean/lake-manifest.json": "76c5d718f19542e45bcb03c0c338d12aaacb91db84c1168b8e1ce96b52f7245c",
-    "Exp7Lean/../frontier/zero-obstruction/verify.py": "115de9c8420a7339e0ce5c24090344267185b83532f6b59d255613dd38dffc03",
+    "frontier/zero-obstruction/verify.py": "bcfbfeb87a9760c0fdb08d5942cb6ce40ddcabf4db2966cf13fdd6e8379b2b47",
     "frontier/zero-integer/verify.py": "8da1ed4d73b4782c2815f6afe0b3a29dc3c2bea2134db99dce39775eb2f4c2b0",
     "frontier/zero-integer/test_verify.py": "4978d2139b36f8d6f68da5b52334b1ad2cfca8a9e5a5fdbd2fbb273a6e91d93d",
     "frontier/zero-integer/result.json": "572a14fba5ec54ef214ed0095d16632b6f2ef541f2cd16170d870cd34ba4afc6",
@@ -44,7 +45,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 10.25,
+      "seconds": 10.837,
       "log": "verification/build.log"
     },
     {
@@ -57,7 +58,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 1.559,
+      "seconds": 1.601,
       "log": "verification/root-import.log"
     },
     {
@@ -70,7 +71,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 1.815,
+      "seconds": 1.822,
       "log": "verification/axioms.log"
     },
     {
@@ -84,7 +85,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 3.087,
+      "seconds": 2.762,
       "log": "verification/kernel-Pointwise.log"
     },
     {
@@ -98,7 +99,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.847,
+      "seconds": 2.842,
       "log": "verification/kernel-DampedFormula.log"
     },
     {
@@ -112,7 +113,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.799,
+      "seconds": 2.819,
       "log": "verification/kernel-ZeroMass.log"
     },
     {
@@ -126,7 +127,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.81,
+      "seconds": 2.788,
       "log": "verification/kernel-ZeroLoss.log"
     },
     {
@@ -140,7 +141,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.781,
+      "seconds": 2.792,
       "log": "verification/kernel-Obstruction.log"
     },
     {
@@ -154,7 +155,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.718,
+      "seconds": 2.751,
       "log": "verification/kernel-Rows.log"
     },
     {
@@ -168,7 +169,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.799,
+      "seconds": 2.802,
       "log": "verification/kernel-ComplexTransform.log"
     },
     {
@@ -182,7 +183,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.764,
+      "seconds": 4.617,
       "log": "verification/kernel-SmoothedKernel.log"
     },
     {
@@ -196,7 +197,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.794,
+      "seconds": 3.184,
       "log": "verification/kernel-SmoothedCorrelation.log"
     },
     {
@@ -210,7 +211,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.805,
+      "seconds": 2.798,
       "log": "verification/kernel-SmoothedDecay.log"
     },
     {
@@ -224,7 +225,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.795,
+      "seconds": 2.804,
       "log": "verification/kernel-SmoothedSum.log"
     },
     {
@@ -238,7 +239,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.81,
+      "seconds": 2.779,
       "log": "verification/kernel-SmoothedShape.log"
     },
     {
@@ -252,7 +253,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.825,
+      "seconds": 2.765,
       "log": "verification/kernel-SmoothedNorm.log"
     },
     {
@@ -266,7 +267,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.774,
+      "seconds": 3.498,
       "log": "verification/kernel-SmoothedSupport.log"
     },
     {
@@ -280,7 +281,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.837,
+      "seconds": 4.137,
       "log": "verification/kernel-SmoothedAdmissible.log"
     },
     {
@@ -294,7 +295,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.999,
+      "seconds": 2.976,
       "log": "verification/kernel-SmoothedCubic.log"
     },
     {
@@ -308,8 +309,22 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.859,
+      "seconds": 2.904,
       "log": "verification/kernel-SmoothedArch.log"
+    },
+    {
+      "label": "kernel-SmoothedLow",
+      "command": [
+        "/home/ben/exp7-bridge30000/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Frontier.SmoothedLow"
+      ],
+      "cwd": "Exp7Lean",
+      "exit_code": 0,
+      "seconds": 2.873,
+      "log": "verification/kernel-SmoothedLow.log"
     },
     {
       "label": "kernel-All",
@@ -322,7 +337,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.725,
+      "seconds": 2.705,
       "log": "verification/kernel-All.log"
     },
     {
@@ -336,7 +351,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.725,
+      "seconds": 2.879,
       "log": "verification/kernel-Checks.log"
     },
     {
@@ -349,7 +364,7 @@
       ],
       "cwd": "Exp7Lean",
       "exit_code": 0,
-      "seconds": 2.5,
+      "seconds": 4.295,
       "log": "verification/cubic-binding.log"
     },
     {
@@ -360,7 +375,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "seconds": 0.323,
+      "seconds": 0.312,
       "log": "verification/integer-tests.log"
     },
     {
@@ -371,7 +386,7 @@
       ],
       "cwd": ".",
       "exit_code": 0,
-      "seconds": 2.409,
+      "seconds": 2.385,
       "log": "verification/integer-replay.log"
     }
   ],
@@ -1031,6 +1046,21 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "smoothH_low_strip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "smoothH_row_low_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "zeroRow_height60_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "integer_replay_matches_historical_result_except_timings": true,
@@ -1070,8 +1100,9 @@
     "SmoothedAdmissible": "43fecd2a41668fd4c541f5aa0c6df44ef2ae035f53b99e07477c2b2b3cf2fdd2",
     "SmoothedCubic": "9043af24e49ce0c00cef70042c7c3d38076a13513fc8bdbccda65bb21f433dab",
     "SmoothedArch": "623f40077fcb9cee9d134ffe48147ad1ff84837c4e85773fbfe1a8d90485c3b3",
-    "All": "62d63cebb64a8082b22a6fbc90f8fe9c72a7f63d0ac66b8773b7cea740f64829",
+    "SmoothedLow": "dcb848ce87602709f83e56b5a717ae7c196b3a333101a80cd7d64845e07d15ff",
+    "All": "ad4a3552c88692fa55055dff99f059cfed86435e84b7eaebb1e70e53e418b3e6",
     "Checks": "b8339c8271f31f377d03a389fc90a548ef029dcb07513ba6eb16b56a9b85f41e"
   },
-  "finished_utc": "2026-11-28T22:09:16.016327+00:00"
+  "finished_utc": "2026-11-28T22:23:11.860355+00:00"
 }
