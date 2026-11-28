@@ -133,7 +133,16 @@ That polynomial-graph theorem would still leave the geometric meaning of
 The degree-140 family has nonunit derivatives; the simple-root seven-point
 argument does not directly settle its exact edges.
 
-## Strongest arithmetic bridge target
+## Original arithmetic bridge target and current status
+
+The following was the geometric target when this data audit was first
+written. The actual ideal lattices, exact multiplier ring, ideal-class
+action, and norm-two torus maps have since been proved in `80f6865`.
+The package also proves nonsingular lattice-sum curves, Weierstrass
+point-set bijections, analytic `j`-descent, and representative-compatible
+curve-point maps with two-point fibers. See [HANDOFF.md](HANDOFF.md) for
+the exact current exports and remaining comparisons. The original target
+is retained below to explain the purpose of this data audit.
 
 Construct the actual complex lattices arising from invertible fractional
 ideals of `R_f`, and prove their multiplier ring is precisely the embedded
@@ -151,4 +160,6 @@ not establish an Artin/CM-action orientation by itself.
 
 Transporting a cyclic group to a numbered graph would not prove this
 arithmetic identification. The actual lattice and torus constructions are
-the next objects required on the geometric side.
+now available. Addition compatibility, algebraic isogeny status, and the
+comparison of the constructed invariants with the stored E389 graph remain
+further obligations; the completed point-set bijection is not one of them.

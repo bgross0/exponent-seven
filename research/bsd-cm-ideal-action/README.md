@@ -8,6 +8,15 @@ Weierstrass functions, defined by the lattice sums.
 Base: `116c75221a7f6a5ff4ffcd75d9debd9dccf1842c`, branch
 `bsd-ring-class-foundations`. Development branch: `bsd-cm-period-curve`.
 
+**Workstream complete; handed off for review and integration in
+[PR #11](https://github.com/bgross0/exponent-seven/pull/11).** The verified
+proof commit is `80f686513d3b1112d289864e95a3da5c852d10b7`. The final
+documentation closeout preserves its proof sources and original verification
+receipt. Start with [HANDOFF.md](HANDOFF.md) for the dependency stack,
+successor instructions, exact remaining obligations, and stopping state.
+[OVERLAP_REVIEW.md](OVERLAP_REVIEW.md) records the branch comparison before
+the closeout publication.
+
 The package proves the actual ideal-lattice action and orbit, constructs
 nonsingular complex Weierstrass curves, proves the literal Weierstrass
 parametrization is a bijection with their points, descends the analytic

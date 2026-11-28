@@ -4,6 +4,59 @@ Base: PR #10, commit `116c75221a7f6a5ff4ffcd75d9debd9dccf1842c`.
 Branch: `bsd-cm-period-curve`. Toolchain: Lean 4.37.0-rc1, pinned Mathlib.
 Aggregate import: `Exp7Lean.CM.All`.
 
+## Workstream closeout
+
+This workstream is complete at the scope documented below and is handed off
+for review and integration through [PR #11](https://github.com/bgross0/exponent-seven/pull/11).
+No further mathematical task is claimed by this session.
+
+| Item | Durable reference |
+| --- | --- |
+| Verified proof commit | `80f686513d3b1112d289864e95a3da5c852d10b7` |
+| Verified proof tree | `e606b4f56fc8fc5d7301326e8372de96ae01f9e3` |
+| Canonical continuation branch | `bsd-cm-period-curve` |
+| Required ancestry | PR #9 (`21249a5`) → PR #10 (`116c752`) → PR #11 |
+| Proof evidence | [Original receipt](verification/receipt.json), 220 public theorems, 300 named declarations, 39 project-module replays, 42 successful commands |
+| Closeout evidence | [Overlap review](OVERLAP_REVIEW.md), [closeout receipt](verification/closeout.json), [package checksums](verification/closeout.sha256) |
+| Cloud session check-in and stopping state | [Agent D log](../../coordination/logs/D.md); self-identified, coordinator acknowledgment pending |
+
+The final closeout changes documentation and coordination evidence only.
+Every source, verification log, and compiled project object recorded by the
+original receipt was rehashed and matched. The original receipt is retained
+unchanged: its `base_head_before_verification` records the parent checked out
+before the verified sources were committed. The source hashes bind that
+receipt to the proof content in `80f6865`; they are not a claim that a new
+kernel replay was performed for the documentation closeout.
+
+The earlier local `bsd-cm-ideal-action` checkout contains a superseded
+six-file draft. Its definitions and results have been incorporated here,
+including the compilation repairs and completed discriminant proof. Its
+data-audit document is also incorporated. No unique predecessor proof remains
+unpublished. Preserve that checkout as history; continue from the canonical
+branch instead of publishing a second implementation from the draft.
+
+### Successor startup and integration
+
+1. Fetch current branches and read `AGENTS.md` and `coordination/ROADMAP.md`
+   from current `origin/main`. Coordinate the next task with Agent A; the
+   proof targets below are available handoff obligations, not an assignment
+   accepted by another agent.
+2. Start from `bsd-cm-period-curve` and retain the arithmetic ancestry above.
+   The integration order is PR #9, then #10, then #11. Integrating only the
+   newest proof commit into an unrelated branch omits required dependencies.
+3. Use Lean `4.37.0-rc1` with Mathlib
+   `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Import `Exp7Lean.CM.All`.
+   The older `research/bsd-formal` package uses Lean `4.36.0`; any shared
+   build requires an explicit source port or toolchain migration and rebuild.
+4. From the repository root, check this handoff's packaged files with
+   `sha256sum -c research/bsd-cm-ideal-action/verification/closeout.sha256`.
+   For a full mathematical replay, provide the pinned `lake` and an available
+   `leanchecker`, then use the verification command below. Its receipt records
+   the environment used; the old absolute executable path is historical.
+5. Agent A owns the shared root checksum manifest and integration queue.
+   The package checksum file supplies the new/updated entries for integration;
+   this closeout does not rewrite `SHA256SUMS.txt` or the shared roster.
+
 ## Closed interfaces
 
 All names below begin with `Exp7.`.
