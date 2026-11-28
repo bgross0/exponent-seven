@@ -1,0 +1,561 @@
+⚠ [18291/18340] Replayed Exp7Lean.Basic
+warning: Exp7Lean/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18293/18340] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18295/18340] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18297/18340] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18299/18340] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18301/18340] Replayed Exp7Lean.Final
+warning: Exp7Lean/Final.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18303/18340] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+⚠ [18309/18340] Replayed Exp7Lean.ClassGroup.GenBoundProof
+warning: Exp7Lean/ClassGroup/GenBoundProof.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+ℹ [18339/18340] Built Exp7Lean.RingClass.Checks (5.6s)
+info: Exp7Lean/RingClass/Checks.lean:7:0: 'Exp7.K71Order.mem_order_iff' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:8:0: 'Exp7.K71Order.mem_order_iff_exists' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:9:0: 'Exp7.K71Order.intCast_mem_order' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:10:0: 'Exp7.K71Order.mul_mem_order' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:11:0: 'Exp7.K71Order.order_one' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:12:0: 'Exp7.K71Order.order_le_iff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:13:0: 'Exp7.K71Order.order_pow_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:14:0: 'Exp7.K71Order.order_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:15:0: 'Exp7.K71Order.imMod_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:16:0: 'Exp7.K71Order.imMod_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:17:0: 'Exp7.K71Order.order_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:18:0: 'Exp7.K71Order.mem_conductorIdeal_iff' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:19:0: 'Exp7.K71Order.conductorIdeal_subset_order' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:20:0: 'Exp7.K71Order.ideal_le_conductorIdeal_iff' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:21:0: 'Exp7.K71Order.mem_span_conductor_iff' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:22:0: 'Exp7.K71Order.conductorIdeal_eq_span' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:23:0: 'Exp7.K71Order.realMod_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:24:0: 'Exp7.K71Order.realMod_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:25:0: 'Exp7.K71Order.conductorQuotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:26:0: 'Exp7.K71Order.algebraMap_order_apply' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:27:0: 'Exp7.K71Order.modelMap_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:28:0: 'Exp7.K71Order.modelMap_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:29:0: 'Exp7.K71Order.modelMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:30:0: 'Exp7.K71Order.modelMap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:31:0: 'Exp7.K71Order.model_discriminant' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:32:0: 'Exp7.K71Order.algebraMap_fraction_apply' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:33:0: 'Exp7.K71Order.order_isFractionRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:34:0: 'Exp7.K71Five.units_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:35:0: 'Exp7.K71Five.fourth_power_order_of_reduce25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:36:0: 'Exp7.K71Five.order_of_reduce25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:37:0: 'Exp7.K71Five.generates_of_reduce25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:38:0: 'Exp7.K71Five.existsUnique_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:39:0: 'Exp7.K71Five.omegaFive_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:40:0: 'Exp7.K71Five.omegaFive_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:41:0: 'Exp7.K71Five.omegaResidue_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:42:0: 'Exp7.K71Five.omegaResidue_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:43:0: 'Exp7.K71Five.rootDifference_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:44:0: 'Exp7.K71Five.omegaResidue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:45:0: 'Exp7.K71Five.omegaResidue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:46:0: 'Exp7.K71Five.omegaResidue_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:47:0: 'Exp7.K71Five.splitPadic_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:48:0: 'Exp7.K71Five.splitResidue_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:49:0: 'Exp7.K71Five.splitResidue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:50:0: 'Exp7.K71Five.splitResidue_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:51:0: 'Exp7.K71Five.principal_images_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:52:0: 'Exp7.K71Five.coe_alphaUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:53:0: 'Exp7.K71Five.coe_alphaBarUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:54:0: 'Exp7.K71Five.ratioAt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:55:0: 'Exp7.K71Five.ratioAt_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:56:0: 'Exp7.K71Five.ratioAt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:57:0: 'Exp7.K71Five.ratioAt_reduce25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:58:0: 'Exp7.K71Five.ratioAt_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:59:0: 'Exp7.K71Five.ratioAt_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:60:0: 'Exp7.K71Five.unitCoordinates_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:61:0: 'Exp7.SplitSubmodules.SplitData.scalar_surjective' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:62:0: 'Exp7.SplitSubmodules.SplitData.projection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:63:0: 'Exp7.SplitSubmodules.SplitData.common_kernel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:64:0: 'Exp7.SplitSubmodules.SplitData.mem_line' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:65:0: 'Exp7.SplitSubmodules.SplitData.common_kernel_mem_line' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:66:0: 'Exp7.SplitSubmodules.SplitData.line_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:67:0: 'Exp7.SplitSubmodules.SplitData.line_injective' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:68:0: 'Exp7.SplitSubmodules.SplitData.line_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:69:0: 'Exp7.SplitSubmodules.SplitData.exists_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:70:0: 'Exp7.SplitSubmodules.SplitData.unitsEquiv_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:71:0: 'Exp7.K71Split.splitResidue_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:72:0: 'Exp7.K71Split.conjugateResidue_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:73:0: 'Exp7.K71Split.splitPair_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:74:0: 'Exp7.K71Split.splitPair_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:75:0: 'Exp7.K71Split.residue_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:76:0: 'Exp7.K71Split.mem_order_iff_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:77:0: 'Exp7.K71Split.splitPair_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:78:0: 'Exp7.K71Split.splitPair_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:79:0: 'Exp7.K71Split.splitPair_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:80:0: 'Exp7.K71Split.conductorQuotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:81:0: 'Exp7.K71Split.splitPair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:82:0: 'Exp7.K71Split.conjugateResidue_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:83:0: 'Exp7.K71Split.invertibleSubmodules_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:84:0: 'Exp7.K71Relative.isUnit_iff_eq_one_or_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:85:0: 'Exp7.K71Relative.principal_submodule_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:86:0: 'Exp7.K71Relative.principal_submodule_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:87:0: 'Exp7.K71Relative.unitsToPic_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:88:0: 'Exp7.K71Relative.mem_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:89:0: 'Exp7.K71Relative.conductor_le_unitSubmodule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:90:0: 'Exp7.K71ClassMap.coe_beta' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:91:0: 'Exp7.K71ClassMap.beta_mul_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:92:0: 'Exp7.K71ClassMap.idealTwo_mul_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:93:0: 'Exp7.K71ClassMap.idealTwo_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:94:0: 'Exp7.K71ClassMap.coe_twoIdealUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:95:0: 'Exp7.K71ClassMap.idealTwo_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:96:0: 'Exp7.K71ClassMap.extend_twoClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:97:0: 'Exp7.K71ClassMap.extend_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:98:0: 'Exp7.K71ClassMap.extend_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:99:0: 'Exp7.K71ClassMap.extend_five_power_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:100:0: 'Exp7.K71ClassMap.invertible_baseChange_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:101:0: 'Exp7.K71ClassMap.pic_map_unitsToPic_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:102:0: 'Exp7.K71ClassMap.equivPic_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:103:0: 'Exp7.K71ClassMap.unitsToPic_mapEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:104:0: 'Exp7.K71ClassMap.equivPic_mk_of_fractionRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:105:0: 'Exp7.K71ClassMap.canonical_span_eq_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:106:0: 'Exp7.K71ClassMap.equivPic_extendedHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:107:0: 'Exp7.K71ClassMap.equivPic_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:108:0: 'Exp7.K71ClassMap.pic_generator_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:109:0: 'Exp7.K71ClassMap.pic_extend_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:110:0: 'Exp7.K71ClassMap.pic_extend_five_power_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:111:0: 'Exp7.K71RingClass.kernel_card_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:112:0: 'Exp7.K71RingClass.kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:113:0: 'Exp7.K71RingClass.cyclicKernelCoordinates_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:114:0: 'Exp7.K71RingClass.kernelGenerator_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:115:0: 'Exp7.K71RingClass.maximal_picard_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:116:0: 'Exp7.K71RingClass.picard_card_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:117:0: 'Exp7.K71RingClass.class_number_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:118:0: 'Exp7.K71RingClass.class_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:119:0: 'Exp7.K71RingClass.class_number_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:120:0: 'Exp7.K71RingClass.kernel_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:121:0: 'Exp7.K71RingClass.picard_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:122:0: 'Exp7.K71RingClass.class_group_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:123:0: 'Exp7.K71NormTwo.residueTwo_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:124:0: 'Exp7.K71NormTwo.residueTwo_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:125:0: 'Exp7.K71NormTwo.residueTwo_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:126:0: 'Exp7.K71NormTwo.residueTwo_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:127:0: 'Exp7.K71NormTwo.quotientEquivZModTwo_apply_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:128:0: 'Exp7.K71NormTwo.idealTwo_quotient_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:129:0: 'Exp7.K71NormTwo.idealTwo_cardQuot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:130:0: 'Exp7.K71NormTwo.idealTwo_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:131:0: 'Exp7.K71NormTwo.idealTwo_isMaximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:132:0: 'Exp7.K71NormTwo.idealTwo_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:133:0: 'Exp7.K71NormTwo.idealTwo_coprime_bar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:134:0: 'Exp7.K71Boundary.conductor_mul_mem_of_mem_map' depends on axioms: [propext, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:135:0: 'Exp7.K71Boundary.comap_map_eq_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:136:0: 'Exp7.K71Boundary.idealTwo_seventh_eq_comap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:137:0: 'Exp7.K71Boundary.coe_alphaResidueUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:138:0: 'Exp7.K71Boundary.coe_alphaBarResidueUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:139:0: 'Exp7.K71Boundary.ratioAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:140:0: 'Exp7.K71Boundary.alpha_mul_inverse_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:141:0: 'Exp7.K71Boundary.mem_inverseLine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:142:0: 'Exp7.K71Boundary.alpha_ne_zero' depends on axioms: [propext]
+info: Exp7Lean/RingClass/Checks.lean:143:0: 'Exp7.K71Boundary.inverseLineToSeventh_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:144:0: 'Exp7.K71Boundary.twoClass_seventh_pic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:145:0: 'Exp7.K71Boundary.twoClass_seventh_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:146:0: 'Exp7.K71Boundary.twoClass_seventh_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:147:0: 'Exp7.K71Boundary.twoClass_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:148:0: 'Exp7.K71Boundary.twoClass_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:149:0: 'Exp7.K71Boundary.normTwoCoordinates_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:150:0: 'Exp7.K71Transitions.idealTwo_map_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:151:0: 'Exp7.K71Transitions.transition_twoClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:152:0: 'Exp7.K71Transitions.levelTransition_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:153:0: 'Exp7.K71Transitions.extend_levelClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:154:0: 'Exp7.K71Tower.residueReduction_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:155:0: 'Exp7.K71Tower.residueReduction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:156:0: 'Exp7.K71Tower.normTwoCoordinates_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:157:0: 'Exp7.K71Tower.transition_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:158:0: 'Exp7.K71Tower.towerTransition_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:159:0: 'Exp7.K71Tower.fivePrimaryCoordinate_intCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:160:0: 'Exp7.K71Tower.fivePrimaryCoordinate_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:161:0: 'Exp7.K71Tower.fivePrimaryCoordinate_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:162:0: 'Exp7.K71Tower.fivePrimaryCoordinate_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:163:0: 'Exp7.K71Tower.fivePrimaryCoordinate_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:164:0: 'Exp7.K71Kernel.equivPic_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:165:0: 'Exp7.K71Kernel.boundary_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:166:0: 'Exp7.K71Kernel.extend_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:167:0: 'Exp7.K71Kernel.boundary_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:168:0: 'Exp7.K71Kernel.boundary_extend_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:169:0: 'Exp7.K71Kernel.extend_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:170:0: 'Exp7.K71Kernel.kernel_card_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:171:0: 'Exp7.K71Kernel.kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:172:0: 'Exp7.K71Kernel.short_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/RingClass/Checks.lean:174:0: Exp7.K71Order.mem_order_iff (f : ℕ) (z : Exp7.OK 71) : z ∈ Exp7.K71Order.order f ↔ ↑f ∣ z.im
+info: Exp7Lean/RingClass/Checks.lean:175:0: Exp7.K71Order.mem_order_iff_exists (f : ℕ) (z : Exp7.OK 71) :
+  z ∈ Exp7.K71Order.order f ↔ ∃ x y, z = ↑x + ↑f * ↑y * QuadraticAlgebra.omega
+info: Exp7Lean/RingClass/Checks.lean:176:0: Exp7.K71Order.intCast_mem_order (f : ℕ) (x : ℤ) : ↑x ∈ Exp7.K71Order.order f
+info: Exp7Lean/RingClass/Checks.lean:177:0: Exp7.K71Order.mul_mem_order (f : ℕ) (z : Exp7.OK 71) : ↑f * z ∈ Exp7.K71Order.order f
+info: Exp7Lean/RingClass/Checks.lean:178:0: Exp7.K71Order.order_one : Exp7.K71Order.order 1 = ⊤
+info: Exp7Lean/RingClass/Checks.lean:179:0: Exp7.K71Order.order_le_iff_dvd (f g : ℕ) : Exp7.K71Order.order f ≤ Exp7.K71Order.order g ↔ g ∣ f
+info: Exp7Lean/RingClass/Checks.lean:180:0: Exp7.K71Order.order_pow_succ_le (n : ℕ) : Exp7.K71Order.order (5 ^ (n + 1)) ≤ Exp7.K71Order.order (5 ^ n)
+info: Exp7Lean/RingClass/Checks.lean:181:0: Exp7.K71Order.order_ne_top {f : ℕ} (hf : 1 < f) : Exp7.K71Order.order f ≠ ⊤
+info: Exp7Lean/RingClass/Checks.lean:182:0: Exp7.K71Order.imMod_surjective (f : ℕ) : Function.Surjective ⇑(Exp7.K71Order.imMod f)
+info: Exp7Lean/RingClass/Checks.lean:183:0: Exp7.K71Order.imMod_ker (f : ℕ) : (Exp7.K71Order.imMod f).ker = (Exp7.K71Order.order f).toAddSubgroup
+info: Exp7Lean/RingClass/Checks.lean:184:0: Exp7.K71Order.order_index (f : ℕ) : (Exp7.K71Order.order f).toAddSubgroup.index = f
+info: Exp7Lean/RingClass/Checks.lean:185:0: Exp7.K71Order.mem_conductorIdeal_iff (f : ℕ) (x : Exp7.OK 71) :
+  x ∈ Exp7.K71Order.conductorIdeal f ↔ ∀ (y : Exp7.OK 71), x * y ∈ Exp7.K71Order.order f
+info: Exp7Lean/RingClass/Checks.lean:186:0: Exp7.K71Order.conductorIdeal_subset_order (f : ℕ) : ↑(Exp7.K71Order.conductorIdeal f) ⊆ ↑(Exp7.K71Order.order f)
+info: Exp7Lean/RingClass/Checks.lean:187:0: Exp7.K71Order.ideal_le_conductorIdeal_iff (f : ℕ) (I : Ideal (Exp7.OK 71)) :
+  I ≤ Exp7.K71Order.conductorIdeal f ↔ ↑I ⊆ ↑(Exp7.K71Order.order f)
+info: Exp7Lean/RingClass/Checks.lean:188:0: Exp7.K71Order.mem_span_conductor_iff (f : ℕ) (x : Exp7.OK 71) : x ∈ Ideal.span {↑f} ↔ ↑f ∣ x.re ∧ ↑f ∣ x.im
+info: Exp7Lean/RingClass/Checks.lean:189:0: Exp7.K71Order.conductorIdeal_eq_span (f : ℕ) : Exp7.K71Order.conductorIdeal f = Ideal.span {↑f}
+info: Exp7Lean/RingClass/Checks.lean:190:0: Exp7.K71Order.realMod_surjective (f : ℕ) : Function.Surjective ⇑(Exp7.K71Order.realMod f)
+info: Exp7Lean/RingClass/Checks.lean:191:0: Exp7.K71Order.realMod_ker (f : ℕ) : RingHom.ker (Exp7.K71Order.realMod f) = Exp7.K71Order.conductorInOrder f
+info: Exp7Lean/RingClass/Checks.lean:192:0: Exp7.K71Order.conductorQuotient_card (f : ℕ) :
+  Nat.card (↥(Exp7.K71Order.order f) ⧸ Exp7.K71Order.conductorInOrder f) = f
+info: Exp7Lean/RingClass/Checks.lean:193:0: Exp7.K71Order.algebraMap_order_apply (f : ℕ) (x : ↥(Exp7.K71Order.order f)) :
+  (algebraMap (↥(Exp7.K71Order.order f)) (Exp7.OK 71)) x = ↑x
+info: Exp7Lean/RingClass/Checks.lean:194:0: Exp7.K71Order.modelMap_re (f : ℕ) (z : Exp7.K71Order.model f) : ((Exp7.K71Order.modelMap f) z).re = z.re
+info: Exp7Lean/RingClass/Checks.lean:195:0: Exp7.K71Order.modelMap_im (f : ℕ) (z : Exp7.K71Order.model f) : ((Exp7.K71Order.modelMap f) z).im = ↑f * z.im
+info: Exp7Lean/RingClass/Checks.lean:196:0: Exp7.K71Order.modelMap_injective {f : ℕ} (hf : f ≠ 0) : Function.Injective ⇑(Exp7.K71Order.modelMap f)
+info: Exp7Lean/RingClass/Checks.lean:197:0: Exp7.K71Order.modelMap_range (f : ℕ) : (Exp7.K71Order.modelMap f).range = Exp7.K71Order.order f
+info: Exp7Lean/RingClass/Checks.lean:198:0: Exp7.K71Order.model_discriminant (f : ℕ) : QuadraticAlgebra.discr (-18 * ↑f ^ 2) ↑f = -71 * ↑f ^ 2
+info: Exp7Lean/RingClass/Checks.lean:199:0: Exp7.K71Order.algebraMap_fraction_apply (f : ℕ) (x : ↥(Exp7.K71Order.order f)) :
+  (algebraMap (↥(Exp7.K71Order.order f)) (FractionRing (Exp7.OK 71))) x =
+    (algebraMap (Exp7.OK 71) (FractionRing (Exp7.OK 71))) ↑x
+info: Exp7Lean/RingClass/Checks.lean:200:0: Exp7.K71Order.order_isFractionRing {f : ℕ} (hf : f ≠ 0) :
+  IsFractionRing (↥(Exp7.K71Order.order f)) (FractionRing (Exp7.OK 71))
+info: Exp7Lean/RingClass/Checks.lean:201:0: Exp7.K71Five.units_card (n : ℕ) : Nat.card (ZMod (5 ^ (n + 1)))ˣ = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:202:0: Exp7.K71Five.fourth_power_order_of_reduce25 (n : ℕ) (u : (ZMod (5 ^ (n + 2)))ˣ)
+  (hu : (Exp7.K71Five.reduce25 n) u = Exp7.SeventyOneLocal.localRatio) : orderOf (u ^ 4) = 5 ^ (n + 1)
+info: Exp7Lean/RingClass/Checks.lean:203:0: Exp7.K71Five.order_of_reduce25 (n : ℕ) (u : (ZMod (5 ^ (n + 2)))ˣ)
+  (hu : (Exp7.K71Five.reduce25 n) u = Exp7.SeventyOneLocal.localRatio) : orderOf u = 4 * 5 ^ (n + 1)
+info: Exp7Lean/RingClass/Checks.lean:204:0: Exp7.K71Five.generates_of_reduce25 (n : ℕ) (u : (ZMod (5 ^ (n + 2)))ˣ)
+  (hu : (Exp7.K71Five.reduce25 n) u = Exp7.SeventyOneLocal.localRatio) : Subgroup.zpowers u = ⊤
+info: Exp7Lean/RingClass/Checks.lean:205:0: Exp7.K71Five.existsUnique_omega : ∃! z, z ^ 2 - z + 18 = 0 ∧ 5 ∣ z - 12
+info: Exp7Lean/RingClass/Checks.lean:206:0: Exp7.K71Five.omegaFive_relation : Exp7.K71Five.omegaFive ^ 2 - Exp7.K71Five.omegaFive + 18 = 0
+info: Exp7Lean/RingClass/Checks.lean:207:0: Exp7.K71Five.omegaFive_congr : 5 ∣ Exp7.K71Five.omegaFive - 12
+info: Exp7Lean/RingClass/Checks.lean:208:0: Exp7.K71Five.omegaResidue_relation (n : ℕ) : Exp7.K71Five.omegaResidue n ^ 2 - Exp7.K71Five.omegaResidue n + 18 = 0
+info: Exp7Lean/RingClass/Checks.lean:209:0: Exp7.K71Five.omegaResidue_discriminant (n : ℕ) : (2 * Exp7.K71Five.omegaResidue n - 1) ^ 2 = -71
+info: Exp7Lean/RingClass/Checks.lean:210:0: Exp7.K71Five.rootDifference_isUnit (n : ℕ) : IsUnit (2 * Exp7.K71Five.omegaResidue n - 1)
+info: Exp7Lean/RingClass/Checks.lean:211:0: Exp7.K71Five.omegaResidue_compatible (m n : ℕ) (h : m ≤ n) :
+  (ZMod.castHom ⋯ (ZMod (5 ^ m))) (Exp7.K71Five.omegaResidue n) = Exp7.K71Five.omegaResidue m
+info: Exp7Lean/RingClass/Checks.lean:212:0: Exp7.K71Five.omegaResidue_one : Exp7.K71Five.omegaResidue 1 = 2
+info: Exp7Lean/RingClass/Checks.lean:213:0: Exp7.K71Five.omegaResidue_two : Exp7.K71Five.omegaResidue 2 = 12
+info: Exp7Lean/RingClass/Checks.lean:214:0: Exp7.K71Five.splitPadic_omega : Exp7.K71Five.splitPadic QuadraticAlgebra.omega = Exp7.K71Five.omegaFive
+info: Exp7Lean/RingClass/Checks.lean:215:0: Exp7.K71Five.splitResidue_omega (n : ℕ) :
+  (Exp7.K71Five.splitResidue n) QuadraticAlgebra.omega = Exp7.K71Five.omegaResidue n
+info: Exp7Lean/RingClass/Checks.lean:216:0: Exp7.K71Five.splitResidue_compatible (m n : ℕ) (h : m ≤ n) :
+  (ZMod.castHom ⋯ (ZMod (5 ^ m))).toIntAlgHom.comp (Exp7.K71Five.splitResidue n) = Exp7.K71Five.splitResidue m
+info: Exp7Lean/RingClass/Checks.lean:217:0: Exp7.K71Five.splitResidue_two : Exp7.K71Five.splitResidue 2 = Exp7.SeventyOneLocal.split12
+info: Exp7Lean/RingClass/Checks.lean:218:0: Exp7.K71Five.principal_images_units :
+  IsUnit (Exp7.K71Five.splitPadic Exp7.SeventyOneLocal.alpha) ∧
+    IsUnit (Exp7.K71Five.splitPadic (star Exp7.SeventyOneLocal.alpha))
+info: Exp7Lean/RingClass/Checks.lean:219:0: Exp7.K71Five.coe_alphaUnit : ↑Exp7.K71Five.alphaUnit = Exp7.K71Five.splitPadic Exp7.SeventyOneLocal.alpha
+info: Exp7Lean/RingClass/Checks.lean:220:0: Exp7.K71Five.coe_alphaBarUnit : ↑Exp7.K71Five.alphaBarUnit = Exp7.K71Five.splitPadic (star Exp7.SeventyOneLocal.alpha)
+info: Exp7Lean/RingClass/Checks.lean:221:0: Exp7.K71Five.ratioAt_two : Exp7.K71Five.ratioAt 2 = Exp7.SeventyOneLocal.localRatio
+info: Exp7Lean/RingClass/Checks.lean:222:0: Exp7.K71Five.ratioAt_compatible (m n : ℕ) (h : m ≤ n) :
+  (ZMod.unitsMap ⋯) (Exp7.K71Five.ratioAt n) = Exp7.K71Five.ratioAt m
+info: Exp7Lean/RingClass/Checks.lean:223:0: Exp7.K71Five.ratioAt_one : Exp7.K71Five.ratioAt 1 = Exp7.SeventyOneLocal.residueRatio
+info: Exp7Lean/RingClass/Checks.lean:224:0: Exp7.K71Five.ratioAt_reduce25 (n : ℕ) :
+  (Exp7.K71Five.reduce25 n) (Exp7.K71Five.ratioAt (n + 2)) = Exp7.SeventyOneLocal.localRatio
+info: Exp7Lean/RingClass/Checks.lean:225:0: Exp7.K71Five.ratioAt_order (n : ℕ) : orderOf (Exp7.K71Five.ratioAt (n + 1)) = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:226:0: Exp7.K71Five.ratioAt_generates (n : ℕ) : Subgroup.zpowers (Exp7.K71Five.ratioAt (n + 1)) = ⊤
+info: Exp7Lean/RingClass/Checks.lean:227:0: Exp7.K71Five.unitCoordinates_one (n : ℕ) :
+  (Exp7.K71Five.unitCoordinates n) (Multiplicative.ofAdd 1) = Exp7.K71Five.ratioAt (n + 1)
+info: Exp7Lean/RingClass/Checks.lean:228:0: Exp7.SplitSubmodules.SplitData.scalar_surjective.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) : Function.Surjective ⇑(D.right.comp R.subtype)
+info: Exp7Lean/RingClass/Checks.lean:229:0: Exp7.SplitSubmodules.SplitData.projection_surjective.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} [Algebra (↥R) B] (hs : Function.Surjective ⇑(algebraMap (↥R) B)) (I : (Submodule (↥R) A)ˣ)
+  (phi : A →ₐ[↥R] B) (b : B) : ∃ a ∈ ↑I, phi a = b
+info: Exp7Lean/RingClass/Checks.lean:230:0: Exp7.SplitSubmodules.SplitData.common_kernel_mem.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (I : (Submodule (↥R) A)ˣ) (x : A) (hp : D.left x = 0)
+  (hq : D.right x = 0) : x ∈ ↑I
+info: Exp7Lean/RingClass/Checks.lean:231:0: Exp7.SplitSubmodules.SplitData.mem_line.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (u : Bˣ) (a : A) : a ∈ D.line u ↔ D.left a = ↑u * D.right a
+info: Exp7Lean/RingClass/Checks.lean:232:0: Exp7.SplitSubmodules.SplitData.common_kernel_mem_line.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (u : Bˣ) (a : A) (hp : D.left a = 0) (hq : D.right a = 0) :
+  a ∈ D.line u
+info: Exp7Lean/RingClass/Checks.lean:233:0: Exp7.SplitSubmodules.SplitData.line_one.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) : D.line 1 = 1
+info: Exp7Lean/RingClass/Checks.lean:234:0: Exp7.SplitSubmodules.SplitData.line_injective.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) : Function.Injective D.line
+info: Exp7Lean/RingClass/Checks.lean:235:0: Exp7.SplitSubmodules.SplitData.line_mul.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (u v : Bˣ) : D.line u * D.line v = D.line (u * v)
+info: Exp7Lean/RingClass/Checks.lean:236:0: Exp7.SplitSubmodules.SplitData.exists_line.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (I : (Submodule (↥R) A)ˣ) : ∃ u, ↑I = D.line u
+info: Exp7Lean/RingClass/Checks.lean:237:0: Exp7.SplitSubmodules.SplitData.unitsEquiv_val.{u_1, u_2} {A : Type u_1} {B : Type u_2} [CommRing A] [CommRing B]
+  {R : Subring A} (D : Exp7.SplitSubmodules.SplitData R) (u : Bˣ) : ↑(D.unitsEquiv u) = D.line u
+info: Exp7Lean/RingClass/Checks.lean:238:0: Exp7.K71Split.splitResidue_apply (n : ℕ) (z : Exp7.OK 71) :
+  (Exp7.K71Five.splitResidue n) z = ↑z.re + ↑z.im * Exp7.K71Five.omegaResidue n
+info: Exp7Lean/RingClass/Checks.lean:239:0: Exp7.K71Split.conjugateResidue_apply (n : ℕ) (z : Exp7.OK 71) :
+  (Exp7.K71Split.conjugateResidue n) z = ↑z.re + ↑z.im * (1 - Exp7.K71Five.omegaResidue n)
+info: Exp7Lean/RingClass/Checks.lean:240:0: Exp7.K71Split.splitPair_fst (n : ℕ) (z : Exp7.OK 71) :
+  ((Exp7.K71Split.splitPair n) z).1 = (Exp7.K71Five.splitResidue n) z
+info: Exp7Lean/RingClass/Checks.lean:241:0: Exp7.K71Split.splitPair_snd (n : ℕ) (z : Exp7.OK 71) :
+  ((Exp7.K71Split.splitPair n) z).2 = (Exp7.K71Split.conjugateResidue n) z
+info: Exp7Lean/RingClass/Checks.lean:242:0: Exp7.K71Split.residue_difference (n : ℕ) (z : Exp7.OK 71) :
+  (Exp7.K71Five.splitResidue n) z - (Exp7.K71Split.conjugateResidue n) z = ↑z.im * (2 * Exp7.K71Five.omegaResidue n - 1)
+info: Exp7Lean/RingClass/Checks.lean:243:0: Exp7.K71Split.mem_order_iff_diagonal (n : ℕ) (z : Exp7.OK 71) :
+  z ∈ Exp7.K71Order.order (5 ^ n) ↔ (Exp7.K71Five.splitResidue n) z = (Exp7.K71Split.conjugateResidue n) z
+info: Exp7Lean/RingClass/Checks.lean:244:0: Exp7.K71Split.splitPair_surjective (n : ℕ) : Function.Surjective ⇑(Exp7.K71Split.splitPair n)
+info: Exp7Lean/RingClass/Checks.lean:245:0: Exp7.K71Split.splitPair_eq_zero_iff (n : ℕ) (z : Exp7.OK 71) : (Exp7.K71Split.splitPair n) z = 0 ↔ ↑z.re = 0 ∧ ↑z.im = 0
+info: Exp7Lean/RingClass/Checks.lean:246:0: Exp7.K71Split.splitPair_ker (n : ℕ) : RingHom.ker (Exp7.K71Split.splitPair n) = Exp7.K71Order.conductorIdeal (5 ^ n)
+info: Exp7Lean/RingClass/Checks.lean:247:0: Exp7.K71Split.conductorQuotient_card (n : ℕ) :
+  Nat.card (Exp7.OK 71 ⧸ Exp7.K71Order.conductorIdeal (5 ^ n)) = (5 ^ n) ^ 2
+info: Exp7Lean/RingClass/Checks.lean:248:0: Exp7.K71Split.splitPair_order (n : ℕ) (z : ↥(Exp7.K71Order.order (5 ^ n))) :
+  (Exp7.K71Split.splitPair n) ↑z = ((Exp7.K71Order.realMod (5 ^ n)) z, (Exp7.K71Order.realMod (5 ^ n)) z)
+info: Exp7Lean/RingClass/Checks.lean:249:0: Exp7.K71Split.conjugateResidue_compatible (m n : ℕ) (h : m ≤ n) :
+  (ZMod.castHom ⋯ (ZMod (5 ^ m))).toIntAlgHom.comp (Exp7.K71Split.conjugateResidue n) = Exp7.K71Split.conjugateResidue m
+info: Exp7Lean/RingClass/Checks.lean:250:0: Exp7.K71Split.invertibleSubmodules_card (n : ℕ) :
+  Nat.card (Submodule (↥(Exp7.K71Order.order (5 ^ (n + 1)))) (Exp7.OK 71))ˣ = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:251:0: Exp7.K71Relative.isUnit_iff_eq_one_or_neg_one (z : Exp7.OK 71) : IsUnit z ↔ z = 1 ∨ z = -1
+info: Exp7Lean/RingClass/Checks.lean:252:0: Exp7.K71Relative.principal_submodule_eq_one (f : ℕ) (u : (Exp7.OK 71)ˣ) :
+  (Units.map ↑(Submodule.spanSingleton ↥(Exp7.K71Order.order f))) u = 1
+info: Exp7Lean/RingClass/Checks.lean:253:0: Exp7.K71Relative.principal_submodule_range (f : ℕ) :
+  (Units.map ↑(Submodule.spanSingleton ↥(Exp7.K71Order.order f))).range = ⊥
+info: Exp7Lean/RingClass/Checks.lean:254:0: Exp7.K71Relative.unitsToPic_injective (f : ℕ) :
+  Function.Injective ⇑(Submodule.unitsToPic (↥(Exp7.K71Order.order f)) (Exp7.OK 71))
+info: Exp7Lean/RingClass/Checks.lean:255:0: Exp7.K71Relative.mem_one_iff (f : ℕ) (x : Exp7.OK 71) : x ∈ 1 ↔ x ∈ Exp7.K71Order.order f
+info: Exp7Lean/RingClass/Checks.lean:256:0: Exp7.K71Relative.conductor_le_unitSubmodule (f : ℕ) (I : (Submodule (↥(Exp7.K71Order.order f)) (Exp7.OK 71))ˣ) :
+  Exp7.K71Relative.conductorSubmodule f ≤ ↑I
+info: Exp7Lean/RingClass/Checks.lean:257:0: Exp7.K71ClassMap.coe_beta (f : ℕ) : ↑(Exp7.K71ClassMap.beta f) = ↑f * QuadraticAlgebra.omega
+info: Exp7Lean/RingClass/Checks.lean:258:0: Exp7.K71ClassMap.beta_mul_conjugate (f : ℕ) : Exp7.K71ClassMap.beta f * (↑f - Exp7.K71ClassMap.beta f) = 18 * ↑f ^ 2
+info: Exp7Lean/RingClass/Checks.lean:259:0: Exp7.K71ClassMap.idealTwo_mul_bar {f : ℕ} (hf : Odd f) :
+  Exp7.K71ClassMap.idealTwo f * Exp7.K71ClassMap.idealTwoBar f = Ideal.span {2}
+info: Exp7Lean/RingClass/Checks.lean:260:0: Exp7.K71ClassMap.idealTwo_isUnit {f : ℕ} (hf : Odd f) : IsUnit ↑(Exp7.K71ClassMap.idealTwo f)
+info: Exp7Lean/RingClass/Checks.lean:261:0: Exp7.K71ClassMap.coe_twoIdealUnit (f : ℕ) (hf : Odd f) :
+  ↑(Exp7.K71ClassMap.twoIdealUnit f hf) = ↑(Exp7.K71ClassMap.idealTwo f)
+info: Exp7Lean/RingClass/Checks.lean:262:0: Exp7.K71ClassMap.idealTwo_map {f : ℕ} (hf : Odd f) :
+  Ideal.map (Exp7.K71Order.order f).subtype (Exp7.K71ClassMap.idealTwo f) = Exp7.idealI 71 2 0
+info: Exp7Lean/RingClass/Checks.lean:263:0: Exp7.K71ClassMap.extend_twoClass (f : ℕ) (hf : Odd f) :
+  (Exp7.K71ClassMap.extend f) (Exp7.K71ClassMap.twoClass f hf) = Exp7.K71.twoClass
+info: Exp7Lean/RingClass/Checks.lean:264:0: Exp7.K71ClassMap.extend_surjective (f : ℕ) (hf : Odd f) : Function.Surjective ⇑(Exp7.K71ClassMap.extend f)
+info: Exp7Lean/RingClass/Checks.lean:265:0: Exp7.K71ClassMap.extend_transition {f g : ℕ} (h : f ∣ g) (c : ClassGroup ↥(Exp7.K71Order.order g)) :
+  (Exp7.K71ClassMap.extend f) ((Exp7.K71ClassMap.transition h) c) = (Exp7.K71ClassMap.extend g) c
+info: Exp7Lean/RingClass/Checks.lean:266:0: Exp7.K71ClassMap.extend_five_power_surjective (n : ℕ) : Function.Surjective ⇑(Exp7.K71ClassMap.extend (5 ^ n))
+info: Exp7Lean/RingClass/Checks.lean:267:0: Exp7.K71ClassMap.invertible_baseChange_injective.{u_1, u_2, u_3} {R : Type u_1} {A : Type u_2} {K : Type u_3}
+  [CommRing R] [IsDomain R] [CommRing A] [Algebra R A] [Field K] [Algebra R K] [Algebra A K] [IsScalarTower R A K]
+  [IsFractionRing R K] [FaithfulSMul A K] (I : (Submodule R K)ˣ) :
+  Function.Injective ⇑(LinearMap.liftBaseChange A (↑I).subtype)
+info: Exp7Lean/RingClass/Checks.lean:268:0: Exp7.K71ClassMap.pic_map_unitsToPic_of_span.{u_1, u_2, u_3} {R : Type u_1} {A : Type u_2} {K : Type u_3} [CommRing R]
+  [IsDomain R] [CommRing A] [Algebra R A] [Field K] [Algebra R K] [Algebra A K] [IsScalarTower R A K]
+  [IsFractionRing R K] [FaithfulSMul A K] (I : (Submodule R K)ˣ) (J : (Submodule A K)ˣ)
+  (h : Submodule.span A ↑↑I = ↑J) :
+  (CommRing.Pic.mapAlgebra R A) ((Submodule.unitsToPic R K) I) = (Submodule.unitsToPic A K) J
+info: Exp7Lean/RingClass/Checks.lean:269:0: Exp7.K71ClassMap.equivPic_mk.{u_1} {R : Type u_1} [CommRing R] [IsDomain R]
+  (I : (FractionalIdeal (nonZeroDivisors R) (FractionRing R))ˣ) :
+  (ClassGroup.equivPic R) ((ClassGroup.mk (FractionRing R)) I) =
+    (Submodule.unitsToPic R (FractionRing R)) (FractionalIdeal.unitsMulEquivSubmodule I)
+info: Exp7Lean/RingClass/Checks.lean:270:0: Exp7.K71ClassMap.unitsToPic_mapEquiv.{u_1, u_2, u_3} {R : Type u_1} {K : Type u_2} {L : Type u_3} [CommRing R]
+  [IsDomain R] [Field K] [Algebra R K] [IsFractionRing R K] [Field L] [Algebra R L] [IsFractionRing R L] (g : K ≃ₐ[R] L)
+  (I : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (Submodule.unitsToPic R L)
+      (FractionalIdeal.unitsMulEquivSubmodule ((Units.map (FractionalIdeal.mapEquiv g).toMonoidHom) I)) =
+    (Submodule.unitsToPic R K) (FractionalIdeal.unitsMulEquivSubmodule I)
+info: Exp7Lean/RingClass/Checks.lean:271:0: Exp7.K71ClassMap.equivPic_mk_of_fractionRing.{u_1, u_2} {R : Type u_1} {K : Type u_2} [CommRing R] [IsDomain R]
+  [Field K] [Algebra R K] [IsFractionRing R K] (I : (FractionalIdeal (nonZeroDivisors R) K)ˣ) :
+  (ClassGroup.equivPic R) ((ClassGroup.mk K) I) = (Submodule.unitsToPic R K) (FractionalIdeal.unitsMulEquivSubmodule I)
+info: Exp7Lean/RingClass/Checks.lean:272:0: Exp7.K71ClassMap.canonical_span_eq_extended.{u_1, u_2, u_3} {R : Type u_1} {A : Type u_2} {K : Type u_3} [CommRing R]
+  [IsDomain R] [CommRing A] [IsDomain A] [Algebra R A] [Module.IsTorsionFree R A] [Field K] [Algebra R K] [Algebra A K]
+  [IsScalarTower R A K] [IsFractionRing R K] [IsFractionRing A K]
+  (I : FractionalIdeal (nonZeroDivisors R) (FractionRing R)) :
+  Submodule.span A ↑((FractionalIdeal.canonicalEquiv (nonZeroDivisors R) (FractionRing R) K) I) =
+    ↑((FractionalIdeal.extendedHom K A) I)
+info: Exp7Lean/RingClass/Checks.lean:273:0: Exp7.K71ClassMap.equivPic_extendedHom.{u_1, u_2} {R : Type u_1} {A : Type u_2} [CommRing R] [IsDomain R] [CommRing A]
+  [IsDomain A] [Algebra R A] [Module.IsTorsionFree R A] [IsFractionRing R (FractionRing A)] (c : ClassGroup R) :
+  (ClassGroup.equivPic A) ((ClassGroup.extendedHom R A) c) = (CommRing.Pic.mapAlgebra R A) ((ClassGroup.equivPic R) c)
+info: Exp7Lean/RingClass/Checks.lean:274:0: Exp7.K71ClassMap.equivPic_extend (f : ℕ) (hf : f ≠ 0) (c : ClassGroup ↥(Exp7.K71Order.order f)) :
+  (ClassGroup.equivPic (Exp7.OK 71)) ((Exp7.K71ClassMap.extend f) c) =
+    (CommRing.Pic.mapAlgebra (↥(Exp7.K71Order.order f)) (Exp7.OK 71)) ((ClassGroup.equivPic ↥(Exp7.K71Order.order f)) c)
+info: Exp7Lean/RingClass/Checks.lean:275:0: Exp7.K71ClassMap.pic_generator_lifts (f : ℕ) (hf : Odd f) :
+  ∃ c,
+    (CommRing.Pic.mapAlgebra (↥(Exp7.K71Order.order f)) (Exp7.OK 71)) c =
+      (ClassGroup.equivPic (Exp7.OK 71)) Exp7.K71.twoClass
+info: Exp7Lean/RingClass/Checks.lean:276:0: Exp7.K71ClassMap.pic_extend_surjective (f : ℕ) (hf : Odd f) :
+  Function.Surjective ⇑(CommRing.Pic.mapAlgebra (↥(Exp7.K71Order.order f)) (Exp7.OK 71))
+info: Exp7Lean/RingClass/Checks.lean:277:0: Exp7.K71ClassMap.pic_extend_five_power_surjective (n : ℕ) :
+  Function.Surjective ⇑(CommRing.Pic.mapAlgebra (↥(Exp7.K71Order.order (5 ^ n))) (Exp7.OK 71))
+info: Exp7Lean/RingClass/Checks.lean:278:0: Exp7.K71RingClass.kernel_card_totient (n : ℕ) :
+  Nat.card ↥(CommRing.relPic (↥(Exp7.K71Order.order (5 ^ n))) (Exp7.OK 71)) = (5 ^ n).totient
+info: Exp7Lean/RingClass/Checks.lean:279:0: Exp7.K71RingClass.kernel_card (n : ℕ) :
+  Nat.card ↥(CommRing.relPic (↥(Exp7.K71Order.order (5 ^ (n + 1)))) (Exp7.OK 71)) = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:280:0: Exp7.K71RingClass.cyclicKernelCoordinates_one (n : ℕ) :
+  (Exp7.K71RingClass.cyclicKernelCoordinates n) (Multiplicative.ofAdd 1) = Exp7.K71RingClass.kernelGenerator n
+info: Exp7Lean/RingClass/Checks.lean:281:0: Exp7.K71RingClass.kernelGenerator_order (n : ℕ) : orderOf (Exp7.K71RingClass.kernelGenerator n) = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:282:0: Exp7.K71RingClass.maximal_picard_card : Nat.card (CommRing.Pic (Exp7.OK 71)) = 7
+info: Exp7Lean/RingClass/Checks.lean:283:0: Exp7.K71RingClass.picard_card_totient (n : ℕ) :
+  Nat.card (CommRing.Pic ↥(Exp7.K71Order.order (5 ^ n))) = 7 * (5 ^ n).totient
+info: Exp7Lean/RingClass/Checks.lean:284:0: Exp7.K71RingClass.class_number_totient (n : ℕ) :
+  Nat.card (ClassGroup ↥(Exp7.K71Order.order (5 ^ n))) = 7 * (5 ^ n).totient
+info: Exp7Lean/RingClass/Checks.lean:285:0: Exp7.K71RingClass.class_number (n : ℕ) : Nat.card (ClassGroup ↥(Exp7.K71Order.order (5 ^ (n + 1)))) = 28 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:286:0: Exp7.K71RingClass.class_number_25 : Nat.card (ClassGroup ↥(Exp7.K71Order.order 25)) = 140
+info: Exp7Lean/RingClass/Checks.lean:287:0: Exp7.K71RingClass.kernel_cyclic (n : ℕ) :
+  IsCyclic ↥(CommRing.relPic (↥(Exp7.K71Order.order (5 ^ (n + 1)))) (Exp7.OK 71))
+info: Exp7Lean/RingClass/Checks.lean:288:0: Exp7.K71RingClass.picard_cyclic (n : ℕ) : IsCyclic (CommRing.Pic ↥(Exp7.K71Order.order (5 ^ (n + 1))))
+info: Exp7Lean/RingClass/Checks.lean:289:0: Exp7.K71RingClass.class_group_cyclic (n : ℕ) : IsCyclic (ClassGroup ↥(Exp7.K71Order.order (5 ^ (n + 1))))
+info: Exp7Lean/RingClass/Checks.lean:290:0: Exp7.K71NormTwo.residueTwo_apply (f : ℕ) (z : ↥(Exp7.K71Order.order f)) : (Exp7.K71NormTwo.residueTwo f) z = ↑(↑z).re
+info: Exp7Lean/RingClass/Checks.lean:291:0: Exp7.K71NormTwo.residueTwo_beta (f : ℕ) : (Exp7.K71NormTwo.residueTwo f) (Exp7.K71ClassMap.beta f) = 0
+info: Exp7Lean/RingClass/Checks.lean:292:0: Exp7.K71NormTwo.residueTwo_surjective (f : ℕ) : Function.Surjective ⇑(Exp7.K71NormTwo.residueTwo f)
+info: Exp7Lean/RingClass/Checks.lean:293:0: Exp7.K71NormTwo.residueTwo_ker (f : ℕ) : RingHom.ker (Exp7.K71NormTwo.residueTwo f) = Exp7.K71ClassMap.idealTwo f
+info: Exp7Lean/RingClass/Checks.lean:294:0: Exp7.K71NormTwo.quotientEquivZModTwo_apply_mk (f : ℕ) (z : ↥(Exp7.K71Order.order f)) :
+  (Exp7.K71NormTwo.quotientEquivZModTwo f) ((Ideal.Quotient.mk (Exp7.K71ClassMap.idealTwo f)) z) =
+    (Exp7.K71NormTwo.residueTwo f) z
+info: Exp7Lean/RingClass/Checks.lean:295:0: Exp7.K71NormTwo.idealTwo_quotient_card (f : ℕ) : Nat.card (↥(Exp7.K71Order.order f) ⧸ Exp7.K71ClassMap.idealTwo f) = 2
+info: Exp7Lean/RingClass/Checks.lean:296:0: Exp7.K71NormTwo.idealTwo_cardQuot (f : ℕ) : Submodule.cardQuot (Exp7.K71ClassMap.idealTwo f) = 2
+info: Exp7Lean/RingClass/Checks.lean:297:0: Exp7.K71NormTwo.idealTwo_index (f : ℕ) : (Submodule.toAddSubgroup (Exp7.K71ClassMap.idealTwo f)).index = 2
+info: Exp7Lean/RingClass/Checks.lean:298:0: Exp7.K71NormTwo.idealTwo_isMaximal (f : ℕ) : (Exp7.K71ClassMap.idealTwo f).IsMaximal
+info: Exp7Lean/RingClass/Checks.lean:299:0: Exp7.K71NormTwo.idealTwo_isPrime (f : ℕ) : (Exp7.K71ClassMap.idealTwo f).IsPrime
+info: Exp7Lean/RingClass/Checks.lean:300:0: Exp7.K71NormTwo.idealTwo_coprime_bar {f : ℕ} (hf : Odd f) :
+  IsCoprime (Exp7.K71ClassMap.idealTwo f) (Exp7.K71ClassMap.idealTwoBar f)
+info: Exp7Lean/RingClass/Checks.lean:301:0: Exp7.K71Boundary.conductor_mul_mem_of_mem_map (f : ℕ) (I : Ideal ↥(Exp7.K71Order.order f)) (z : Exp7.OK 71)
+  (hz : z ∈ Ideal.map (Exp7.K71Order.order f).subtype I) : (Exp7.K71Boundary.conductorMul f) z ∈ I
+info: Exp7Lean/RingClass/Checks.lean:302:0: Exp7.K71Boundary.comap_map_eq_of_coprime (f N : ℕ) (hcop : N.Coprime f) (I : Ideal ↥(Exp7.K71Order.order f))
+  (hN : ↑N ∈ I) : Ideal.comap (Exp7.K71Order.order f).subtype (Ideal.map (Exp7.K71Order.order f).subtype I) = I
+info: Exp7Lean/RingClass/Checks.lean:303:0: Exp7.K71Boundary.idealTwo_seventh_eq_comap (n : ℕ) :
+  Exp7.K71ClassMap.idealTwo (5 ^ n) ^ 7 =
+    Ideal.comap (Exp7.K71Order.order (5 ^ n)).subtype (Ideal.span {Exp7.SeventyOneLocal.alpha})
+info: Exp7Lean/RingClass/Checks.lean:304:0: Exp7.K71Boundary.coe_alphaResidueUnit (n : ℕ) :
+  ↑(Exp7.K71Boundary.alphaResidueUnit n) = (Exp7.K71Five.splitResidue n) Exp7.SeventyOneLocal.alpha
+info: Exp7Lean/RingClass/Checks.lean:305:0: Exp7.K71Boundary.coe_alphaBarResidueUnit (n : ℕ) :
+  ↑(Exp7.K71Boundary.alphaBarResidueUnit n) = (Exp7.K71Split.conjugateResidue n) Exp7.SeventyOneLocal.alpha
+info: Exp7Lean/RingClass/Checks.lean:306:0: Exp7.K71Boundary.ratioAt_eq (n : ℕ) :
+  Exp7.K71Five.ratioAt n = Exp7.K71Boundary.alphaResidueUnit n / Exp7.K71Boundary.alphaBarResidueUnit n
+info: Exp7Lean/RingClass/Checks.lean:307:0: Exp7.K71Boundary.alpha_mul_inverse_ratio (n : ℕ) :
+  (Exp7.K71Five.splitResidue n) Exp7.SeventyOneLocal.alpha * ↑(Exp7.K71Five.ratioAt n)⁻¹ =
+    (Exp7.K71Split.conjugateResidue n) Exp7.SeventyOneLocal.alpha
+info: Exp7Lean/RingClass/Checks.lean:308:0: Exp7.K71Boundary.mem_inverseLine_iff (n : ℕ) (x : Exp7.OK 71) :
+  x ∈ (Exp7.K71Split.splitData n).line (Exp7.K71Five.ratioAt n)⁻¹ ↔
+    Exp7.SeventyOneLocal.alpha * x ∈ Exp7.K71Order.order (5 ^ n)
+info: Exp7Lean/RingClass/Checks.lean:309:0: Exp7.K71Boundary.alpha_ne_zero : Exp7.SeventyOneLocal.alpha ≠ 0
+info: Exp7Lean/RingClass/Checks.lean:310:0: Exp7.K71Boundary.inverseLineToSeventh_bijective (n : ℕ) : Function.Bijective ⇑(Exp7.K71Boundary.inverseLineToSeventh n)
+info: Exp7Lean/RingClass/Checks.lean:311:0: Exp7.K71Boundary.twoClass_seventh_pic (n : ℕ) :
+  (ClassGroup.equivPic ↥(Exp7.K71Order.order (5 ^ n))) (Exp7.K71ClassMap.twoClass (5 ^ n) ⋯ ^ 7) =
+    (Submodule.unitsToPic (↥(Exp7.K71Order.order (5 ^ n))) (Exp7.OK 71))
+      ((Exp7.K71Split.splitData n).lineUnit (Exp7.K71Five.ratioAt n)⁻¹)
+info: Exp7Lean/RingClass/Checks.lean:312:0: Exp7.K71Boundary.twoClass_seventh_kernel (n : ℕ) :
+  (ClassGroup.equivPic ↥(Exp7.K71Order.order (5 ^ (n + 1)))) (Exp7.K71ClassMap.twoClass (5 ^ (n + 1)) ⋯ ^ 7) =
+    (↑(Exp7.K71RingClass.kernelGenerator n))⁻¹
+info: Exp7Lean/RingClass/Checks.lean:313:0: Exp7.K71Boundary.twoClass_seventh_order (n : ℕ) : orderOf (Exp7.K71ClassMap.twoClass (5 ^ (n + 1)) ⋯ ^ 7) = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:314:0: Exp7.K71Boundary.twoClass_order (n : ℕ) : orderOf (Exp7.K71ClassMap.twoClass (5 ^ (n + 1)) ⋯) = 28 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:315:0: Exp7.K71Boundary.twoClass_generates (n : ℕ) : Subgroup.zpowers (Exp7.K71ClassMap.twoClass (5 ^ (n + 1)) ⋯) = ⊤
+info: Exp7Lean/RingClass/Checks.lean:316:0: Exp7.K71Boundary.normTwoCoordinates_one (n : ℕ) :
+  (Exp7.K71Boundary.normTwoCoordinates n) (Multiplicative.ofAdd 1) = Exp7.K71ClassMap.twoClass (5 ^ (n + 1)) ⋯
+info: Exp7Lean/RingClass/Checks.lean:317:0: Exp7.K71Transitions.idealTwo_map_inclusion {f g : ℕ} (h : f ∣ g) (hg : Odd g) :
+  Ideal.map (Subring.inclusion ⋯) (Exp7.K71ClassMap.idealTwo g) = Exp7.K71ClassMap.idealTwo f
+info: Exp7Lean/RingClass/Checks.lean:318:0: Exp7.K71Transitions.transition_twoClass {f g : ℕ} (h : f ∣ g) (hf : Odd f) (hg : Odd g) :
+  (Exp7.K71ClassMap.transition h) (Exp7.K71ClassMap.twoClass g hg) = Exp7.K71ClassMap.twoClass f hf
+info: Exp7Lean/RingClass/Checks.lean:319:0: Exp7.K71Transitions.levelTransition_class (m n : ℕ) (h : m ≤ n) :
+  (Exp7.K71Transitions.levelTransition m n h) (Exp7.K71Transitions.levelClass n) = Exp7.K71Transitions.levelClass m
+info: Exp7Lean/RingClass/Checks.lean:320:0: Exp7.K71Transitions.extend_levelClass (n : ℕ) :
+  (Exp7.K71ClassMap.extend (5 ^ n)) (Exp7.K71Transitions.levelClass n) = Exp7.K71.twoClass
+info: Exp7Lean/RingClass/Checks.lean:321:0: Exp7.K71Tower.residueReduction_intCast {m n : ℕ} (h : m ∣ n) (i : ℤ) :
+  (Exp7.K71Tower.residueReduction h) (Multiplicative.ofAdd ↑i) = Multiplicative.ofAdd ↑i
+info: Exp7Lean/RingClass/Checks.lean:322:0: Exp7.K71Tower.residueReduction_surjective {m n : ℕ} (h : m ∣ n) :
+  Function.Surjective ⇑(Exp7.K71Tower.residueReduction h)
+info: Exp7Lean/RingClass/Checks.lean:323:0: Exp7.K71Tower.normTwoCoordinates_intCast (n : ℕ) (i : ℤ) :
+  (Exp7.K71Boundary.normTwoCoordinates n) (Multiplicative.ofAdd ↑i) = Exp7.K71Transitions.levelClass (n + 1) ^ i
+info: Exp7Lean/RingClass/Checks.lean:324:0: Exp7.K71Tower.transition_coordinates (m n : ℕ) (h : m ≤ n) (z : Multiplicative (ZMod (28 * 5 ^ n))) :
+  (Exp7.K71Tower.towerTransition m n h) ((Exp7.K71Boundary.normTwoCoordinates n) z) =
+    (Exp7.K71Boundary.normTwoCoordinates m) ((Exp7.K71Tower.coordinateReduction m n h) z)
+info: Exp7Lean/RingClass/Checks.lean:325:0: Exp7.K71Tower.towerTransition_surjective (m n : ℕ) (h : m ≤ n) :
+  Function.Surjective ⇑(Exp7.K71Tower.towerTransition m n h)
+info: Exp7Lean/RingClass/Checks.lean:326:0: Exp7.K71Tower.fivePrimaryCoordinate_intCast (n : ℕ) (i : ℤ) :
+  (Exp7.K71Tower.fivePrimaryCoordinate n) ((Exp7.K71Boundary.normTwoCoordinates n) (Multiplicative.ofAdd ↑i)) =
+    Multiplicative.ofAdd ↑i
+info: Exp7Lean/RingClass/Checks.lean:327:0: Exp7.K71Tower.fivePrimaryCoordinate_class (n : ℕ) :
+  (Exp7.K71Tower.fivePrimaryCoordinate n) (Exp7.K71Transitions.levelClass (n + 1)) = Multiplicative.ofAdd 1
+info: Exp7Lean/RingClass/Checks.lean:328:0: Exp7.K71Tower.fivePrimaryCoordinate_surjective (n : ℕ) : Function.Surjective ⇑(Exp7.K71Tower.fivePrimaryCoordinate n)
+info: Exp7Lean/RingClass/Checks.lean:329:0: Exp7.K71Tower.fivePrimaryCoordinate_kernel_card (n : ℕ) : Nat.card ↥(Exp7.K71Tower.fivePrimaryCoordinate n).ker = 28
+info: Exp7Lean/RingClass/Checks.lean:330:0: Exp7.K71Tower.fivePrimaryCoordinate_compatible (m n : ℕ) (h : m ≤ n)
+  (c : ClassGroup ↥(Exp7.K71Order.order (5 ^ (n + 1)))) :
+  (Exp7.K71Tower.fivePrimaryCoordinate m) ((Exp7.K71Tower.towerTransition m n h) c) =
+    (Exp7.K71Tower.residueReduction ⋯) ((Exp7.K71Tower.fivePrimaryCoordinate n) c)
+info: Exp7Lean/RingClass/Checks.lean:331:0: Exp7.K71Kernel.equivPic_boundary (n : ℕ) (u : (ZMod (5 ^ n))ˣ) :
+  (ClassGroup.equivPic ↥(Exp7.K71Order.order (5 ^ n))) ((Exp7.K71Kernel.boundary n) u) =
+    ↑((Exp7.K71RingClass.kernelCoordinates n) u)
+info: Exp7Lean/RingClass/Checks.lean:332:0: Exp7.K71Kernel.boundary_injective (n : ℕ) : Function.Injective ⇑(Exp7.K71Kernel.boundary n)
+info: Exp7Lean/RingClass/Checks.lean:333:0: Exp7.K71Kernel.extend_boundary (n : ℕ) (u : (ZMod (5 ^ n))ˣ) :
+  (Exp7.K71ClassMap.extend (5 ^ n)) ((Exp7.K71Kernel.boundary n) u) = 1
+info: Exp7Lean/RingClass/Checks.lean:334:0: Exp7.K71Kernel.boundary_range (n : ℕ) : (Exp7.K71Kernel.boundary n).range = (Exp7.K71ClassMap.extend (5 ^ n)).ker
+info: Exp7Lean/RingClass/Checks.lean:335:0: Exp7.K71Kernel.boundary_extend_exact (n : ℕ) :
+  Function.MulExact ⇑(Exp7.K71Kernel.boundary n) ⇑(Exp7.K71ClassMap.extend (5 ^ n))
+info: Exp7Lean/RingClass/Checks.lean:336:0: Exp7.K71Kernel.extend_eq_one_iff (n : ℕ) (c : ClassGroup ↥(Exp7.K71Order.order (5 ^ n))) :
+  (Exp7.K71ClassMap.extend (5 ^ n)) c = 1 ↔ ∃ u, (Exp7.K71Kernel.boundary n) u = c
+info: Exp7Lean/RingClass/Checks.lean:337:0: Exp7.K71Kernel.kernel_card_totient (n : ℕ) : Nat.card ↥(Exp7.K71ClassMap.extend (5 ^ n)).ker = (5 ^ n).totient
+info: Exp7Lean/RingClass/Checks.lean:338:0: Exp7.K71Kernel.kernel_card (n : ℕ) : Nat.card ↥(Exp7.K71ClassMap.extend (5 ^ (n + 1))).ker = 4 * 5 ^ n
+info: Exp7Lean/RingClass/Checks.lean:339:0: Exp7.K71Kernel.short_exact (n : ℕ) :
+  Function.Injective ⇑(Exp7.K71Kernel.boundary n) ∧
+    Function.MulExact ⇑(Exp7.K71Kernel.boundary n) ⇑(Exp7.K71ClassMap.extend (5 ^ n)) ∧
+      Function.Surjective ⇑(Exp7.K71ClassMap.extend (5 ^ n))
+Build completed successfully (18340 jobs).
