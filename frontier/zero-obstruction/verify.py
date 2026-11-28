@@ -21,7 +21,7 @@ MODULES = [
     "Pointwise", "DampedFormula", "ZeroMass", "ZeroLoss", "Obstruction", "Rows",
     "ComplexTransform", "SmoothedKernel", "SmoothedCorrelation", "SmoothedDecay",
     "SmoothedSum", "SmoothedShape", "SmoothedNorm", "SmoothedSupport",
-    "SmoothedAdmissible", "SmoothedCubic", "All", "Checks"
+    "SmoothedAdmissible", "SmoothedCubic", "SmoothedArch", "All", "Checks"
 ]
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 

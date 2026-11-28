@@ -40,10 +40,11 @@ zeros by an arbitrary finite list or introduce a new L-function model.
 | `SmoothedSupport.lean` | The correlation is continuous, integrable, even, and vanishes whenever `abs u >= 2(a+b)`. |
 | `SmoothedAdmissible.lean` | Fourier and cosine inversion; spectral integral `2*pi`; `abs f <= 1`; `WeilAdmissible` for the concrete kernel and the exact row parameters. The unconditional damped formula is instantiated for every natural `X > 1`. |
 | `SmoothedCubic.lean` | The actual correlation equals the exact truncated cube sum for every real argument and natural `X > 1`. All seven closed polynomial cells agree with it, including both evaluations at every shared endpoint. |
+| `SmoothedArch.lean` | Absolute integrability and the exact row bound `J ≤ 14/(3N)`. The height-60 theorem uses this bound, the verifier’s low-loss coefficient and the proven high-zero estimate. |
 | `Rows.lean` | The four exact integer intervals cover `[39*10^29, 10^162]`, each cutoff satisfies `4*X^7 < Qmin`, and every hypothetical exponent-seven field in the range supplies an inert row. |
 
-There are 127 named theorems, plus three exact numerical regression examples.
-`Checks.lean` prints all 127 theorem axiom dependencies. The only permitted
+There are 132 named theorems, plus three exact numerical regression examples.
+`Checks.lean` prints all 132 theorem axiom dependencies. The only permitted
 axioms are `propext`, `Classical.choice`, and `Quot.sound`. Hypotheses of the
 conditional assembly theorem are still hypotheses even though they do not
 appear in the axiom list.
@@ -74,11 +75,11 @@ Complex sinc is defined by the analytic divided difference of sine, so these
 formulas include zero without a division-by-zero convention. For nonzero z,
 Lean proves the equivalent closed formulas in the historical audit.
 
-The concrete obstruction wrapper uses `Re f` and `Re H((rho-1/2)/i)`.
-It proves convergence and supplies the high-zero estimate, but still takes
-as inputs the undamped explicit formula, the low-zero bound, the archimedean
-bound and a strict numeric margin. Normalization and admissibility are now
-proved under `0 < b` and `2b <= a`, including the boundary case.
+The row theorem `row_height60_zero_obstruction` uses the real correlation and
+the real part of the smoothed transform evaluated at each actual zero. Its
+analytic inputs are the undamped explicit formula and the low-zero estimate.
+Its numerical input is a strict margin involving the exact zero masses.
+The high-zero estimate and the archimedean bound follow from proved theorems.
 
 For `x >= 0`, the spatial function is `-x/b` on `[0,b]`, `-1` on
 `[b,a-b]`, `(x-a-b)/(2b)` on `[a-b,a+b]`, and zero beyond. Its squared
@@ -100,6 +101,14 @@ covers every polynomial selected by a closed cell of the evaluator. Verification
 reads the rational shifts, divisor and Horner coefficients from the integer
 program and checks both symbolic identities in Lean for arbitrary real `t`.
 
+For the row parameters, write `N = 2a-2b = 49 log(X)/50`. On each closed
+cell, the polynomial `f(u)-1+3u/N` has nonnegative Bernstein coefficients.
+Beyond the support, the same inequality follows from `f(u)=0`. For positive
+`u`, the elementary inequality `1+2u ≤ exp(2u)` gives
+`u aKer(u) ≤ (1+2u) exp(-3u/2)`. The latter function integrates to
+`14/9` on the positive half-line. Combining the two bounds proves absolute
+integrability and `Jterm f ≤ 14/(3N)`, the budget used by the integer verifier.
+
 ## What remains
 
 1. Derive the undamped identity retaining the full zero sum. Continue an
@@ -115,12 +124,10 @@ program and checks both symbolic identities in Lean for arbitrary real `t`.
    convert `logDerivativeMass q 2` and `logDerivativeMass q 61` into the
    conductor-only mass bounds used by the integer verifier. The current
    mass theorems retain the exact analytic quantities.
-4. Prove the explicit archimedean bound and certify the four finite prime-power
-   sums in Lean, including a prime table through one million. General
-   admissibility and `abs f <= 1` are now proved, but the sharper archimedean
-   constant and positive Python margins are not Lean certificates.
-5. Instantiate the conditional assembly at `d=1/100`, `T=60`, then connect
-   the existing fundamental-discriminant reduction.
+4. Certify the four finite prime-power sums and strict row margins in Lean,
+   including a prime table through one million.
+5. Apply the height-60 row theorem with those proofs across the covered
+   intervals, then connect the existing fundamental-discriminant reduction.
 
 Even after these steps, excluding the forced low, off-line zero uniformly is
 a further mathematical problem. The necessary-condition theorem would not
@@ -139,7 +146,7 @@ python3 frontier/zero-obstruction/verify.py
 ```
 
 The script builds the focused frontier target, checks the root import,
-replays all 18 frontier modules with `leanchecker` against compiled imports, audits
+replays all 19 frontier modules with `leanchecker` against compiled imports, audits
 the printed axiom dependencies, runs the seven integer arithmetic tests,
 and reproduces all four rows. It records source hashes, commands, results
 and logs in `verification/`. This does not rebuild the old class-group search
