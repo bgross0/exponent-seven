@@ -34,3 +34,9 @@ Role: initial coordinator, registered by this session in response to the user.
   "Prove actual CM ideal-lattice orbit and Weierstrass curve bridge". This is
   another unreviewed observation to reconcile before assigning BSD work.
 - Next: COORD-002, still awaiting the laptop login and cloud identification.
+
+## 2026-11-28 23:45 UTC - COORD-001 - correction
+
+- The preceding milestone heading was mistakenly dated 23:47 UTC; its actual
+  publication occurred at 23:44 UTC in commit `4397baf`. The entry contents
+  are unchanged.
