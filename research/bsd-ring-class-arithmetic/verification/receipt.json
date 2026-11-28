@@ -1,0 +1,1493 @@
+{
+  "base_head_before_verification": "21249a546408f0b82a28f399dc8d0bfda4fa0531",
+  "commands": [
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 0.691,
+      "exit_code": 0,
+      "label": "lean-version",
+      "log": "verification/lean-version.log",
+      "log_sha256": "91cb3661433be8a70db28be8ac1889777bc65ed26eafa0e835f229b4e0e4baae"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "--rehash",
+        "build",
+        "Exp7Lean.RingClass.Checks"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 18.328,
+      "exit_code": 0,
+      "label": "build",
+      "log": "verification/build.log",
+      "log_sha256": "240e6b4f93cba8c756006f9071373454d3ac1470860fc88f922e6bda5ba786b4"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "lean",
+        "Exp7Lean/RingClass/Checks.lean"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.008,
+      "exit_code": 0,
+      "label": "axioms-and-signatures",
+      "log": "verification/axioms-and-signatures.log",
+      "log_sha256": "ff20bfc4011850ff16e2ea4536c0becb076c7cc3335fe86f2fe4397202310bf4"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Basic"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.688,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Basic",
+      "log": "verification/kernel-Exp7Lean.Basic.log",
+      "log_sha256": "1ba7a1f6e49ae905f4864640dcbaf0ead95303a4cb32f4f903d5c8b16831fcc9"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Main"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.818,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Main",
+      "log": "verification/kernel-Exp7Lean.Main.log",
+      "log_sha256": "5a557c0ce50c1b16ef3b854073d790163ded528df38d35779b13518aba004a57"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Above"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.783,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Above",
+      "log": "verification/kernel-Exp7Lean.Above.log",
+      "log_sha256": "a0ccd2370028e9f59b2bea0f030f1fcd84a4c0bd0cf70a0eb1f6235bf284260e"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Low"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.76,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Low",
+      "log": "verification/kernel-Exp7Lean.Low.log",
+      "log_sha256": "aa1d4a658b212b4cb47adbab72b7f01a225aed70e482a3d0b0eb75335ce50e02"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Step1"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.355,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Step1",
+      "log": "verification/kernel-Exp7Lean.Step1.log",
+      "log_sha256": "693d3b09d813f6ed6656b31be67c97b6ded31710641a972518ab552ad2366ffe"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.Final"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.101,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.Final",
+      "log": "verification/kernel-Exp7Lean.Final.log",
+      "log_sha256": "1fa92edd5a80ac275486b1268e595493545f5cb5c6ba47968fe085a572a0fcec"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Defs"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.247,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Defs",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Defs.log",
+      "log_sha256": "018ee4a7ea728cc44eb7e61d2a47570123162baac890176e30c9c5901b180c2f"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Converse"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.544,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Converse",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Converse.log",
+      "log_sha256": "dc176268785f5c58fc1dab40420ba1f784891cc7cc06e8e8b10a16706a1d41bb"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.Criterion"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.561,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.Criterion",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.Criterion.log",
+      "log_sha256": "2389d3bfe45203e83bd0dd32cc12f9dffb07fef26acd05fa058c687ae84def06"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.GenBoundProof"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.581,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.GenBoundProof",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.GenBoundProof.log",
+      "log_sha256": "c297cf3ec66a4f92ca43c0d9cf26e52769da576f05c8eaca9bb1a66e4ca8f09a"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.SeventyOneLocal"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.314,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.SeventyOneLocal",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.SeventyOneLocal.log",
+      "log_sha256": "8e3b2e53bd8826d9ffc3ec18571f5a5bec9a07886287c61e32ad53e9d282b7d9"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.ClassGroup.SeventyOne"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.08,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.ClassGroup.SeventyOne",
+      "log": "verification/kernel-Exp7Lean.ClassGroup.SeventyOne.log",
+      "log_sha256": "c6de439ba264c1ecaf2e90a046cc5fa7057014021383258b470bad4886cc22b7"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Order71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.975,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Order71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Order71.log",
+      "log_sha256": "4cffcd8ae3a8e6974a4271b55f927e66ca4b849afe64d4d56ec6859e5b6d8d7b"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.ClassMap71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 5.424,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.ClassMap71",
+      "log": "verification/kernel-Exp7Lean.RingClass.ClassMap71.log",
+      "log_sha256": "4f1f6c859dafcde28b6c17a0b1eb56c6402bcac93faf174f5d4daed01e49b83b"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.FivePowerUnits"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.613,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.FivePowerUnits",
+      "log": "verification/kernel-Exp7Lean.RingClass.FivePowerUnits.log",
+      "log_sha256": "7148f26cff0d740adde0de2dcced9b05fe550e3875bcf0ed5aef40676ef91f79"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.SplitSubmodules"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.546,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.SplitSubmodules",
+      "log": "verification/kernel-Exp7Lean.RingClass.SplitSubmodules.log",
+      "log_sha256": "b3ffca4b81be0f3843a586ac433fccea4eebae2b56be2ec23b0720d7f246c6d8"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Split71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.752,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Split71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Split71.log",
+      "log_sha256": "cb7058a9c9df72fbef2353590143af9f876c418a3d9f27841849daec98ec893c"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Relative71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.25,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Relative71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Relative71.log",
+      "log_sha256": "8770344f657abcef400df08c000414855421af4c7d0b8033cb86dc31c57be3dc"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.RingClass71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.565,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.RingClass71",
+      "log": "verification/kernel-Exp7Lean.RingClass.RingClass71.log",
+      "log_sha256": "04e5d9b3132114362b319a0202699b4b14e3eb2b29cac087cc624ec1878c2739"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.NormTwoBoundary71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.677,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.NormTwoBoundary71",
+      "log": "verification/kernel-Exp7Lean.RingClass.NormTwoBoundary71.log",
+      "log_sha256": "29569bbdc824504b88ca7dea59c2fda445f4afd716a23dc338cf8836dd19db1f"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Transitions71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.692,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Transitions71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Transitions71.log",
+      "log_sha256": "c4c1b76633848cca917257229982085c75af94e4d8dfcbe02e3c8937114136d1"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Tower71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.525,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Tower71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Tower71.log",
+      "log_sha256": "1e2d2beca407a76d94092894de5430a8721b84bdac7314ce3c9a38503d28d0bc"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.NormTwoIndex71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.579,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.NormTwoIndex71",
+      "log": "verification/kernel-Exp7Lean.RingClass.NormTwoIndex71.log",
+      "log_sha256": "58688bf61f37c678fd0c4fb72a27e70b381042a6390908886ca460e0ff5d14d3"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Kernel71"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.482,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Kernel71",
+      "log": "verification/kernel-Exp7Lean.RingClass.Kernel71.log",
+      "log_sha256": "64035739ac21300cbcb7cd6150b972ca90b75448541eeabf2331105213bbef71"
+    },
+    {
+      "command": [
+        "/workspace/scratch/50ed92e4bf2d/toolchains/lean-4.37.0-rc1-linux/bin/lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "Exp7Lean.RingClass.Checks"
+      ],
+      "cwd": "Exp7Lean",
+      "elapsed_seconds": 4.185,
+      "exit_code": 0,
+      "label": "kernel-Exp7Lean.RingClass.Checks",
+      "log": "verification/kernel-Exp7Lean.RingClass.Checks.log",
+      "log_sha256": "9704eca2c3f852ccac8d6e6b0aba1ad919b2f1d769cba9fb612fc5109bc4041b"
+    }
+  ],
+  "finished_utc": "2026-11-28T22:34:13.450517+00:00",
+  "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "module_olean_sha256": {
+    "Exp7Lean.Above": "e8466b57f9baea7649ac640f14f2dd40daf9dffeea47a280adf533bae578f0a7",
+    "Exp7Lean.Basic": "fdc31cdb33b8cd05e559f7a74ad637507f7cef8539347cd4e753a2a8aa26c5a2",
+    "Exp7Lean.ClassGroup.Converse": "6ba712b2911cc0277a6a1942730dcd8669b0004e6bc46d7500abb4cf9945c3a0",
+    "Exp7Lean.ClassGroup.Criterion": "2e117fa5481c6da427d237cf13cc2cb839e78312b4766290c48de68b962e3d4d",
+    "Exp7Lean.ClassGroup.Defs": "7b09f139f74cd673f76059348954e16cbdb68ecb6fb5cc05e3a03408933aae17",
+    "Exp7Lean.ClassGroup.GenBoundProof": "5a8142851fe5dcb7f05da60698b4e68aab21a219a8a898248425b3d594b42956",
+    "Exp7Lean.ClassGroup.SeventyOne": "8ee11ed449a6d996ff4e3238a44abdb168f2d4b4be0932ec6275cf6ed743c632",
+    "Exp7Lean.ClassGroup.SeventyOneLocal": "78733d191af6d36ff990cd4fbc4ec77816af6a6e4a64f2ee0bcd61b8094cf2bb",
+    "Exp7Lean.Final": "0df2f250eee8a8356ba039b727a5dd9f56b1099aecc210ed9da360553a2e11b0",
+    "Exp7Lean.Low": "37802a734eee5ed876b9892d09236714dfec2763349e6e9c00299bce624812ce",
+    "Exp7Lean.Main": "48db08f2dba9a3ec98f5d0a748f7b9724a4af1d51a01ed39c87c308d2fc16e5b",
+    "Exp7Lean.RingClass.Checks": "d5041fa0f8aa9182813e3675dda48759aef9dd8a4daa1b0b7ca74666cb959ac1",
+    "Exp7Lean.RingClass.ClassMap71": "3e0799f9730d4c5541927485becdd729d82a2e2da73e78205da6188f892e0676",
+    "Exp7Lean.RingClass.FivePowerUnits": "17258245dbb4b0d3fdf95c31c298ae4c295493e91cc0927b91d407bbfd6a4423",
+    "Exp7Lean.RingClass.Kernel71": "695c17377ff3de70b3a88b32e2556a331edcb2da4d7c0479f2433d878a8594ac",
+    "Exp7Lean.RingClass.NormTwoBoundary71": "a3038927a5c9a8602129038a6b17fb4e3c34a7b356c7ea7c07e0ae42309315cf",
+    "Exp7Lean.RingClass.NormTwoIndex71": "78203e69eeeecbe65968b8e2b2950865cf6903f44f9e1d47e0f25f1452e55f27",
+    "Exp7Lean.RingClass.Order71": "e9705e2c206a9d14b47731e4758d839a029128bd44424471385db2062c3a052e",
+    "Exp7Lean.RingClass.Relative71": "c5d27fb5f28275d2de7cb93a5090e0a70bd4601d302d93366b7b49b7986cc7b9",
+    "Exp7Lean.RingClass.RingClass71": "81fd28965e0d912e76a292dd0922b2371a6252015698b5e7d2220e8f120aa022",
+    "Exp7Lean.RingClass.Split71": "8dfbdd1b417449bd60a272b3435a84de7dda21094dd9afee368b772f6e68c903",
+    "Exp7Lean.RingClass.SplitSubmodules": "babe813ddb75234c5a82948b7452acf3f021a1fcaa894728c48850d26810fa10",
+    "Exp7Lean.RingClass.Tower71": "1b4730702a0a319ac68299bf838041a6f5992f8cdeb7c3178ece3d52e91ce878",
+    "Exp7Lean.RingClass.Transitions71": "735b12fcf04f51ed4506276f2296211107f60352de3db06699b802249f19577e",
+    "Exp7Lean.Step1": "98f317b90e79efe162c705f3a29f2bd04df576712a10bd35a4b09063fb10b9ab"
+  },
+  "project_modules_replayed": [
+    "Exp7Lean.Basic",
+    "Exp7Lean.Main",
+    "Exp7Lean.Above",
+    "Exp7Lean.Low",
+    "Exp7Lean.Step1",
+    "Exp7Lean.Final",
+    "Exp7Lean.ClassGroup.Defs",
+    "Exp7Lean.ClassGroup.Converse",
+    "Exp7Lean.ClassGroup.Criterion",
+    "Exp7Lean.ClassGroup.GenBoundProof",
+    "Exp7Lean.ClassGroup.SeventyOneLocal",
+    "Exp7Lean.ClassGroup.SeventyOne",
+    "Exp7Lean.RingClass.Order71",
+    "Exp7Lean.RingClass.ClassMap71",
+    "Exp7Lean.RingClass.FivePowerUnits",
+    "Exp7Lean.RingClass.SplitSubmodules",
+    "Exp7Lean.RingClass.Split71",
+    "Exp7Lean.RingClass.Relative71",
+    "Exp7Lean.RingClass.RingClass71",
+    "Exp7Lean.RingClass.NormTwoBoundary71",
+    "Exp7Lean.RingClass.Transitions71",
+    "Exp7Lean.RingClass.Tower71",
+    "Exp7Lean.RingClass.NormTwoIndex71",
+    "Exp7Lean.RingClass.Kernel71",
+    "Exp7Lean.RingClass.Checks"
+  ],
+  "public_theorems": [
+    "Exp7.K71Order.mem_order_iff",
+    "Exp7.K71Order.mem_order_iff_exists",
+    "Exp7.K71Order.intCast_mem_order",
+    "Exp7.K71Order.mul_mem_order",
+    "Exp7.K71Order.order_one",
+    "Exp7.K71Order.order_le_iff_dvd",
+    "Exp7.K71Order.order_pow_succ_le",
+    "Exp7.K71Order.order_ne_top",
+    "Exp7.K71Order.imMod_surjective",
+    "Exp7.K71Order.imMod_ker",
+    "Exp7.K71Order.order_index",
+    "Exp7.K71Order.mem_conductorIdeal_iff",
+    "Exp7.K71Order.conductorIdeal_subset_order",
+    "Exp7.K71Order.ideal_le_conductorIdeal_iff",
+    "Exp7.K71Order.mem_span_conductor_iff",
+    "Exp7.K71Order.conductorIdeal_eq_span",
+    "Exp7.K71Order.realMod_surjective",
+    "Exp7.K71Order.realMod_ker",
+    "Exp7.K71Order.conductorQuotient_card",
+    "Exp7.K71Order.algebraMap_order_apply",
+    "Exp7.K71Order.modelMap_re",
+    "Exp7.K71Order.modelMap_im",
+    "Exp7.K71Order.modelMap_injective",
+    "Exp7.K71Order.modelMap_range",
+    "Exp7.K71Order.model_discriminant",
+    "Exp7.K71Order.algebraMap_fraction_apply",
+    "Exp7.K71Order.order_isFractionRing",
+    "Exp7.K71Five.units_card",
+    "Exp7.K71Five.fourth_power_order_of_reduce25",
+    "Exp7.K71Five.order_of_reduce25",
+    "Exp7.K71Five.generates_of_reduce25",
+    "Exp7.K71Five.existsUnique_omega",
+    "Exp7.K71Five.omegaFive_relation",
+    "Exp7.K71Five.omegaFive_congr",
+    "Exp7.K71Five.omegaResidue_relation",
+    "Exp7.K71Five.omegaResidue_discriminant",
+    "Exp7.K71Five.rootDifference_isUnit",
+    "Exp7.K71Five.omegaResidue_compatible",
+    "Exp7.K71Five.omegaResidue_one",
+    "Exp7.K71Five.omegaResidue_two",
+    "Exp7.K71Five.splitPadic_omega",
+    "Exp7.K71Five.splitResidue_omega",
+    "Exp7.K71Five.splitResidue_compatible",
+    "Exp7.K71Five.splitResidue_two",
+    "Exp7.K71Five.principal_images_units",
+    "Exp7.K71Five.coe_alphaUnit",
+    "Exp7.K71Five.coe_alphaBarUnit",
+    "Exp7.K71Five.ratioAt_two",
+    "Exp7.K71Five.ratioAt_compatible",
+    "Exp7.K71Five.ratioAt_one",
+    "Exp7.K71Five.ratioAt_reduce25",
+    "Exp7.K71Five.ratioAt_order",
+    "Exp7.K71Five.ratioAt_generates",
+    "Exp7.K71Five.unitCoordinates_one",
+    "Exp7.SplitSubmodules.SplitData.scalar_surjective",
+    "Exp7.SplitSubmodules.SplitData.projection_surjective",
+    "Exp7.SplitSubmodules.SplitData.common_kernel_mem",
+    "Exp7.SplitSubmodules.SplitData.mem_line",
+    "Exp7.SplitSubmodules.SplitData.common_kernel_mem_line",
+    "Exp7.SplitSubmodules.SplitData.line_one",
+    "Exp7.SplitSubmodules.SplitData.line_injective",
+    "Exp7.SplitSubmodules.SplitData.line_mul",
+    "Exp7.SplitSubmodules.SplitData.exists_line",
+    "Exp7.SplitSubmodules.SplitData.unitsEquiv_val",
+    "Exp7.K71Split.splitResidue_apply",
+    "Exp7.K71Split.conjugateResidue_apply",
+    "Exp7.K71Split.splitPair_fst",
+    "Exp7.K71Split.splitPair_snd",
+    "Exp7.K71Split.residue_difference",
+    "Exp7.K71Split.mem_order_iff_diagonal",
+    "Exp7.K71Split.splitPair_surjective",
+    "Exp7.K71Split.splitPair_eq_zero_iff",
+    "Exp7.K71Split.splitPair_ker",
+    "Exp7.K71Split.conductorQuotient_card",
+    "Exp7.K71Split.splitPair_order",
+    "Exp7.K71Split.conjugateResidue_compatible",
+    "Exp7.K71Split.invertibleSubmodules_card",
+    "Exp7.K71Relative.isUnit_iff_eq_one_or_neg_one",
+    "Exp7.K71Relative.principal_submodule_eq_one",
+    "Exp7.K71Relative.principal_submodule_range",
+    "Exp7.K71Relative.unitsToPic_injective",
+    "Exp7.K71Relative.mem_one_iff",
+    "Exp7.K71Relative.conductor_le_unitSubmodule",
+    "Exp7.K71ClassMap.coe_beta",
+    "Exp7.K71ClassMap.beta_mul_conjugate",
+    "Exp7.K71ClassMap.idealTwo_mul_bar",
+    "Exp7.K71ClassMap.idealTwo_isUnit",
+    "Exp7.K71ClassMap.coe_twoIdealUnit",
+    "Exp7.K71ClassMap.idealTwo_map",
+    "Exp7.K71ClassMap.extend_twoClass",
+    "Exp7.K71ClassMap.extend_surjective",
+    "Exp7.K71ClassMap.extend_transition",
+    "Exp7.K71ClassMap.extend_five_power_surjective",
+    "Exp7.K71ClassMap.invertible_baseChange_injective",
+    "Exp7.K71ClassMap.pic_map_unitsToPic_of_span",
+    "Exp7.K71ClassMap.equivPic_mk",
+    "Exp7.K71ClassMap.unitsToPic_mapEquiv",
+    "Exp7.K71ClassMap.equivPic_mk_of_fractionRing",
+    "Exp7.K71ClassMap.canonical_span_eq_extended",
+    "Exp7.K71ClassMap.equivPic_extendedHom",
+    "Exp7.K71ClassMap.equivPic_extend",
+    "Exp7.K71ClassMap.pic_generator_lifts",
+    "Exp7.K71ClassMap.pic_extend_surjective",
+    "Exp7.K71ClassMap.pic_extend_five_power_surjective",
+    "Exp7.K71RingClass.kernel_card_totient",
+    "Exp7.K71RingClass.kernel_card",
+    "Exp7.K71RingClass.cyclicKernelCoordinates_one",
+    "Exp7.K71RingClass.kernelGenerator_order",
+    "Exp7.K71RingClass.maximal_picard_card",
+    "Exp7.K71RingClass.picard_card_totient",
+    "Exp7.K71RingClass.class_number_totient",
+    "Exp7.K71RingClass.class_number",
+    "Exp7.K71RingClass.class_number_25",
+    "Exp7.K71RingClass.kernel_cyclic",
+    "Exp7.K71RingClass.picard_cyclic",
+    "Exp7.K71RingClass.class_group_cyclic",
+    "Exp7.K71NormTwo.residueTwo_apply",
+    "Exp7.K71NormTwo.residueTwo_beta",
+    "Exp7.K71NormTwo.residueTwo_surjective",
+    "Exp7.K71NormTwo.residueTwo_ker",
+    "Exp7.K71NormTwo.quotientEquivZModTwo_apply_mk",
+    "Exp7.K71NormTwo.idealTwo_quotient_card",
+    "Exp7.K71NormTwo.idealTwo_cardQuot",
+    "Exp7.K71NormTwo.idealTwo_index",
+    "Exp7.K71NormTwo.idealTwo_isMaximal",
+    "Exp7.K71NormTwo.idealTwo_isPrime",
+    "Exp7.K71NormTwo.idealTwo_coprime_bar",
+    "Exp7.K71Boundary.conductor_mul_mem_of_mem_map",
+    "Exp7.K71Boundary.comap_map_eq_of_coprime",
+    "Exp7.K71Boundary.idealTwo_seventh_eq_comap",
+    "Exp7.K71Boundary.coe_alphaResidueUnit",
+    "Exp7.K71Boundary.coe_alphaBarResidueUnit",
+    "Exp7.K71Boundary.ratioAt_eq",
+    "Exp7.K71Boundary.alpha_mul_inverse_ratio",
+    "Exp7.K71Boundary.mem_inverseLine_iff",
+    "Exp7.K71Boundary.alpha_ne_zero",
+    "Exp7.K71Boundary.inverseLineToSeventh_bijective",
+    "Exp7.K71Boundary.twoClass_seventh_pic",
+    "Exp7.K71Boundary.twoClass_seventh_kernel",
+    "Exp7.K71Boundary.twoClass_seventh_order",
+    "Exp7.K71Boundary.twoClass_order",
+    "Exp7.K71Boundary.twoClass_generates",
+    "Exp7.K71Boundary.normTwoCoordinates_one",
+    "Exp7.K71Transitions.idealTwo_map_inclusion",
+    "Exp7.K71Transitions.transition_twoClass",
+    "Exp7.K71Transitions.levelTransition_class",
+    "Exp7.K71Transitions.extend_levelClass",
+    "Exp7.K71Tower.residueReduction_intCast",
+    "Exp7.K71Tower.residueReduction_surjective",
+    "Exp7.K71Tower.normTwoCoordinates_intCast",
+    "Exp7.K71Tower.transition_coordinates",
+    "Exp7.K71Tower.towerTransition_surjective",
+    "Exp7.K71Tower.fivePrimaryCoordinate_intCast",
+    "Exp7.K71Tower.fivePrimaryCoordinate_class",
+    "Exp7.K71Tower.fivePrimaryCoordinate_surjective",
+    "Exp7.K71Tower.fivePrimaryCoordinate_kernel_card",
+    "Exp7.K71Tower.fivePrimaryCoordinate_compatible",
+    "Exp7.K71Kernel.equivPic_boundary",
+    "Exp7.K71Kernel.boundary_injective",
+    "Exp7.K71Kernel.extend_boundary",
+    "Exp7.K71Kernel.boundary_range",
+    "Exp7.K71Kernel.boundary_extend_exact",
+    "Exp7.K71Kernel.extend_eq_one_iff",
+    "Exp7.K71Kernel.kernel_card_totient",
+    "Exp7.K71Kernel.kernel_card",
+    "Exp7.K71Kernel.short_exact"
+  ],
+  "scope": "Native Exp7 Lean 4.37.0-rc1: build and kernel replay of the complete project import closure for the new ring-class arithmetic modules, against compiled pinned Mathlib imports. No fresh replay of all Mathlib; no CM-point/theta/Selmer identification or terminal BSD theorem.",
+  "source_sha256": {
+    "Exp7Lean/Exp7Lean/Above.lean": "8b837400b6887ae821eca70d8be6fc2139910d6c59333f564c2c73b6818da494",
+    "Exp7Lean/Exp7Lean/Basic.lean": "f9425547cb760648e8df0c11978767442986bd464fb81e1eee29035f0fc93081",
+    "Exp7Lean/Exp7Lean/ClassGroup/Converse.lean": "61aa5a337dfd17010cd91402484c511ffc3ce32d4aa64861847a17a60ca7be56",
+    "Exp7Lean/Exp7Lean/ClassGroup/Criterion.lean": "9e61a45a6600c5f79950c5c3b0efb608872ee3281d101400bc3f1016782f4a0c",
+    "Exp7Lean/Exp7Lean/ClassGroup/Defs.lean": "3a3ebc321d7c804f42259282f10336ab60b670248b0ec20e0b2961cc1ca67d35",
+    "Exp7Lean/Exp7Lean/ClassGroup/GenBoundProof.lean": "3a9e71b6c808be34ca01a45e47e4a23ec8e2e7b651fd1414ce2f5cfd2f91cd05",
+    "Exp7Lean/Exp7Lean/ClassGroup/SeventyOne.lean": "937f9af1b17c84b5adf50844d6a45af475261be5b637e6fcc4123337ec630e7a",
+    "Exp7Lean/Exp7Lean/ClassGroup/SeventyOneLocal.lean": "efec87a9364cfe8d1944eb05efc9f137084c484f7538e9659126de57b203a601",
+    "Exp7Lean/Exp7Lean/Final.lean": "b227b1f9926dc87b8a33ad99bbb747a6e2cdf01724fe0d35b6dc9695f4474178",
+    "Exp7Lean/Exp7Lean/Low.lean": "255d2255c0c949e354afd798fd7b042b4c8540349abad5f38f300268edbe6032",
+    "Exp7Lean/Exp7Lean/Main.lean": "feb65f24525b4ebf346cf22c627ec826f91ef46a777c7173cc37c32fbdde553c",
+    "Exp7Lean/Exp7Lean/RingClass/Checks.lean": "af0ae85090d8691fd5e39e3a792a5d9143702124c7a4903ee909ba8518fb7207",
+    "Exp7Lean/Exp7Lean/RingClass/ClassMap71.lean": "92e8d0166c1c90ce480b12ef316a147f518f9acc15249ae695820abd9ed261f3",
+    "Exp7Lean/Exp7Lean/RingClass/FivePowerUnits.lean": "2f2107fbd9bc25fd031606c0a1327647fb57cbfd1cc8efbe328596a6a619cbf1",
+    "Exp7Lean/Exp7Lean/RingClass/Kernel71.lean": "cca3dc32a2f320edce5e4796e1da7b11e6a170465169db77321c7fb950317565",
+    "Exp7Lean/Exp7Lean/RingClass/NormTwoBoundary71.lean": "21fb8c794c3df222a19dd25bc0f49d7254bdde08d6fdd707814ee8068a0094be",
+    "Exp7Lean/Exp7Lean/RingClass/NormTwoIndex71.lean": "e64b95fb5aab2dfd41b8d999803407ed05c2e6073afa0f3715fbcd3d3a4cc8d7",
+    "Exp7Lean/Exp7Lean/RingClass/Order71.lean": "d33d1c817064bd899d874c66b609dda34afa3de59b6ba3da1966a68fe10f84c4",
+    "Exp7Lean/Exp7Lean/RingClass/Relative71.lean": "37010df379c50fead9c1db9d073b0f2b060dc39fb556fc4ac24e6ecbb8e14186",
+    "Exp7Lean/Exp7Lean/RingClass/RingClass71.lean": "94aaed340bf468d43b9243de08a09a45de068177305a6cdf6e21a71d2f6c2ae5",
+    "Exp7Lean/Exp7Lean/RingClass/Split71.lean": "949d4c8ef00616fb71cc25963b75df25a02541bef23578b5c13848982868a6e9",
+    "Exp7Lean/Exp7Lean/RingClass/SplitSubmodules.lean": "60af7e56eda4cacafe2772ada7d18e323c1717a730dde936bb603d8506c01a3a",
+    "Exp7Lean/Exp7Lean/RingClass/Tower71.lean": "427fcba3443db0a1ca05cdbe2e27544d89e797ea960eb6bfc73dbee8c0d103c0",
+    "Exp7Lean/Exp7Lean/RingClass/Transitions71.lean": "4afba2ab6f1ed620827c51cfc17b6bb07b0137a0ec4bd4c39533fe91a580e924",
+    "Exp7Lean/Exp7Lean/Step1.lean": "a1e03fdd665d455f9c3b66fb8fb050149af809417323e1c78cde59d8e4f56d7d",
+    "Exp7Lean/lake-manifest.json": "76c5d718f19542e45bcb03c0c338d12aaacb91db84c1168b8e1ce96b52f7245c",
+    "Exp7Lean/lakefile.toml": "d2878f98323d801fce464d1aae6a5929597e57f213e907afbde6bb7840f4d0f8",
+    "Exp7Lean/lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+    "research/bsd-ring-class-arithmetic/verify.py": "f55063a6f2c7dbb34d94baf04fe2ed2903a6fe6fbf3d204f5b3979085654bc59"
+  },
+  "started_utc": "2026-11-28T22:31:55.244626+00:00",
+  "status": "passed",
+  "theorem_axioms": {
+    "Exp7.K71Boundary.alpha_mul_inverse_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.alpha_ne_zero": [
+      "propext"
+    ],
+    "Exp7.K71Boundary.coe_alphaBarResidueUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.coe_alphaResidueUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.comap_map_eq_of_coprime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.conductor_mul_mem_of_mem_map": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.idealTwo_seventh_eq_comap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.inverseLineToSeventh_bijective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.mem_inverseLine_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.normTwoCoordinates_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.ratioAt_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.twoClass_generates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.twoClass_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.twoClass_seventh_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.twoClass_seventh_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Boundary.twoClass_seventh_pic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.beta_mul_conjugate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.canonical_span_eq_extended": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.coe_beta": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.coe_twoIdealUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.equivPic_extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.equivPic_extendedHom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.equivPic_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.equivPic_mk_of_fractionRing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.extend_five_power_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.extend_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.extend_transition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.extend_twoClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.idealTwo_isUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.idealTwo_map": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.idealTwo_mul_bar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.invertible_baseChange_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.pic_extend_five_power_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.pic_extend_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.pic_generator_lifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.pic_map_unitsToPic_of_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71ClassMap.unitsToPic_mapEquiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.coe_alphaBarUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.coe_alphaUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.existsUnique_omega": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.fourth_power_order_of_reduce25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.generates_of_reduce25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaFive_congr": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaFive_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaResidue_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaResidue_discriminant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaResidue_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaResidue_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.omegaResidue_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.order_of_reduce25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.principal_images_units": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_generates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_reduce25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.ratioAt_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.rootDifference_isUnit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.splitPadic_omega": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.splitResidue_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.splitResidue_omega": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.splitResidue_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.unitCoordinates_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Five.units_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.boundary_extend_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.boundary_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.boundary_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.equivPic_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.extend_boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.extend_eq_one_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.kernel_card_totient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Kernel.short_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_cardQuot": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_coprime_bar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_isMaximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_isPrime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.idealTwo_quotient_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.quotientEquivZModTwo_apply_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.residueTwo_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.residueTwo_beta": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.residueTwo_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71NormTwo.residueTwo_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.algebraMap_fraction_apply": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.algebraMap_order_apply": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.conductorIdeal_eq_span": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.conductorIdeal_subset_order": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.conductorQuotient_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.ideal_le_conductorIdeal_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.imMod_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.imMod_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.intCast_mem_order": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.mem_conductorIdeal_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.mem_order_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.mem_order_iff_exists": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.mem_span_conductor_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.modelMap_im": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.modelMap_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.modelMap_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.modelMap_re": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.model_discriminant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.mul_mem_order": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_isFractionRing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_le_iff_dvd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_ne_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.order_pow_succ_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.realMod_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Order.realMod_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.conductor_le_unitSubmodule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.isUnit_iff_eq_one_or_neg_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.mem_one_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.principal_submodule_eq_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.principal_submodule_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Relative.unitsToPic_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.class_group_cyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.class_number": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.class_number_25": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.class_number_totient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.cyclicKernelCoordinates_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.kernelGenerator_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.kernel_card_totient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.kernel_cyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.maximal_picard_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.picard_card_totient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71RingClass.picard_cyclic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.conductorQuotient_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.conjugateResidue_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.conjugateResidue_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.invertibleSubmodules_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.mem_order_iff_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.residue_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_fst": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_ker": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_snd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitPair_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Split.splitResidue_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.fivePrimaryCoordinate_class": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.fivePrimaryCoordinate_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.fivePrimaryCoordinate_intCast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.fivePrimaryCoordinate_kernel_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.fivePrimaryCoordinate_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.normTwoCoordinates_intCast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.residueReduction_intCast": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.residueReduction_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.towerTransition_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Tower.transition_coordinates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Transitions.extend_levelClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Transitions.idealTwo_map_inclusion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Transitions.levelTransition_class": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.K71Transitions.transition_twoClass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.common_kernel_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.common_kernel_mem_line": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.exists_line": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.line_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.line_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.line_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.mem_line": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.projection_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.scalar_surjective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Exp7.SplitSubmodules.SplitData.unitsEquiv_val": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "toolchain": "leanprover/lean4:v4.37.0-rc1"
+}
