@@ -1,0 +1,29 @@
+name = "CherryPickPure"
+version = "0.1.0"
+defaultTargets = []
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ShortTwoIsogeny"
+allowNonModules = true
+
+[[lean_lib]]
+name = "TwoIsogenyCertificate"
+allowNonModules = true
+
+[[lean_lib]]
+name = "Local29Certificates"
+allowNonModules = true
+
+[[lean_lib]]
+name = "BSDCMPeriods"
+allowNonModules = true
+
+[[lean_lib]]
+name = "P5UnitFamilyBridge"
+allowNonModules = true
+
