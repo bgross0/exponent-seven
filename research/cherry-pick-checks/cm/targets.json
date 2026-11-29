@@ -140,6 +140,18 @@
         "Exp7.CM.ShortTwoIsogeny.twoParameter_exception",
         "Exp7.CM.ShortTwoIsogeny.twoParameter_normalized_a"
       ]
+    },
+    {
+      "module": "Exp7Lean.CM.EndpointKernelModel",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.kernelModel_discriminant",
+        "Exp7.CM.ShortTwoIsogeny.kernelModel_elliptic",
+        "Exp7.CM.ShortTwoIsogeny.kernelModel_isogeny",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_nonzero",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_normalization_den",
+        "Exp7.CM.ShortTwoIsogeny.endpoint_kernel_coefficient",
+        "Exp7.CM.ShortTwoIsogeny.exists_endpoint_field_isogeny"
+      ]
     }
   ]
 }

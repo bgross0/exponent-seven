@@ -59,7 +59,11 @@
     },
     "Exp7Lean/CM/TwoEndpointDescent.lean": {
       "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/TwoEndpointDescent.lean",
-      "sha256": "ba5aec7d1e4387f2a3b48374bab66bdfcafb28ca0de324df70a8f0a5fd4d3c2d"
+      "sha256": "fdac11cf6f53cd7894cc19950cee94770b55cee2ce1102f52f8025629924f8a2"
+    },
+    "Exp7Lean/CM/EndpointKernelModel.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/EndpointKernelModel.lean",
+      "sha256": "27d337e632144c5a9d8c49bcf90c4ace194f81359a7cacb4e99cd3dee48fd6d3"
     }
   }
 }

@@ -31,13 +31,36 @@ theorem twoParameter_j_pair [CharZero F] (a e : F)
   have ht : 4 * (-4 * a - 15 * e ^ 2) ^ 3 +
       27 * (-22 * e ^ 3 - 8 * a * e) ^ 2 =
       -16 * (a + 3 * e ^ 2) * (4 * a + 3 * e ^ 2) ^ 2 := by ring
+  have shift256 : twoParameter a e + 256 =
+      768 * a / (4 * a + 3 * e ^ 2) := by
+    apply (eq_div_iff hC).2
+    unfold twoParameter
+    rw [add_mul, div_mul_cancel₀ _ hC]
+    ring
+  have shift16 : twoParameter a e + 16 =
+      48 * (-4 * a - 15 * e ^ 2) / (4 * a + 3 * e ^ 2) := by
+    apply (eq_div_iff hC).2
+    unfold twoParameter
+    rw [add_mul, div_mul_cancel₀ _ hC]
+    ring
+  -- Abstract the denominator factors before invoking field_simp.
+  have source (A B C : F) (hB : B ≠ 0) (hC : C ≠ 0) :
+      (768 * A / C) ^ 3 =
+        (6912 * A ^ 3 / (B ^ 2 * C)) * (-256 * B / C) ^ 2 := by
+    field_simp [hB, hC] <;> ring
+  have dest (A B C : F) (hB : B ≠ 0) (hC : C ≠ 0) :
+      (48 * A / C) ^ 3 =
+        (6912 * A ^ 3 / (-16 * B * C ^ 2)) * (-256 * B / C) := by
+    field_simp [hB, hC] <;> ring
   constructor
-  · unfold shortJ twoParameter
+  · rw [shift256]
+    unfold shortJ twoParameter
     rw [hs]
-    field_simp [hB, hC] <;> ring
-  · unfold shortJ twoParameter
+    exact source a _ _ hB hC
+  · rw [shift16]
+    unfold shortJ twoParameter
     rw [ht]
-    field_simp [hB, hC] <;> ring
+    exact dest (-4 * a - 15 * e ^ 2) _ _ hB hC
 
 def pairDen (j k : F) : F :=
   (720 - j) ^ 2 * (768 - k) - (720 - j) * 16773120 -

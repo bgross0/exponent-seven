@@ -46,3 +46,24 @@ with marked kernel (1,0) over the endpoint field, without choosing a
 square root there. Identifying the complex scaling isomorphism,
 coherent twists over the ring-class tower, CM reciprocity, and the
 BSD arithmetic augmentation still remain. No new receipt is claimed.
+
+## Actual endpoint-field isogeny continuation
+
+Run 46276282335 accepted ShortTwoDescent (all ten declarations, including
+axiom auditing), but failed TwoEndpointDescent at the two field_simp
+steps in twoParameter_j_pair. The other candidate proof sites emitted
+no errors, but the module was not accepted. The repair isolates abstract
+denominator factors and performs the two numerator-shift identities first.
+The accepted ShortTwoDescent bytes are unchanged.
+
+EndpointKernelModel adds seven candidate declarations. The kernel model
+y^2=x^3+r*x-1-r has discriminant -16(r+3)^2(4r+3). Under the explicit
+nonexception and nonsingularity assumptions, the normalized coefficient
+r belongs to the endpoint field, the model is elliptic, and an actual
+TauCeti isogeny of degree two exists there. The final statement retains
+the exact source and target coefficient scaling identities.
+The exceptional e=0 case and the singular-modulus field membership
+are not proved here. A complex square root of e would identify the
+normalized source and target with the original models; formalizing the
+isomorphisms and comparing maps, and coherent twists, remain separate.
+No new verification receipt is claimed for this continuation.
