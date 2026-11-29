@@ -1099,7 +1099,7 @@ d8b214ae5a222612ed909587a91db2275b2bf398e04105facad1020bfbe82bf0  ./certificate.
 91f53d560206ef64b50502c0cb97eaf7e532bfbe4da4c565c355f0213d655357  ./coordination/LOG_TEMPLATE.md
 826e99ae7fc65fb8634d05f3a893132b545f97777389c3b17f3cb00760d290b7  ./coordination/ROADMAP.md
 0ee2eb92672852c35d9a61694e6995604b04ec8f7f06efda9527d3148577d6ae  ./coordination/logs/A.md
-a9a93210299d88d43ccdc254a47bf283aa6a7f33567006ac02ae967b9ed33e6c  ./coordination/logs/precision-smoothed-cubic.md
+4481d31e45017044a81adce76f37c3bfaa9c622501eb9ddc15c5323eb3523f61  ./coordination/logs/precision-smoothed-cubic.md
 d874e645b2ca570a2f2820cf9c297acc8d075047651d794e04fe7bae3d0f04c8  ./figures.py
 fcc31e47c98c56b97cf6b686377a55467c5a169e4251f2595fc7d667135927a6  ./frontier/bridge30000/Declarations435.lean
 89db25127c67426f170c35bd83c88d3797a628bd6b3a83a082593ab0d3dd70e7  ./frontier/bridge30000/Declarations437.lean
@@ -1124,6 +1124,8 @@ a6ebfc880fb7382a656c595baadb470c911016e2850ba129b8c9c71ead5568f9  ./frontier/che
 69b21156a2c9b9b7b46c45d865f6552eb686c5c306dc836020ad717adf58b3d9  ./frontier/chebyshev-sums/lean437-declarations.log
 d2df17509408256ab4a6b3a4bc0d728be17803b4e2a79585c737886ca8d3a221  ./frontier/chebyshev-sums/lean437-receipt.json
 edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/forced-norm-factors/Audit.lean
+7705973d611b168518724bd73585074a5fc105094e5b65dafd88e673529baa79  ./frontier/forced-norm-factors/README.md
+836e7807b1740bfaace6c137914d0ad1563a7127fe7610f02839e5c8d3ae2143  ./frontier/forced-norm-factors/verification.log
 5b7782c2a12db390957b6ef011c7d833887bbcb0367c66dd1060ca4291b5626f  ./frontier/grh-integration/README.md
 9bf337f309bc0f735d3d1c879c54a1b0152832a0d7179b6302aeb05de8682948  ./frontier/grh-integration/bridge/Final.lean
 e0a6a8a225bab9889509e10eb8229a72649c2996d8f8683530839e2b5bf017c5  ./frontier/grh-integration/bridge/Imported.lean

@@ -1,0 +1,151 @@
+UTC start 2026-11-29T02:19:28Z
+Host precision7670
+Proof source c56ea923f089d39918bb15575f9ce6d1c17c6691
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Pinned project and Mathlib imports used their local build cache. Both new module targets were initially absent.
+
+$ lake -q build Exp7Lean.Arithmetic.ForcedNormFactors Exp7Lean.Arithmetic.ForcedNormExamples
+⚠ [18291/18306] Replayed Exp7Lean.Basic
+warning: Exp7Lean/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18293/18306] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18295/18306] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18297/18306] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18299/18306] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+[exit 0, 8.37 seconds]
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.ForcedNormFactors
+replaying Exp7Lean.Arithmetic.ForcedNormFactors
+[exit 0, 3.12 seconds]
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.ForcedNormExamples
+replaying Exp7Lean.Arithmetic.ForcedNormExamples
+[exit 0, 3.73 seconds]
+
+$ lake env lean ../frontier/forced-norm-factors/Audit.lean
+Exp7.ForcedNormFactors.splits_of_norm_factor {q s m p : ℕ} (hq : Nat.Prime q) (hp : Nat.Prime p) (hp2 : p ≠ 2)
+  (hm : q + s ^ 2 = 4 * m) (hmq : m < q) (hmpos : 0 < m) (hd : p ∣ m) : Exp7.Splits q p ∧ ¬p ∣ s
+'Exp7.ForcedNormFactors.splits_of_norm_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.eq_seventh_of_fourth_dvd {q s m p : ℕ} (hE : Exp7.IsExp7 q) (hp : Nat.Prime p) (hp8 : 8 < p)
+  (hs : 0 < s) (hsq : s ^ 2 ≤ q) (hm : q + s ^ 2 = 4 * m) (hd : p ^ 4 ∣ m) : m = p ^ 7
+'Exp7.ForcedNormFactors.eq_seventh_of_fourth_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.two_forced_split_primes {q : ℕ} (hq : Nat.Prime q) (h9 : 9 < q) (h8 : q % 8 = 3) :
+  ∃ p r, Nat.Prime p ∧ Nat.Prime r ∧ p ≠ r ∧ p ∣ (q + 1) / 4 ∧ r ∣ (q + 9) / 4 ∧ Exp7.Splits q p ∧ Exp7.Splits q r
+'Exp7.ForcedNormFactors.two_forced_split_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.pair_fourth_dvd {q p : ℕ} (hE : Exp7.IsExp7 q) (hq : 4 * 8 ^ 7 < q) (hp : Nat.Prime p) :
+  (p ^ 4 ∣ (q + 1) / 4 → (q + 1) / 4 = p ^ 7) ∧ (p ^ 4 ∣ (q + 9) / 4 → (q + 9) / 4 = p ^ 7)
+'Exp7.ForcedNormFactors.pair_fourth_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.one_norm_fourth_free {q : ℕ} (hE : Exp7.IsExp7 q) (hq : 4 * 8 ^ 7 < q) :
+  (∀ (p : ℕ), Nat.Prime p → ¬p ^ 4 ∣ (q + 1) / 4) ∨ ∀ (r : ℕ), Nat.Prime r → ¬r ^ 4 ∣ (q + 9) / 4
+'Exp7.ForcedNormFactors.one_norm_fourth_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.not_isExp7_of_short_root {q s p : ℕ} (hp : Nat.Prime p) (hp8 : 8 < p) (hs : 0 < s)
+  (hsq : s ^ 2 ≤ q) (hd : 4 * p ^ 4 ∣ q + s ^ 2) (hlt : q + s ^ 2 < 4 * p ^ 7) : ¬Exp7.IsExp7 q
+'Exp7.ForcedNormFactors.not_isExp7_of_short_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_short_root_30649 {q s : ℕ} (hlo : 39 * 10 ^ 29 ≤ q) (hhi : q ≤ 10 ^ 32) (hs : 0 < s)
+  (hsmax : s ≤ 10 ^ 15) (hd : 4 * 30649 ^ 4 ∣ q + s ^ 2) : ¬Exp7.IsExp7 q
+'Exp7.ForcedNormFactors.first_row_short_root_30649' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_exclusion {q p : ℕ} (hlo : 39 * 10 ^ 29 ≤ q) (hhi : q ≤ 10 ^ 32) (hp : Nat.Prime p)
+  (hlarge : 30579 ≤ p) (hd : p ^ 4 ∣ (q + 1) / 4 ∨ p ^ 4 ∣ (q + 9) / 4) : ¬Exp7.IsExp7 q
+'Exp7.ForcedNormFactors.first_row_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.unique_fourth_power_shift {q s t p r : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
+  (hs : Odd s) (hsmax : s ≤ 10 ^ 13) (ht : Odd t) (htmax : t ≤ 10 ^ 13) (hp : Nat.Prime p) (hr : Nat.Prime r)
+  (hd : p ^ 4 ∣ (q + s ^ 2) / 4) (he : r ^ 4 ∣ (q + t ^ 2) / 4) : s = t
+'Exp7.ForcedNormFactors.unique_fourth_power_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.Examples.one_excluded :
+  Nat.Prime Exp7.ForcedNormFactors.Examples.one ∧
+    39 * 10 ^ 29 ≤ Exp7.ForcedNormFactors.Examples.one ∧
+      Exp7.ForcedNormFactors.Examples.one ≤ 10 ^ 32 ∧
+        Exp7.ForcedNormFactors.Examples.one % 8 = 3 ∧
+          Exp7.ForcedNormFactors.Examples.fourInert Exp7.ForcedNormFactors.Examples.one ∧
+            Exp7.Splits Exp7.ForcedNormFactors.Examples.one 30649 ∧
+              Exp7.Splits Exp7.ForcedNormFactors.Examples.one 19 ∧
+                30649 ^ 4 ∣ (Exp7.ForcedNormFactors.Examples.one + 1) / 4 ∧
+                  ¬Exp7.IsExp7 Exp7.ForcedNormFactors.Examples.one
+'Exp7.ForcedNormFactors.Examples.one_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.Examples.three_excluded :
+  Nat.Prime Exp7.ForcedNormFactors.Examples.three ∧
+    39 * 10 ^ 29 ≤ Exp7.ForcedNormFactors.Examples.three ∧
+      Exp7.ForcedNormFactors.Examples.three ≤ 10 ^ 32 ∧
+        Exp7.ForcedNormFactors.Examples.three % 8 = 3 ∧
+          Exp7.ForcedNormFactors.Examples.fourInert Exp7.ForcedNormFactors.Examples.three ∧
+            Exp7.Splits Exp7.ForcedNormFactors.Examples.three 30649 ∧
+              Exp7.Splits Exp7.ForcedNormFactors.Examples.three 29 ∧
+                30649 ^ 4 ∣ (Exp7.ForcedNormFactors.Examples.three + 9) / 4 ∧
+                  ¬Exp7.IsExp7 Exp7.ForcedNormFactors.Examples.three
+'Exp7.ForcedNormFactors.Examples.three_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.Examples.shifted_excluded :
+  Nat.Prime Exp7.ForcedNormFactors.Examples.shifted ∧
+    39 * 10 ^ 29 ≤ Exp7.ForcedNormFactors.Examples.shifted ∧
+      Exp7.ForcedNormFactors.Examples.shifted ≤ 10 ^ 32 ∧
+        Exp7.ForcedNormFactors.Examples.shifted % 8 = 3 ∧
+          Exp7.ForcedNormFactors.Examples.fourInert Exp7.ForcedNormFactors.Examples.shifted ∧
+            Squarefree ((Exp7.ForcedNormFactors.Examples.shifted + 1) / 4) ∧
+              Squarefree ((Exp7.ForcedNormFactors.Examples.shifted + 9) / 4) ∧
+                30649 ^ 4 ∣ (Exp7.ForcedNormFactors.Examples.shifted + 5 ^ 2) / 4 ∧
+                  42299 ^ 4 ∣ (Exp7.ForcedNormFactors.Examples.shifted + 6160204592197 ^ 2) / 4 ∧
+                    Exp7.Splits Exp7.ForcedNormFactors.Examples.shifted 19 ∧
+                      ¬Exp7.IsExp7 Exp7.ForcedNormFactors.Examples.shifted
+'Exp7.ForcedNormFactors.Examples.shifted_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0, 2.81 seconds]
+
+12 axiom reports matched the expected theorem names and axiom list.
+UTC end 2026-11-29T02:19:46Z
