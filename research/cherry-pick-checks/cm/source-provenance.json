@@ -7,7 +7,7 @@
   "sources": {
     "Exp7Lean/CM/ShortTwoIsogeny.lean": {
       "source_file": "cm-integration/velu/ShortTwoIsogeny.lean",
-      "sha256": "01cf0cc92fd8a9a787adc22220f1c402388ee52f28a6ac0552b330943b5b6c52"
+      "sha256": "2cab1c6916f00e2a4e9be656a683caf645177cf655f60bd2c287904ad92e3509"
     },
     "Exp7Lean/CM/Addition.lean": {
       "source_file": "cm-integration/adapter/Exp7Lean/CM/Addition.lean",

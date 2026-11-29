@@ -42,7 +42,6 @@ theorem translateX (a b e x y : F)
       rw [hn]
     _ = e + (3 * e ^ 2 + a) / (x - e) := by
       field_simp [hd]
-      ring
 
 theorem translateY (a e x y : F) (hd : x - e ≠ 0) :
     -(y / (x - e)) * (e + (3 * e ^ 2 + a) / (x - e) - x) - y =
