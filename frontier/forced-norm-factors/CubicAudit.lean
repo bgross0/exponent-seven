@@ -1,0 +1,25 @@
+import Exp7Lean.Arithmetic.CubicNormExample
+import Exp7Lean.Arithmetic.FirstRow.Cubic
+
+#check Exp7.ForcedNormFactors.norm_of_cube_factor
+#print axioms Exp7.ForcedNormFactors.norm_of_cube_factor
+#check Exp7.ForcedNormFactors.conductor_le_of_cube_factor
+#print axioms Exp7.ForcedNormFactors.conductor_le_of_cube_factor
+#check Exp7.ForcedNormFactors.residual_square_of_cube_factor
+#print axioms Exp7.ForcedNormFactors.residual_square_of_cube_factor
+#check Exp7.ForcedNormFactors.possibleNorm_eq_true
+#print axioms Exp7.ForcedNormFactors.possibleNorm_eq_true
+#check Exp7.ForcedNormFactors.not_isExp7_of_cube_check
+#print axioms Exp7.ForcedNormFactors.not_isExp7_of_cube_check
+#check Exp7.ForcedNormFactors.fifth_power_bound_of_shift_cube
+#print axioms Exp7.ForcedNormFactors.fifth_power_bound_of_shift_cube
+#check Exp7.ForcedNormFactors.first_row_no_large_cube
+#print axioms Exp7.ForcedNormFactors.first_row_no_large_cube
+#check Exp7.ForcedNormFactors.fundamental_cube_exclusion
+#print axioms Exp7.ForcedNormFactors.fundamental_cube_exclusion
+#check Exp7.ForcedNormFactors.CubeExample.no_ordinary_cube
+#print axioms Exp7.ForcedNormFactors.CubeExample.no_ordinary_cube
+#check Exp7.ForcedNormFactors.CubeExample.excluded
+#print axioms Exp7.ForcedNormFactors.CubeExample.excluded
+#check Exp7.ForcedNormFactors.CubeExample.excluded_by_million_prime
+#print axioms Exp7.ForcedNormFactors.CubeExample.excluded_by_million_prime
