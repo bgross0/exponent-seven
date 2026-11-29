@@ -36,7 +36,10 @@ theorem exists_algebraic_isogeny (f : ℕ) [NeZero f] (hf : Odd f)
     (L := periods f (normTwoUnit f hf * U)) (M := periods f U)
     (curveMapHom f hf U)
     (fun z ↦ by
-      simpa only [curveMapHom_apply] using curveMap_complexRepresentative f hf U z)
+      change curveMap f hf U
+        (PeriodCurve.point (periods f (normTwoUnit f hf * U)) z) =
+          PeriodCurve.point (periods f U) z
+      exact curveMap_complexRepresentative f hf U z)
     huL hcosets (curveMapHom_kernel_card f hf U)
 
 end Exp7.K71CurveStep
