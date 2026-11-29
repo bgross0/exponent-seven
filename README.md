@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24549331.svg)](https://doi.org/10.5281/zenodo.24549331)
 
-Ben Gross. 25 November 2026, revised 27 November 2026.
+Ben Gross. 25 November 2026, revised 28 November 2026.
 
 **Status: computer-assisted research note for independent review. Not refereed.**
 
