@@ -22,15 +22,15 @@ variable {F K : Type*} [Field F] [Field K]
 
 theorem mapX_ringHom (i : F →+* K) (a e x : F) :
     i (mapX a e x) = mapX (i a) (i e) (i x) := by
-  simp [mapX]
+  simp [mapX, map_ofNat]
 
 theorem mapY_ringHom (i : F →+* K) (a e x y : F) :
     i (mapY a e x y) = mapY (i a) (i e) (i x) (i y) := by
-  simp [mapY]
+  simp [mapY, map_ofNat]
 
 theorem target_ringHom (i : F →+* K) (a e : F) :
     (target a e).map i = target (i a) (i e) := by
-  ext <;> simp [target]
+  ext <;> simp [target, map_ofNat]
 
 /-- Both explicit pullbacks survive arbitrary extension of the base field.
 This applies to an actual isogeny, not just a rational map on coordinates. -/
@@ -156,8 +156,7 @@ theorem mapX_scale (a e x s : F) (hs : s ≠ 0) (hx : x - e ≠ 0) :
     rw [← mul_sub]
     exact mul_ne_zero (pow_ne_zero _ hs) hx
   unfold mapX
-  field_simp [hx, hd]
-  ring
+  field_simp [hx, hd] <;> ring
 
 /-- Rescaling commutes with the short Vélu ordinate, with its sign retained. -/
 theorem mapY_scale (a e x y s : F) (hs : s ≠ 0) (hx : x - e ≠ 0) :
@@ -167,8 +166,7 @@ theorem mapY_scale (a e x y s : F) (hs : s ≠ 0) (hx : x - e ≠ 0) :
     rw [← mul_sub]
     exact mul_ne_zero (pow_ne_zero _ hs) hx
   unfold mapY
-  field_simp [hx, hd]
-  ring
+  field_simp [hx, hd] <;> ring
 
 /-- A normalized short model with a₄=1 satisfies a quadratic equation
 for its a₆ coefficient determined by its j-invariant. The hypothesis is

@@ -128,6 +128,18 @@
         "Exp7.CM.ShortTwoIsogeny.normalized_b_relation",
         "Exp7.CM.ShortTwoIsogeny.normalized_kernel_relation"
       ]
+    },
+    {
+      "module": "Exp7Lean.CM.TwoEndpointDescent",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_j_pair",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_linear",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_recover",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_descends",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_den_factor",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_exception",
+        "Exp7.CM.ShortTwoIsogeny.twoParameter_normalized_a"
+      ]
     }
   ]
 }

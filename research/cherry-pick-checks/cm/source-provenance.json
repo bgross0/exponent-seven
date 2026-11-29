@@ -55,7 +55,11 @@
     },
     "Exp7Lean/CM/ShortTwoDescent.lean": {
       "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/ShortTwoDescent.lean",
-      "sha256": "8ee376d1b85858f47059db5f4c600046466fb4ec2e9fbe65b8e3d998183856ea"
+      "sha256": "4ca6b6bef2f08d4aa4421aee4c5cc4b8305f57cf2f7f1e45b06e21df0121dec2"
+    },
+    "Exp7Lean/CM/TwoEndpointDescent.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/TwoEndpointDescent.lean",
+      "sha256": "ba5aec7d1e4387f2a3b48374bab66bdfcafb28ca0de324df70a8f0a5fd4d3c2d"
     }
   }
 }

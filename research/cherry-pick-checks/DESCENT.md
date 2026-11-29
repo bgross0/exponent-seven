@@ -21,3 +21,28 @@ algebraicity/reciprocity and normalization inputs remain open.
 The previous accepted receipts remain immutable. The new candidate is
 included in the existing scoped CM target list, so CI compiles and audits
 it under the same exact toolchain pins.
+
+## Endpoint-pair descent continuation
+
+CI run 46275274921 failed on five tactic errors in ShortTwoDescent:
+explicit map_ofNat is needed for three ring-hom simplifications and
+field_simp had already closed both scaling goals. Those exact proof
+sites are repaired; no accepted receipt has been modified.
+
+TwoEndpointDescent adds seven candidate declarations, independent of
+the pending ShortTwoDescent module. For source coefficients a,b with
+b=-e^3-a*e, set t=-256(a+3e^2)/(4a+3e^2). The two endpoint invariants
+satisfy (t+256)^3=j*t^2 and (t+16)^3=k*t. Their first subresultant
+is pairDen(j,k)*t+pairNum(j,k)=0. Thus t belongs to the field of j,k
+if pairDen is nonzero. The inverse can fail only when the source j
+equals -3375 or satisfies j^2+191025*j-121287375=0 (assuming t nonzero
+and characteristic zero). Neither is possible for a singular modulus
+of degree seven; establishing that degree for the actual CM source
+is an external obligation, not silently assumed in the Lean results.
+
+For e nonzero, the kernel-normalized coefficient a/e^2 is recovered
+as -(3*t+768)/(4*t+256), with b/e^3=-1-a/e^2. This gives a model
+with marked kernel (1,0) over the endpoint field, without choosing a
+square root there. Identifying the complex scaling isomorphism,
+coherent twists over the ring-class tower, CM reciprocity, and the
+BSD arithmetic augmentation still remain. No new receipt is claimed.
