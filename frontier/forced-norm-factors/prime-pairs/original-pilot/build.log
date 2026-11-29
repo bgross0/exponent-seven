@@ -1,0 +1,3 @@
+'Exp7.PairedPilot.equations_force_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.PairedPilot.unique_candidate_witness' depends on axioms: [propext]
+'Exp7.PairedPilot.not_isExp7_of_paired_splits' depends on axioms: [propext, Classical.choice, Quot.sound]

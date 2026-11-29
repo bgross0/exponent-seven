@@ -64,3 +64,5 @@ The forward and reverse passes took 393.63 and 347.52 seconds respectively on on
 ## Next contiguous target
 
 The [larger wheel worker](sieve.cpp) partitions the 128 wheel periods from B up to 2B into 4,096 disjoint shards. In one measured shard it tested 1,270,879,321 base residues across 128 translates in 22.70 seconds on one Precision core. No candidate remained through 691. Its first translate had four survivors through 193, also found by both complete passes above. The other translates lie in disjoint intervals. Multiplying this shard time by 4,096 gives **25.8 core-hours** for one pass, before replay and scheduling costs. Covering the entire double interval requires every shard and an independent coverage check.
+
+To reproduce the four rejected corruptions of the forward logs, run `python3 "$src/reject.py" "$out"` from the repository root after extracting the archive. It changes temporary copies and checks for the specific expected error. [Recorded outcomes](corruption.log)

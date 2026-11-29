@@ -1,0 +1,29 @@
+{
+  "node": "precision7670",
+  "toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "import_checkout": "b4d6a3ecdc1b53a5be8c3631185911589803d2b4",
+  "modules": {
+    "PairedNormPilot": {
+      "source_sha256": "03c8e4612765b24255661c2e51f37a13d79e1a08db45e00ec7301adfe19c4d2a",
+      "olean_sha256": "9869c4f0b9735c8d87ec0eb8b0565f357c086a4263d1c8572f569cd0c71f1988",
+      "build_exit": 0,
+      "kernel_replay_exit": 0,
+      "axioms": [
+        "'Exp7.PairedPilot.equations_force_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Exp7.PairedPilot.unique_candidate_witness' depends on axioms: [propext]",
+        "'Exp7.PairedPilot.not_isExp7_of_paired_splits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_log": "kernel-replay.log"
+    },
+    "FourPrimeExclusion": {
+      "source_sha256": "eba33cd3f8c3c69f23eeb58bba3369cb8e197fab13a5b58b6d58425fc4d0f4e2",
+      "olean_sha256": "4ea211d8f331813b7d702ee77d4c44e867aaa151f619f951f427cd47b6ee82e5",
+      "build_exit": 0,
+      "kernel_replay_exit": 0,
+      "axioms": [
+        "'Exp7.FourPrimeExclusion.atMostOneSplit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_log": "four-prime-kernel.log"
+    }
+  }
+}

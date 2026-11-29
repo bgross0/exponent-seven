@@ -1,0 +1,7 @@
+band endpoint primes 23003 23399: terms=244104470 survivors_through_103=9356 largest_needed=191 unresolved=0
+band endpoint primes 25409 25799: terms=400864004 survivors_through_103=15215 largest_needed=199 unresolved=0
+band endpoint primes 28109 28499: terms=656058375 survivors_through_103=25117 largest_needed=181 unresolved=0
+band endpoint primes 31121 31489: terms=1072593310 survivors_through_103=41391 largest_needed=193 unresolved=0
+band endpoint primes 34403 34781: terms=1058625540 survivors_through_103=40614 largest_needed=199 unresolved=0
+Total covered by older norm bound: 3432245699
+cgroup peak_bytes=46325760 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648

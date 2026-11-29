@@ -58,3 +58,5 @@ done
 ```
 
 On the Precision, all 26 modules passed individual kernel replay and all 17 named declarations reported exactly `propext`, `Classical.choice`, and `Quot.sound`. The final timed commands took 653.21 seconds in total and peaked at 1,062,785,024 bytes with zero cgroup swap. Those timings use the existing dependency cache. [Verification receipt and printed theorems](verification.log)
+
+The [overlap audit](overlap/README.md) checks how many of these progression terms also satisfy the earlier single-prime exclusion. The [original four-prime pilot](original-pilot/README.md) retains its separate Lean sources and original kernel receipts.
