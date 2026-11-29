@@ -18,6 +18,22 @@ The two factors cannot both be divisible by $p$, since their difference is $2sy$
 - For $q\ge 3.9\times10^{30}$, **at most one positive odd shift $s\le 10^{13}$** can give a norm with a prime fourth-power divisor. Such a prime must exceed 19000 by the single-prime norm bound. Consecutive seventh powers above that threshold are farther apart than the full variation of the shifted norms. This is `unique_fourth_power_shift`.
 - For $3.9\times10^{30}\le q\le10^{32}$, a single short root suffices at $p=30649$. If $1\le s\le10^{15}$ and $4\cdot30649^4\mid q+s^2$, then `first_row_short_root_30649` proves `¬ IsExp7 q`. More generally, `not_isExp7_of_short_root` takes $q+s^2<4p^7$ and $s^2\le q$ as size bounds.
 
+## First-row coverage
+
+Let $3.9\times10^{30}\le q\le10^{32}$. For every positive odd $s\le10^7$, **one prime fourth-power divisor** of $(q+s^2)/4$ excludes exponent seven. This includes the previously allowed equality $(q+s^2)/4=p^7$. Any prime conductor satisfying that equality in this range has an odd split prime at most 139. [Theorem statements and proofs](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/Coverage.lean)
+
+To check the equality, write $s=2k+1$. The size bounds give $19238\le p<30579$ and $0\le k<5000000$. For each odd sieve prime $\ell$, inertness requires $(2k+1)^2-4p^7$ to be a quadratic nonresidue modulo $\ell$. Zero is impossible at a prime conductor $q>\ell$. The checker intersects the periodic sets of allowed $k$. No shift remains for any base across **1,119 prime bases and 5,595,000,000 pairs**. The count includes pairs whose associated integer lies outside the first row or is composite. [Sieve proof](../../Exp7Lean/Exp7Lean/Arithmetic/ShiftSieve.lean) and [kernel computations](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/ShiftBlocks.lean)
+
+For the first two possible split primes above the floor, 19249 and 19259, a second computation covers the **entire** equation $4p^7=x^2+qy^2$ for $q\ge3.9\times10^{30}$, $q$ prime, $q\equiv3\bmod8$ and $y\ge1$. Necessarily $y=1$. The possible $x$ run through 129119945609917 and 175890196726654 respectively, starting at zero. Every such prime conductor has a split prime at most 251. Consequently, a conductor with class-group exponent seven and $q\ge3.9\times10^{30}$ has **no split prime below 19267**. At the lower endpoint the single-prime norm inequality reached 19237. [First certificate](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/P19249.lean) and [second certificate](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/P19259.lean)
+
+There are 370,677,984 unit residue classes modulo $19249\cdot19259$. For each prime, the nonzero squares occur in pairs of roots $x,-x$. The Chinese remainder theorem therefore gives exactly 92,669,496 classes in which both primes are inert. The two tests exclude the other 278,008,488 classes. These are counts over a full period. The number of prime conductors in the interval passing the earlier tests is a separate question. Above $4\cdot19259^7$ the single-prime norm bound already enforces both signs.
+
+For a quadratic order with negative fundamental discriminant in the first interval, either a split prime below 19267 or a fourth-power hit at an odd shift through ten million proves that the exponent of its class group differs from seven. [Fundamental-discriminant theorem](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/Fundamental.lean)
+
+Coverage of the whole first row still needs an argument for conductors whose least split prime is at least 19267 and whose five million short shifted norms are all fourth-power-free. The longer shift window in the preceding section retains its at-most-one conclusion.
+
+From the repository root, the independent integer replay runs with `python3 frontier/forced-norm-factors/replay_shifted_powers.py`. In `Exp7Lean/`, build `Exp7Lean.Arithmetic.FirstRow.Fundamental` with Lake and run `lake env lean ../frontier/forced-norm-factors/FirstRowAudit.lean` to recover the statements and axioms. The receipt includes the separate kernel replays and the generator commands for both prime certificates. [Verification receipt](first-row-verification.log)
+
 ## Examples with all four pilot primes inert
 
 Each conductor below is prime, lies in the stated interval, is 3 modulo 8, and has 30593, 30631, 30637 and 30643 inert. Lean checks the primality certificates, symbols, divisibilities, and exclusions. [Example proofs](../../Exp7Lean/Exp7Lean/Arithmetic/ForcedNormExamples.lean)

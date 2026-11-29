@@ -1,0 +1,72 @@
+GRH-independent first-row coverage
+Proof source e688379057be0c37b13d6ecc35fabf6144509c8e
+Host precision7670
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+2026-11-29 UTC. Local builds and separate kernel replays against pinned compiled imports.
+
+Generator replay from the repository root
+  mkdir -p /tmp/first-row-certs
+  python3 Exp7Lean/Exp7Lean/Sieve/gen.py 19249 --q 3900000000000000000000000000000 --budget 1500000000 --out /tmp/first-row-certs --name P19249
+  python3 Exp7Lean/Exp7Lean/Sieve/gen.py 19259 --q 3900000000000000000000000000000 --budget 1500000000 --out /tmp/first-row-certs --name P19259
+  Both generated files matched the tracked files byte for byte.
+
+Lake build targets from Exp7Lean/ (all exited 0)
+  Exp7Lean.Arithmetic.FirstRow.P19249   built   247s
+  Exp7Lean.Arithmetic.FirstRow.P19259   built   359s
+  Exp7Lean.Arithmetic.FirstRow.ShiftBlocks   built   81s
+  Exp7Lean.Arithmetic.FirstRow.Coverage   built   6.2s
+  Exp7Lean.Arithmetic.FirstRow.Fundamental   built   1.8s
+
+Separate lake env leanchecker -v replays against compiled imports
+  Exp7Lean.Arithmetic.ForcedNormFactors   exit 0   4.02 s
+  Exp7Lean.Arithmetic.ShiftSieve   exit 0   3.45 s
+  Exp7Lean.Arithmetic.FirstRow.P19249   exit 0   4:17.59 (m:ss)
+  Exp7Lean.Arithmetic.FirstRow.P19259   exit 0   6:17.87 (m:ss)
+  Exp7Lean.Arithmetic.FirstRow.ShiftBlocks   exit 0   1:17.32 (m:ss)
+  Exp7Lean.Arithmetic.FirstRow.Coverage   exit 0   5.69 s
+  Exp7Lean.Arithmetic.FirstRow.Fundamental   exit 0   3.06 s
+
+Independent Python integer replay, exit 0
+  python3 frontier/forced-norm-factors/replay_shifted_powers.py
+1119 prime bases, 5000000 odd shifts, 5595000000 pairs, 0 survivors
+largest sieve prime needed: 139
+elapsed 10.53 s, exit 0
+
+Supplementary CRT counts. Nonzero square residues were enumerated separately at the two primes.
+product modulus 370716491 nonzero split residues 9624 9629
+unit pairs 370677984 both inert 92669496 at least one split 278008488
+
+$ lake env lean ../frontier/forced-norm-factors/FirstRowAudit.lean
+Exp7.ForcedNormFactors.shift_seventh {q p s : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q) (hs : Odd s)
+  (hmax : s ≤ 10 ^ 13) (hp : Nat.Prime p) (hd : p ^ 4 ∣ (q + s ^ 2) / 4) : 19000 < p ∧ q + s ^ 2 = 4 * p ^ 7
+'Exp7.ForcedNormFactors.shift_seventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.ShiftSieve.first_row_covered : Exp7.ForcedNormFactors.ShiftSieve.Covered 19238 30579
+'Exp7.ForcedNormFactors.ShiftSieve.first_row_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.Sieve.P19249.prime : Exp7.Sieve.PrimeStatement 19249 3900000000000000000000000000000
+'Exp7.Sieve.P19249.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.Sieve.P19259.prime : Exp7.Sieve.PrimeStatement 19259 3900000000000000000000000000000
+'Exp7.Sieve.P19259.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_exception_has_small_split {q s p : ℕ} (hq : Nat.Prime q) (hp : Nat.Prime p)
+  (hlo : 39 * 10 ^ 29 ≤ q) (hhi : q ≤ 10 ^ 32) (hs : Odd s) (hmax : s ≤ 10 ^ 7) (he : q + s ^ 2 = 4 * p ^ 7) :
+  ∃ l, Nat.Prime l ∧ 3 ≤ l ∧ l ≤ 139 ∧ Exp7.Splits q l
+'Exp7.ForcedNormFactors.first_row_exception_has_small_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_no_fourth_power {q : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
+  (hhi : q ≤ 10 ^ 32) {s p : ℕ} (hs : Odd s) (hmax : s ≤ 10 ^ 7) (hp : Nat.Prime p) : ¬p ^ 4 ∣ (q + s ^ 2) / 4
+'Exp7.ForcedNormFactors.first_row_no_fourth_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.boundary_norm_has_small_split {p q x y : ℕ} (hp : p = 19249 ∨ p = 19259) (hq : Nat.Prime q)
+  (hlo : 39 * 10 ^ 29 ≤ q) (h8 : q % 8 = 3) (hy : 1 ≤ y) (he : 4 * p ^ 7 = x ^ 2 + q * y ^ 2) :
+  ∃ l, Nat.Prime l ∧ 3 ≤ l ∧ l ≤ 251 ∧ Exp7.Splits q l
+'Exp7.ForcedNormFactors.boundary_norm_has_small_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_no_split_below_19267 {q p : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
+  (hp : Nat.Prime p) (hlt : p < 19267) : ¬Exp7.Splits q p
+'Exp7.ForcedNormFactors.first_row_no_split_below_19267' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.fundamental_first_row_exclusion (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hfund : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hneg : QuadraticAlgebra.discr a b < 0)
+  (hlo : 39 * 10 ^ 29 ≤ (QuadraticAlgebra.discr a b).natAbs) (hhi : (QuadraticAlgebra.discr a b).natAbs ≤ 10 ^ 32)
+  (witness :
+    (∃ l, Nat.Prime l ∧ l < 19267 ∧ Exp7.Splits (QuadraticAlgebra.discr a b).natAbs l) ∨
+      ∃ s p, Odd s ∧ s ≤ 10 ^ 7 ∧ Nat.Prime p ∧ p ^ 4 ∣ ((QuadraticAlgebra.discr a b).natAbs + s ^ 2) / 4) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.ForcedNormFactors.fundamental_first_row_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0; 9 theorem names and exact axiom lists matched]
