@@ -121,3 +121,9 @@ norms, and concrete elliptic matrices modulo5^8. It uses SymPy. The second
 regenerates the actual trace with standard-library exact integer
 arithmetic and compares its compressed bytes. Neither command asserts a
 new global class, a nonzero reflected logarithm, or a Lean theorem.
+
+## E433 raw product trace on the Precision
+
+For 433.a1 with K of discriminant −71 and p = 5, the [generator](product_trace_433.py) computes the trace of the undepleted CM product through coefficient 7,595 at 12 base-five digits. It retains weight orders 0, 1 and 2 in the cubic coefficient ring. The independent direct calculation overlaps through index 57 and checks 174 vector coefficients. The proper E433 projection, its precision loss, and any arithmetic interpretation require separate arguments. The transfer matrix above was calculated for E389. [Compressed coefficient table](product-433.json.gz) · [Original Precision receipt](product-433-receipt.json)
+
+From this directory, `python3 product_trace_433.py --check` regenerates the table and compares the compressed bytes with the published artifact.

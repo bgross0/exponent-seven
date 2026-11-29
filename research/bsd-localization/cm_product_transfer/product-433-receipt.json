@@ -1,0 +1,30 @@
+{
+  "bound": 7595,
+  "compressed_bytes": 255376,
+  "counts": {
+    "compact_table_storage_bytes": 38794536,
+    "enumerated_ideals": 1406237,
+    "ideals_prime_to_selected_p": 1125051,
+    "packed_table_storage_upper_bound_bytes": 75190956,
+    "raw_q_bound": 539245,
+    "selected_product_indices": 15084,
+    "selected_raw_sha256": "b284827274ba3e7ffa761e83bd359cbf77c2a20c14e2eb81983dc604e4f9e5a8",
+    "shared_jet_products": 1108964
+  },
+  "digits": 12,
+  "gzip_sha256": "d5127fed378a9616676c570ebb196a87b15b9ae0a16e3ab49a2d4d741aa2cbd1",
+  "performance": {
+    "generation_and_checks_seconds": 16.662967,
+    "peak_RSS_KiB": 288172,
+    "table_and_reflection_seconds": 10.644778
+  },
+  "status": "PASS",
+  "uncompressed_bytes": 664256,
+  "uncompressed_sha256": "ab188b74064a0b57513c65c1d57b0a9e827dd0ca44dc9580da12d9429af7e594",
+  "verification": {
+    "cubic_vector_coefficients_checked": 174,
+    "independent_naive_overlap_bound": 57,
+    "overlap_modulus": 244140625,
+    "pinned_CM_gzip_sha256": "5054b565231b63457eba413dfcb3e74eb0970891a6dfbc7a91375bdff57857d3"
+  }
+}
