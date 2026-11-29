@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "ShortTwoIsogeny"]
+✔ [6627/6629] Built ShortTwoIsogeny (1.0s)
+Build completed successfully (6629 jobs).

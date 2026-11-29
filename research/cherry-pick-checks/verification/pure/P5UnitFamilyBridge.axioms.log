@@ -1,0 +1,48 @@
+COMMAND: ["lake", "env", "lean", "/home/runner/work/exponent-seven/exponent-seven/research/cherry-pick-checks/pure/Audit_P5UnitFamilyBridge.lean"]
+@P5UnitFamilyBridge.finite_unit_at_residue_zero : ∀ {R : Type u_1} {S : Type u_2} {k : Type u_3} [inst : CommRing R]
+  [inst_1 : CommRing S] [inst_2 : CommRing k] (P : Polynomial R) (φ : R →+* S) (ρ : S →+* k) [IsLocalHom ρ] (x : S),
+  ρ x = 0 → IsUnit (P.coeff 0) → IsUnit (Polynomial.eval₂ φ x P)
+'P5UnitFamilyBridge.finite_unit_at_residue_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.finite_period389_unit : ∀ {R : Type u_1} {S : Type u_2} {k : Type u_3} [inst : CommRing R]
+  [inst_1 : CommRing S] [inst_2 : CommRing k] (P : Polynomial R) (z u : R),
+  BSDCMPeriods.phi7 z = 0 →
+    IsUnit 7 →
+      IsUnit u →
+        P.coeff 0 = BSDCMPeriods.period389 z * u →
+          ∀ (φ : R →+* S) (ρ : S →+* k) [IsLocalHom ρ] (x : S), ρ x = 0 → IsUnit (Polynomial.eval₂ φ x P)
+'P5UnitFamilyBridge.finite_period389_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.series_unit_of_period389_augmentation : ∀ {R : Type u_1} [inst : CommRing R] (F : PowerSeries R)
+  (z u : R),
+  BSDCMPeriods.phi7 z = 0 → IsUnit 7 → IsUnit u → PowerSeries.constantCoeff F = BSDCMPeriods.period389 z * u → IsUnit F
+'P5UnitFamilyBridge.series_unit_of_period389_augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.finite_period433_unit : ∀ {R : Type u_1} {S : Type u_2} {k : Type u_3} [inst : CommRing R]
+  [inst_1 : CommRing S] [inst_2 : CommRing k] (P : Polynomial R) (z u : R),
+  BSDCMPeriods.phi7 z = 0 →
+    IsUnit 7 →
+      IsUnit u →
+        P.coeff 0 = BSDCMPeriods.period433 z * u →
+          ∀ (φ : R →+* S) (ρ : S →+* k) [IsLocalHom ρ] (x : S), ρ x = 0 → IsUnit (Polynomial.eval₂ φ x P)
+'P5UnitFamilyBridge.finite_period433_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.series_unit_of_period433_augmentation : ∀ {R : Type u_1} [inst : CommRing R] (F : PowerSeries R)
+  (z u : R),
+  BSDCMPeriods.phi7 z = 0 → IsUnit 7 → IsUnit u → PowerSeries.constantCoeff F = BSDCMPeriods.period433 z * u → IsUnit F
+'P5UnitFamilyBridge.series_unit_of_period433_augmentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.every_ring_specialization_isUnit : ∀ {R : Type u_1} {S : Type u_2} [inst : CommRing R]
+  [inst_1 : CommRing S] (F : PowerSeries R), IsUnit F → ∀ (ev : PowerSeries R →+* S), IsUnit (ev F)
+'P5UnitFamilyBridge.every_ring_specialization_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.residue_order_zero : ∀ {R : Type u_1} {k : Type u_2} [inst : CommRing R] [inst_1 : CommRing k]
+  [Nontrivial k] (F : PowerSeries R), IsUnit F → ∀ (ρ : R →+* k), ((PowerSeries.map ρ) F).order = 0
+'P5UnitFamilyBridge.residue_order_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.product_preserves_quadratic_unit : ∀ {R : Type u_1} [inst : CommRing R] {ι : Type u_2}
+  [inst_1 : Fintype ι] (F₀ V : PowerSeries R) (F : ι → PowerSeries R),
+  F₀ = PowerSeries.X ^ 2 * V →
+    IsUnit V → (∀ (i : ι), IsUnit (F i)) → ∃ U, IsUnit U ∧ F₀ * ∏ i, F i = PowerSeries.X ^ 2 * U
+'P5UnitFamilyBridge.product_preserves_quadratic_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P5UnitFamilyBridge.series_unit_of_nontrivial_seventh_augmentation : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R]
+  (F : PowerSeries R) (z u : R),
+  IsPrimitiveRoot z 7 →
+    ∀ (j : ℕ),
+      j ≠ 0 → j < 7 → IsUnit 7 → IsUnit u → PowerSeries.constantCoeff F = BSDCMPeriods.period389 (z ^ j) * u → IsUnit F
+'P5UnitFamilyBridge.series_unit_of_nontrivial_seventh_augmentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+COMMAND: ["lake", "env", "lean", "/home/runner/work/exponent-seven/exponent-seven/research/cherry-pick-checks/pure/Audit_Local29Certificates.lean"]
+Local29Certificate.ordinaryRootMod841 : 139 ^ 2 + 6 * 139 + 29 = 0
+'Local29Certificate.ordinaryRootMod841' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.ordinaryRootResidue : 139 = 23
+'Local29Certificate.ordinaryRootResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.ordinaryRootInverse : 139 * 720 = 1
+'Local29Certificate.ordinaryRootInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.teichmullerRootMod841 : 574 ^ 7 = 1
+'Local29Certificate.teichmullerRootMod841' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.teichmullerRootResidue : 574 = 23
+'Local29Certificate.teichmullerRootResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.ordinaryRootSeventh : 139 ^ 7 = 88
+'Local29Certificate.ordinaryRootSeventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.residualEulerFactor : 1 - 720 * 574 = 17 * 29
+'Local29Certificate.residualEulerFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Local29Certificate.residualEulerQuotientNonzero : 17 ≠ 0
+'Local29Certificate.residualEulerQuotientNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]

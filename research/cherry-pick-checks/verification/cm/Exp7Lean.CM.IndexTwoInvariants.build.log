@@ -1,0 +1,44 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.IndexTwoInvariants"]
+✔ [8575/8828] Fetched TauCeti.Algebra.Module.Submodule.OrbitRelQuotient
+✔ [8577/8828] Fetched TauCeti.Algebra.Exact.Ladder
+✔ [8579/8828] Fetched TauCeti.Algebra.Module.Torsion.Map
+✔ [8581/8828] Fetched TauCeti.LinearAlgebra.Exact
+✔ [8798/9022] Fetched TauCeti.Algebra.Module.Torsion.Snake
+✔ [8810/9022] Fetched TauCeti.LinearAlgebra.FreeModule.ModN
+✔ [8812/9022] Fetched TauCeti.Algebra.Ring.TwoPowMulThreePow
+✔ [8995/9190] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.ShortWeierstrass
+✔ [8997/9190] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.TwoTorsion
+✔ [9185/9190] Fetched TauCeti.Analysis.SpecialFunctions.Elliptic.Torsion
+✔ [9187/9190] Fetched TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.HalfPeriod
+⚠ [9189/9190] Built Exp7Lean.CM.IndexTwoInvariants (1.4s)
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (9190 jobs).

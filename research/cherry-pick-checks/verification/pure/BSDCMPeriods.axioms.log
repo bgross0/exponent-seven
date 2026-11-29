@@ -1,0 +1,71 @@
+COMMAND: ["lake", "env", "lean", "/home/runner/work/exponent-seven/exponent-seven/research/cherry-pick-checks/pure/Audit_BSDCMPeriods.lean"]
+@BSDCMPeriods.cyclicPeriod_values389 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.cyclicPeriod BSDCMPeriods.values389 z = BSDCMPeriods.period389 z
+'BSDCMPeriods.cyclicPeriod_values389' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.cyclicPeriod_values433 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.cyclicPeriod BSDCMPeriods.values433 z = BSDCMPeriods.period433 z
+'BSDCMPeriods.cyclicPeriod_values433' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.bezout389 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.bezout389A z * BSDCMPeriods.period389 z + BSDCMPeriods.bezout389B z * BSDCMPeriods.phi7 z = 7
+'BSDCMPeriods.bezout389' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.bezout433 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.bezout433A z * BSDCMPeriods.period433 z + BSDCMPeriods.bezout433B z * BSDCMPeriods.phi7 z = 7
+'BSDCMPeriods.bezout433' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.seventh_root_factorization : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  (z - 1) * BSDCMPeriods.phi7 z = z ^ 7 - 1
+'BSDCMPeriods.seventh_root_factorization' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period389_one : ∀ {R : Type u_1} [inst : CommRing R], BSDCMPeriods.period389 1 = 0
+'BSDCMPeriods.period389_one' depends on axioms: [propext]
+@BSDCMPeriods.period433_one : ∀ {R : Type u_1} [inst : CommRing R], BSDCMPeriods.period433 1 = 0
+'BSDCMPeriods.period433_one' depends on axioms: [propext]
+@BSDCMPeriods.period389_isUnit_of_phi7 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → IsUnit 7 → IsUnit (BSDCMPeriods.period389 z)
+'BSDCMPeriods.period389_isUnit_of_phi7' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period433_isUnit_of_phi7 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → IsUnit 7 → IsUnit (BSDCMPeriods.period433 z)
+'BSDCMPeriods.period433_isUnit_of_phi7' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period389_ne_zero_of_phi7 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → 7 ≠ 0 → BSDCMPeriods.period389 z ≠ 0
+'BSDCMPeriods.period389_ne_zero_of_phi7' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period433_ne_zero_of_phi7 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → 7 ≠ 0 → BSDCMPeriods.period433 z ≠ 0
+'BSDCMPeriods.period433_ne_zero_of_phi7' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period389_conjugateProduct_identity : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  z ^ 7 = 1 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period389 z = 49 - 7 * BSDCMPeriods.phi7 z
+'BSDCMPeriods.period389_conjugateProduct_identity' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period433_conjugateProduct_identity : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  z ^ 7 = 1 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period433 z = 49 - 7 * BSDCMPeriods.phi7 z
+'BSDCMPeriods.period433_conjugateProduct_identity' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period389_conjugateProduct_eq_49 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period389 z = 49
+'BSDCMPeriods.period389_conjugateProduct_eq_49' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.period433_conjugateProduct_eq_49 : ∀ {R : Type u_1} [inst : CommRing R] (z : R),
+  BSDCMPeriods.phi7 z = 0 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period433 z = 49
+'BSDCMPeriods.period433_conjugateProduct_eq_49' depends on axioms: [propext, Quot.sound]
+@BSDCMPeriods.phi7_eq_zero_of_seventh_root : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  z ^ 7 = 1 → z ≠ 1 → BSDCMPeriods.phi7 z = 0
+'BSDCMPeriods.phi7_eq_zero_of_seventh_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period389_ne_zero_of_seventh_root : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  z ^ 7 = 1 → z ≠ 1 → 7 ≠ 0 → BSDCMPeriods.period389 z ≠ 0
+'BSDCMPeriods.period389_ne_zero_of_seventh_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period433_ne_zero_of_seventh_root : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  z ^ 7 = 1 → z ≠ 1 → 7 ≠ 0 → BSDCMPeriods.period433 z ≠ 0
+'BSDCMPeriods.period433_ne_zero_of_seventh_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period389_pow_ne_zero : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → ∀ (j : ℕ), j ≠ 0 → j < 7 → 7 ≠ 0 → BSDCMPeriods.period389 (z ^ j) ≠ 0
+'BSDCMPeriods.period389_pow_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period433_pow_ne_zero : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → ∀ (j : ℕ), j ≠ 0 → j < 7 → 7 ≠ 0 → BSDCMPeriods.period433 (z ^ j) ≠ 0
+'BSDCMPeriods.period433_pow_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period389_pow_isUnit : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → ∀ (j : ℕ), j ≠ 0 → j < 7 → IsUnit 7 → IsUnit (BSDCMPeriods.period389 (z ^ j))
+'BSDCMPeriods.period389_pow_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period433_pow_isUnit : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → ∀ (j : ℕ), j ≠ 0 → j < 7 → IsUnit 7 → IsUnit (BSDCMPeriods.period433 (z ^ j))
+'BSDCMPeriods.period433_pow_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period389_primitive_conjugateProduct_eq_49 : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period389 z = 49
+'BSDCMPeriods.period389_primitive_conjugateProduct_eq_49' depends on axioms: [propext, Classical.choice, Quot.sound]
+@BSDCMPeriods.period433_primitive_conjugateProduct_eq_49 : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (z : R),
+  IsPrimitiveRoot z 7 → BSDCMPeriods.conjugateProduct BSDCMPeriods.period433 z = 49
+'BSDCMPeriods.period433_primitive_conjugateProduct_eq_49' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_Addition.lean"]
+Exp7.CM.PeriodCurve.curve_eq_upstream : ∀ (L : PeriodPair), Exp7.CM.PeriodCurve.curve L = L.weierstrassCurve
+'Exp7.CM.PeriodCurve.curve_eq_upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CM.PeriodCurve.pointComparison_point : ∀ (L : PeriodPair) (z : ℂ),
+  (Exp7.CM.PeriodCurve.pointComparison L) (Exp7.CM.PeriodCurve.point L z) = L.weierstrassPoint z
+'Exp7.CM.PeriodCurve.pointComparison_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CM.PeriodCurve.point_add : ∀ (L : PeriodPair) (z w : ℂ),
+  Exp7.CM.PeriodCurve.point L (z + w) = Exp7.CM.PeriodCurve.point L z + Exp7.CM.PeriodCurve.point L w
+'Exp7.CM.PeriodCurve.point_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CM.PeriodCurve.pointEquiv_add : ∀ (L : PeriodPair) (x y : Exp7.CM.Torus L.lattice),
+  (Exp7.CM.PeriodCurve.pointEquiv L) (x + y) =
+    (Exp7.CM.PeriodCurve.pointEquiv L) x + (Exp7.CM.PeriodCurve.pointEquiv L) y
+'Exp7.CM.PeriodCurve.pointEquiv_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CM.PeriodCurve.pointAddEquiv_apply : ∀ (L : PeriodPair) (z : Exp7.CM.Torus L.lattice),
+  (Exp7.CM.PeriodCurve.pointAddEquiv L) z = (Exp7.CM.PeriodCurve.pointEquiv L) z
+'Exp7.CM.PeriodCurve.pointAddEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]

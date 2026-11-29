@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "BSDCMPeriods"]
+✔ [3291/3293] Built BSDCMPeriods (2.3s)
+Build completed successfully (3293 jobs).

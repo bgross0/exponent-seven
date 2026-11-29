@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "P5UnitFamilyBridge"]
+✔ [3766/3768] Built P5UnitFamilyBridge (1.1s)
+Build completed successfully (3768 jobs).

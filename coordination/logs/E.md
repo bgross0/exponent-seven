@@ -38,3 +38,62 @@ This is a distinct session from the closed D workstream at workspace `2e3b4ac999
 - Next: observe the compiler output, fix actual errors, and record the
   successful source commit and receipt. CM addition and algebraic-isogeny
   candidates remain separately staged until their dependencies are ready.
+
+## 2026-11-29 03:43 UTC - BRIDGE-CHECK-001 - verified partial milestone
+
+- Timestamp correction: the initial publication was at 03:26:51 UTC, as
+  recorded by GitHub run 46220391583; the initial entry's 03:29 heading was
+  a drafting-time error. That first workflow was rejected before starting a
+  job because runner context was used in job-level env. Commit `4a497848`
+  corrected that workflow configuration.
+- Actual accepted pure run: `46220761394`, source commit
+  `56f45ded9d970687061e0a3d8d0c26b7b51b1584`. All 50 named declarations
+  passed: 26 new bridge theorems and 24 pre-existing BSD period seed theorems.
+  All recorded axioms lie in the required three-element allowlist.
+- Actual accepted CM modules at the same proof state: Addition,
+  CurveStepAddition71, CurveStepOverlattice71, IndexTwoInvariants, and the
+  duplicate ShortTwoIsogeny module. This contributes 22 further unique new
+  theorem exports, for 48 unique new accepted theorems so far.
+- The remaining nine CM theorems require a corrected scoped include of the
+  intended short-model and kernel hypotheses. The corrections are in commit
+  `10b4b1b1119dd49b87e1477c7883927d9d10a459`; their acceptance is pending.
+  This commit also replaces stale draft comments; both workflows rerun so
+  final receipts will bind to the delivered source bytes.
+- No new LeftToSolve problem has been claimed or submitted. The candidate
+  scan rejected already merged proofs and already formalized targets.
+- The arithmetic isogeny target still takes only the nonzero odd conductor
+  and the invertible fractional ideal. Equality of its induced point map
+  with the existing curveMap remains a separate evaluation adapter.
+- No coordinator acknowledgment, roster change, or merge is claimed.
+
+## 2026-11-29 04:00 UTC - BRIDGE-CHECK-001 - verified handoff
+
+- Completed source commit: `022f6ac23c1089604f7674f28315721a1161ee12`.
+  Pure sources are unchanged from green run `46221538095` at `10b4b1b1`;
+  all CM modules pass in green run `46222455000` at `022f6ac2`.
+- Result: 57 distinct new public theorem exports and 24 existing seed
+  theorem rechecks, 81 unique audited declarations in total. Shared
+  ShortTwoIsogeny declarations are counted once. Root independently
+  matched every accepted source hash to the delivered files and checked
+  that all transitive axiom sets are within the permitted allowlist.
+- Final export: `Exp7.K71CurveStep.exists_algebraic_isogeny`, with only
+  `f`, `[NeZero f]`, `Odd f`, and the invertible fractional ideal `U` as
+  inputs. It constructs an algebraic isogeny of degree two between the
+  actual norm-two source ideal curve and the prescribed target curve.
+  The final printed signature and axiom audit were inspected.
+- Other completed interfaces include additivity of the actual curve map,
+  its kernel cardinality two, the actual two-coset period formula, derived
+  target invariants, and recognition of TauCeti's actual Velu quotient.
+- The proof/configuration files were compared directly with GitHub's
+  published blobs. Artifact ZIP digests match GitHub; their compact
+  receipt/log bundle is preserved under `research/cherry-pick-checks/verification/`.
+- Remaining scope: induced point-map equality with `curveMap`; the actual
+  arithmetic p-adic family and its normalization/augmentation identification.
+  No LeftToSolve target or complete BSD theorem is claimed solved here.
+- Delivery: isolated source and verification branch, focused draft PR
+  against the existing CM handoff branch. Root imports, shared dependency
+  pins, roster, and root checksum ownership stay with the integration
+  owner. New scoped artifact hashes accompany this handoff.
+- Work at the stated scope is verified and ready for review. No merge or
+  coordinator acknowledgment is claimed; optional testing stops after
+  these complete receipts and the final publication checks.

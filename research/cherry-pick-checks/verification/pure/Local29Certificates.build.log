@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "Local29Certificates"]
+✔ [18291/18293] Built Local29Certificates (2.7s)
+Build completed successfully (18293 jobs).
