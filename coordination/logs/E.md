@@ -128,3 +128,8 @@ This is a distinct session from the closed D workstream at workspace `2e3b4ac999
 - Independent source readback binds the four new proofs and two configuration files to the final commit. Root separately rechecked both receipts, every staged source/configuration hash, the exact declaration sets, and all axiom dependencies. The final evidence/docs publication does not alter accepted proof sources.
 - Remaining scope: descent to a specified number field and the arithmetic-family augmentation/normalization needed by the broader BSD work. No full BSD theorem or new LeftToSolve catalogue closure is claimed; the original hyperbolic-plane target is outside this completed CM comparison.
 - Handoff remains PR #12 against `bsd-cm-period-curve`. No merge or coordinator acknowledgment is implied. No further mathematical tests are required for this completed scope.
+
+## 2026-11-29 14:49 UTC — user-directed continuation E-CM-DESCENT
+
+- User explicitly requested continuation and publication. Remote branch head c49309e8 and previous accepted source 07b2e004 were confirmed; main and coordinator roadmap remain unchanged. No acknowledgment or direct coordinator transport available. This session works only in the isolated cherry-pick candidate scope, not shared imports.
+- Added ShortTwoDescent.lean, DESCENT.md, scoped target/provenance and checksums. Target: rational-root two-isogeny with exact pullbacks, base-change compatibility, scaling, and normalized j/kernel polynomial relations. This is a candidate pending the existing scoped CI. No actual CM number-field descent or BSD closure is claimed. Local runtime has no Lean executable; acceptance requires successful CI and axiom audit. No previous receipts altered.

@@ -48,8 +48,8 @@
       "declarations": [
         "PeriodPair.exists_halfPeriod_separated",
         "PeriodPair.invariants_of_two_cosets",
-        "PeriodPair.g\u2082_of_two_cosets",
-        "PeriodPair.g\u2083_of_two_cosets",
+        "PeriodPair.g₂_of_two_cosets",
+        "PeriodPair.g₃_of_two_cosets",
         "Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve"
       ]
     },
@@ -112,6 +112,21 @@
         "Exp7.K71CurveStep.normTwoIsogeny_toPointHom",
         "Exp7.K71CurveStep.normTwoIsogeny_apply",
         "Exp7.K71CurveStep.normTwoIsogeny_complexRepresentative"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.ShortTwoDescent",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.mapX_ringHom",
+        "Exp7.CM.ShortTwoIsogeny.mapY_ringHom",
+        "Exp7.CM.ShortTwoIsogeny.target_ringHom",
+        "Exp7.CM.ShortTwoIsogeny.mapped_isogeny_coordinates",
+        "Exp7.CM.ShortTwoIsogeny.exists_twoPointSubgroup",
+        "Exp7.CM.ShortTwoIsogeny.exists_isogeny_of_rational_root",
+        "Exp7.CM.ShortTwoIsogeny.mapX_scale",
+        "Exp7.CM.ShortTwoIsogeny.mapY_scale",
+        "Exp7.CM.ShortTwoIsogeny.normalized_b_relation",
+        "Exp7.CM.ShortTwoIsogeny.normalized_kernel_relation"
       ]
     }
   ]
