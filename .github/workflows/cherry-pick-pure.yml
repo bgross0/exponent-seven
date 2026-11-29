@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
-      TOOLCHAIN: ${{ runner.temp }}/cherry-pick-lean/lean-4.37.0-rc1-linux
+      TOOLCHAIN: /tmp/cherry-pick-lean/lean-4.37.0-rc1-linux
       PROJECT: ${{ github.workspace }}/research/cherry-pick-checks/pure
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
