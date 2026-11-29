@@ -43,7 +43,7 @@
     },
     "Exp7Lean/CM/VeluPointMap.lean": {
       "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
-      "sha256": "98f5173b8ac4d702221d4a6aa4c810faac685f119a09677add76e34d36305b8c"
+      "sha256": "5816c10e0dcf553d156445628ce46fd5e42911e74c6e81596fd13a886630ecdf"
     },
     "Exp7Lean/CM/PeriodIsogenyMap.lean": {
       "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",

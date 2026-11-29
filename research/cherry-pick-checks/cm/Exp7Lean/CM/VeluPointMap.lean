@@ -99,7 +99,7 @@ theorem valuation_mapY_sub_lt_one (a e : F) {x y : F}
         algebraMap W.CoordinateRing W.FunctionField (CoordinateRing.mk W q) := by
     rw [hp, hq]
     simp only [mapY, map_add, map_mul, map_pow, map_ofNat]
-    field_simp [hq0] <;> ring
+    rw [eq_div_iff hq0, mul_assoc, sub_mul, one_mul, div_mul_cancel₀ _ hq0]
   rw [hfrac]
   refine valuation_fraction_sub_constant_lt_one W h (by rw [hq]; exact hq0) ?_ ?_
   · simpa only [q, evalEval_pow, evalEval_sub, evalEval_C, eval_X, eval_C] using
