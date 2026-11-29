@@ -1,0 +1,113 @@
+Contiguous GRH-free census of negative fundamental discriminants of exponent seven
+source commit 8739e24836fe5f97607af0fc238c1f597152d902
+parent b6040c94c911d8f4a2a5d9e256104192f13c6287
+receipt UTC 2026-11-29T20:11:50+00:00
+precision7670, i7-12850HX, 24 logical CPUs, 31 GiB system RAM. All jobs here serial, one worker.
+Linux systemd scope: MemoryHigh=1536 MiB, MemoryMax=2 GiB, MemorySwapMax=0, CPUWeight=20.
+Start deferred below 6 GiB MemAvailable. Existing Lean dependency cache, LEAN_NUM_THREADS=1.
+Lean v4.37.0-rc1, mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8.
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+
+Full native computation: compressed raw logs (all candidate lines, coverage and per-shard timings) in runs.tar.gz.
+forward: jobs=64 all exit=0 total_elapsed_s=393.63 max_peak_bytes=7303168 swap_peak_bytes=0
+reverse: jobs=30 all exit=0 total_elapsed_s=347.52 max_peak_bytes=3088384 swap_peak_bytes=0
+
+Comparison of both native runs, arithmetic replay and byte-for-byte Lean table regeneration
+$ python3 frontier/forced-norm-factors/census/verify.py RAW_LOG_DIRECTORY
+passes=forward_and_reverse
+interval=[313999658971675917240,315012203848694472120) width=1012544877018554880
+wheel_rows=10777536000 lanes=832 candidates=3110 unresolved=0
+maximum_least_split_for_prime_conductors=241 attained_at=314085381851590228147
+candidate_histogram=[(197, 1577), (199, 759), (211, 395), (223, 173), (227, 89), (229, 60), (233, 31), (239, 13), (241, 11), (251, 1), (257, 1)]
+sorted_candidate_sha256=4ebb3abf4e2bb4023f1648f956a7018ca2e12f15dc5ce56f9352dbf933f5e231
+elapsed_s=0.10 exit=0
+cgroup peak_bytes=16433152 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+Separate integer replay of the fully formal subinterval
+[314823568685307601920, 314823568702487471104]: 2147483648 progression indices, 512 blocks; 30 primes suffice, largest 127
+3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127
+cgroup peak_bytes=51187712 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+First shard only of the doubling feasibility run
+$ sieve 4096 0
+wheel=2459559130353965640 shard=0/4096 offsets=[0,600478303309073) lanes=128
+first_interval=[314823568685307601920,314824169163610910993) bases=1270879321 lane_candidates=162672553088
+after193 4 1 0 1 4 3 2 1 2 0 4 3 2 5 4 0 2 0 1 1 1 2 3 2 3 3 2 2 3 2 4 0 3 2 1 1 3 2 1 2 3 0 0 2 1 3 3 3 2 2 5 1 0 7 2 2 1 1 2 4 2 0 1 2 3 0 1 3 0 0 1 2 1 3 3 2 1 1 3 1 2 2 2 3 3 0 1 0 4 1 5 0 4 1 2 0 2 3 3 3 1 2 2 1 3 2 1 1 3 1 2 1 2 1 1 1 2 0 1 2 1 2 3 5 1 1 2 0
+unresolved=0
+elapsed_s=22.70 exit=0
+cgroup peak_bytes=39682048 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+Lean build and kernel replay
+$ lake build Exp7Lean.Arithmetic.ConductorWindow.Census
+✔ [18461/18462] Built Exp7Lean.Arithmetic.ConductorWindow.Census (34s)
+Build completed successfully (18462 jobs).
+elapsed_s=46.60 exit=0
+cgroup peak_bytes=772091904 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.ConductorWindow.Census Exp7Lean.Arithmetic.ConductorWindow.CensusWitnesses
+✔ [18465/18490] Built Exp7Lean.Arithmetic.ConductorWindow.CensusLedger (1.4s)
+✔ [18489/18490] Built Exp7Lean.Arithmetic.ConductorWindow.CensusWitnesses (79s)
+Build completed successfully (18490 jobs).
+elapsed_s=86.65 exit=0
+cgroup peak_bytes=1301692416 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.ConductorWindow.Census
+replaying Exp7Lean.Arithmetic.ConductorWindow.Census
+elapsed_s=37.02 exit=0
+cgroup peak_bytes=499810304 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.ConductorWindow.CensusLedger
+replaying Exp7Lean.Arithmetic.ConductorWindow.CensusLedger
+elapsed_s=2.72 exit=0
+cgroup peak_bytes=345538560 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.ConductorWindow.CensusWitnesses
+replaying Exp7Lean.Arithmetic.ConductorWindow.CensusWitnesses
+elapsed_s=77.75 exit=0
+cgroup peak_bytes=919748608 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env lean ../frontier/forced-norm-factors/census/Audit.lean
+Exp7.ConductorWindow.Census.small_split {q : ℕ} (hq : Nat.Prime q) (h8 : q % 8 = 3)
+  (hl : Exp7.ConductorWindow.Census.first ≤ q) (hh : q ≤ Exp7.ConductorWindow.Census.last) :
+  ∃ p, Nat.Prime p ∧ p ≤ 127 ∧ Exp7.Splits q p
+'Exp7.ConductorWindow.Census.small_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.Census.fundamental_excluded (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0)
+  (hl : Exp7.ConductorWindow.Census.first ≤ (QuadraticAlgebra.discr a b).natAbs)
+  (hh : (QuadraticAlgebra.discr a b).natAbs ≤ Exp7.ConductorWindow.Census.last) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.ConductorWindow.Census.fundamental_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Exp7.CensusLedger.Complete : List Exp7.CensusLedger.Witness → Prop :=
+fun rows =>
+  ∀ (q : ℕ),
+    Nat.Prime q →
+      q % 8 = 3 →
+        Exp7.CensusLedger.lower ≤ q →
+          q < Exp7.CensusLedger.upper →
+            (∀ (p : ℕ), Nat.Prime p → p ≤ 193 → ¬Exp7.Splits q p) → ∃ w ∈ rows, w.conductor = q
+Exp7.CensusLedger.rows_valid :
+  Exp7.CensusLedger.rows.all (Exp7.CensusLedger.Witness.valid Exp7.CensusLedger.bound) = true
+'Exp7.CensusLedger.rows_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CensusLedger.attains :
+  Nat.Prime Exp7.CensusLedger.extreme ∧
+    Exp7.CensusLedger.extreme % 8 = 3 ∧
+      Exp7.CensusLedger.lower ≤ Exp7.CensusLedger.extreme ∧
+        Exp7.CensusLedger.extreme < Exp7.CensusLedger.upper ∧
+          Exp7.LeastSplit Exp7.CensusLedger.extreme Exp7.CensusLedger.bound
+'Exp7.CensusLedger.attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CensusLedger.small_split (hc : Exp7.CensusLedger.Complete Exp7.CensusLedger.rows) {q : ℕ} (hq : Nat.Prime q)
+  (h8 : q % 8 = 3) (hl : Exp7.CensusLedger.lower ≤ q) (hu : q < Exp7.CensusLedger.upper) :
+  ∃ p, Nat.Prime p ∧ p ≤ Exp7.CensusLedger.bound ∧ Exp7.Splits q p
+'Exp7.CensusLedger.small_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.CensusLedger.fundamental_excluded (hc : Exp7.CensusLedger.Complete Exp7.CensusLedger.rows) (a b : ℤ)
+  [IsDomain (QuadraticAlgebra ℤ a b)] (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr)
+  (hn : QuadraticAlgebra.discr a b < 0) (hl : Exp7.CensusLedger.lower ≤ (QuadraticAlgebra.discr a b).natAbs)
+  (hu : (QuadraticAlgebra.discr a b).natAbs < Exp7.CensusLedger.upper) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.CensusLedger.fundamental_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=3.26 exit=0
+cgroup peak_bytes=407740416 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+The two native sweeps establish the completeness premise on the large interval.
+No native premise is needed for the pilot interval, validity of the rows, or the extremal example.
+Maximum recorded cgroup peak for the reported sweeps, builds, kernel replays and audit: 1301692416 bytes.

@@ -2,6 +2,10 @@
 
 For a prime conductor $q$ with class-group exponent seven, let $m=(q+s^2)/4$, where $s>0$, $s^2\le q$, and $m$ is an integer. If $p>8$ is prime and $p^4\mid m$, then **$m=p^7$**. The theorem `eq_seventh_of_fourth_dvd` uses the project's primitive class-group norm equation. Its hypotheses contain no GRH or zero-free assumption. [Lean source](../../Exp7Lean/Exp7Lean/Arithmetic/ForcedNormFactors.lean)
 
+## Contiguous extension of the published census
+
+The [GRH-free census extension](census/README.md) joins the EKN computation and excludes exponent seven through 3.15 × 10²⁰. It gives the sharp least-split-prime bound 241 on the added search interval, two exhaustive native passes, and an independently kernel-checked subinterval.
+
 ## Why a fourth power suffices
 
 The prime $p$ splits because $-q\equiv s^2\pmod p$ and $p\nmid s$. A primitive witness gives $4p^7=x^2+qy^2$ with $y>0$ and $p\nmid y$. Factoring gives
