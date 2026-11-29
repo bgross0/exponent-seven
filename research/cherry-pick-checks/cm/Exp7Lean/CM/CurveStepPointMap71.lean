@@ -70,6 +70,8 @@ theorem normTwoIsogeny_complexRepresentative (z : ℂ) :
     (normTwoIsogeny f hf U).toPointHom
       (PeriodCurve.point (periods f (normTwoUnit f hf * U)) z) =
         PeriodCurve.point (periods f U) z := by
-  rw [normTwoIsogeny_apply, curveMap_complexRepresentative]
+  exact (normTwoIsogeny_apply f hf U
+    (PeriodCurve.point (periods f (normTwoUnit f hf * U)) z)).trans
+      (curveMap_complexRepresentative f hf U z)
 
 end Exp7.K71CurveStep
