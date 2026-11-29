@@ -1,4 +1,4 @@
-# Fourth-power tests for exponent-seven conductors
+# Shifted and binary norm tests for exponent-seven conductors
 
 For a prime conductor $q$ with class-group exponent seven, let $m=(q+s^2)/4$, where $s>0$, $s^2\le q$, and $m$ is an integer. If $p>8$ is prime and $p^4\mid m$, then **$m=p^7$**. The theorem `eq_seventh_of_fourth_dvd` uses the project's primitive class-group norm equation. Its hypotheses contain no GRH or zero-free assumption. [Lean source](../../Exp7Lean/Exp7Lean/Arithmetic/ForcedNormFactors.lean)
 
@@ -33,6 +33,44 @@ For a quadratic order with negative fundamental discriminant in the first interv
 Coverage of the whole first row still needs an argument for conductors whose least split prime is at least 19267 and whose five million short shifted norms are all fourth-power-free. The longer shift window in the preceding section retains its at-most-one conclusion.
 
 From the repository root, the independent integer replay runs with `python3 frontier/forced-norm-factors/replay_shifted_powers.py`. In `Exp7Lean/`, build `Exp7Lean.Arithmetic.FirstRow.Fundamental` with Lake and run `lake env lean ../frontier/forced-norm-factors/FirstRowAudit.lean` to recover the statements and axioms. The receipt includes the separate kernel replays and the generator commands for both prime certificates. [Verification receipt](first-row-verification.log)
+
+## Binary cube certificates
+
+For a candidate conductor $q$, suppose $s^2+qv^2=4p^3u$ with $u>0$, $p$ an odd prime different from $q$, and $p\nmid v$. If the class group has exponent seven, then there must be integers $X,Y$ satisfying
+
+$$
+X^2+qY^2=4pu^2,\qquad Y\ne0.
+$$
+
+The theorem applies at any size of the input coordinates. Consequently $q\le4pu^2$, and if $4pu^2<4q$ the integer $4pu^2-q$ must be a square. For any $u$, the Lean function `possibleNorm` tests each positive $Y\le\lfloor\sqrt{4pu^2/q}\rfloor$. Its equivalence with existence of an integral solution is proved in both directions. A false result yields an exclusion for the class group of a quadratic order of negative fundamental discriminant. [Norm theorem and finite test](../../Exp7Lean/Exp7Lean/Arithmetic/CubicNorm.lean) · [Class-group theorem](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/Cubic.lean)
+
+To derive the second equation, take the primitive witness $x^2+qy^2=4p^7$ for the split prime $p$. Set $a=s^2-2p^3u$ and $b=sv$, so $a^2+qb^2=4p^6u^2$. The product of $ay-bx$ and $ay+bx$ is divisible by $p^6$. Their difference is $2bx$, which is coprime to $p$. Choose the sign of $b$ so that $p^6\mid ay+bx$. The same power divides $ax-qby$ by the quadratic product identity and $p\nmid b$. Parity gives a further factor two in each coordinate. Dividing the product coordinates by $2p^6$ gives the claimed norm. If $Y=0$, the resulting equation would make $p$ a rational square.
+
+For an ordinary positive odd shift ($v=1$, $s^2\le q$), a cube divisor of $(q+s^2)/4$ forces $4qp^5\le(q+s^2)^2$. Throughout $39\cdot10^{29}\le q\le10^{32}$, a cube with **$p\ge1{,}903{,}654$** at any odd $s\le10^7$ therefore excludes exponent seven. This includes exact multiplicity three.
+
+### A conductor with five million fourth-power-free shifted norms
+
+Take $q=9646335860225806973905426398787$. The following two split primes each provide a binary certificate. The lattice search reconstructs the displayed inputs from $q,p$ alone. The last two columns count the possible positive second coordinates before testing any residual squares.
+
+| $p$ | $s$ | $v$ | $u$ | Original $4p^7$ | Translated $4pu^2$ |
+|---:|---:|---:|---:|---:|---:|
+| 2,500,009 | 1 | 3 | 1,389,057,361,999 | 15,909,052 | 1 |
+| 1,000,003 | 37,581,892,212,644,079 | 17 | 1,050,037,971,101,923 | 643,951 | 676 |
+
+At the first prime $q\le4pu^2<4q$. The residual $9648537150303179569208037537249$ lies strictly between the squares of $3106209450488356$ and $3106209450488357$. Lean proves that both $p$ and the cofactor are prime, that no positive shift $s\le10^7$ satisfies $p^3\mid q+s^2$ for this $p$, and that the residual excludes exponent seven. At the second prime the Lean kernel checks all 676 residuals. [Example and certificates](../../Exp7Lean/Exp7Lean/Arithmetic/CubicNormExample.lean)
+
+Separately, a Python integer replay tested all 2,399,781 primes through 39,407,201, the exact fourth-root bound for this conductor. For each odd split prime it lifted the two possible roots to the prime square and checked fourth-power divisibility at the positive odd shifts in those residue classes. All five million ordinary shifted norms are fourth-power-free. The example also has 71 split, so the existing small-split test independently excludes it. Coverage for *every* conductor surviving the small-split tests remains open. [Fourth-power replay](replay_cube_example.py) · [Build, kernel and arithmetic receipts](cubic-verification.log)
+
+From the repository root, run the following to reproduce the witness search and integer comparison. The scripts use Python 3 and SymPy. The search reduces the integer lattice $s\equiv rv\pmod{2p^3}$ with respect to $s^2+qv^2$, where $r$ is an odd root of $-q$ modulo $p^3$. Either reduced basis vector with $p\nmid v$ supplies a witness. The theorem accepts the resulting integers directly.
+
+```sh
+python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 2500009
+python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 1000003
+python3 frontier/forced-norm-factors/replay_cube_example.py
+cd Exp7Lean
+lake build Exp7Lean.Arithmetic.CubicNormExample Exp7Lean.Arithmetic.FirstRow.Cubic
+lake env lean ../frontier/forced-norm-factors/CubicAudit.lean
+```
 
 ## Examples with all four pilot primes inert
 

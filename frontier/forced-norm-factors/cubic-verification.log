@@ -1,0 +1,130 @@
+Binary cube norm verification
+Proof source 8e25bfa5c60269175c8aa986b4b57c0804afbaeb
+Host precision7670
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+Python 3.14.4, SymPy 1.14.0
+2026-11-29 03:09 UTC
+
+Lake build, from Exp7Lean/
+$ lake build Exp7Lean.Arithmetic.CubicNormExample Exp7Lean.Arithmetic.FirstRow.Cubic
+✔ [18453/18458] Built Exp7Lean.Arithmetic.CubicNorm (2.5s)
+✔ [18455/18458] Built Exp7Lean.Arithmetic.FirstRow.Cubic (1.6s)
+✔ [18457/18458] Built Exp7Lean.Arithmetic.CubicNormExample (2.0s)
+Build completed successfully (18458 jobs).
+[exit 0]
+
+Separate kernel replays against the compiled imports, from Exp7Lean/
+$ lake env leanchecker -v Exp7Lean.Arithmetic.CubicNorm
+replaying Exp7Lean.Arithmetic.CubicNorm
+Elapsed 3.32s, exit 0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.CubicNormExample
+replaying Exp7Lean.Arithmetic.CubicNormExample
+Elapsed 4.49s, exit 0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.Cubic
+replaying Exp7Lean.Arithmetic.FirstRow.Cubic
+Elapsed 3.17s, exit 0
+
+Printed theorem statements and axiom lists, from Exp7Lean/
+$ lake env lean ../frontier/forced-norm-factors/CubicAudit.lean
+Exp7.ForcedNormFactors.norm_of_cube_factor {q s v p u : ℕ} (hE : Exp7.IsExp7 q) (hp : Nat.Prime p) (hp2 : p ≠ 2)
+  (hpq : p ≠ q) (hpv : ¬p ∣ v) (hu : 0 < u) (hm : q * v ^ 2 + s ^ 2 = 4 * (p ^ 3 * u)) :
+  ∃ X Y, Y ≠ 0 ∧ X ^ 2 + ↑q * Y ^ 2 = 4 * ↑p * ↑u ^ 2
+'Exp7.ForcedNormFactors.norm_of_cube_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.conductor_le_of_cube_factor {q s v p u : ℕ} (hE : Exp7.IsExp7 q) (hp : Nat.Prime p) (hp2 : p ≠ 2)
+  (hpq : p ≠ q) (hpv : ¬p ∣ v) (hu : 0 < u) (hm : q * v ^ 2 + s ^ 2 = 4 * (p ^ 3 * u)) : q ≤ 4 * p * u ^ 2
+'Exp7.ForcedNormFactors.conductor_le_of_cube_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.residual_square_of_cube_factor {q s v p u : ℕ} (hE : Exp7.IsExp7 q) (hp : Nat.Prime p)
+  (hp2 : p ≠ 2) (hpq : p ≠ q) (hpv : ¬p ∣ v) (hu : 0 < u) (hm : q * v ^ 2 + s ^ 2 = 4 * (p ^ 3 * u))
+  (hsmall : 4 * p * u ^ 2 < 4 * q) : IsSquare (4 * ↑p * ↑u ^ 2 - ↑q)
+'Exp7.ForcedNormFactors.residual_square_of_cube_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.possibleNorm_eq_true {q H : ℕ} (hq : 0 < q) :
+  Exp7.ForcedNormFactors.possibleNorm q H = true ↔ ∃ X Y, Y ≠ 0 ∧ X ^ 2 + ↑q * Y ^ 2 = ↑H
+'Exp7.ForcedNormFactors.possibleNorm_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.not_isExp7_of_cube_check {q s v p u : ℕ} (hp : Nat.Prime p) (hp2 : p ≠ 2) (hpq : p ≠ q)
+  (hpv : ¬p ∣ v) (hu : 0 < u) (hm : q * v ^ 2 + s ^ 2 = 4 * (p ^ 3 * u))
+  (hcheck : Exp7.ForcedNormFactors.possibleNorm q (4 * p * u ^ 2) = false) : ¬Exp7.IsExp7 q
+'Exp7.ForcedNormFactors.not_isExp7_of_cube_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.fifth_power_bound_of_shift_cube {q s p : ℕ} (hE : Exp7.IsExp7 q) (hp : Nat.Prime p) (hp2 : p ≠ 2)
+  (hs : Odd s) (hsq : s ^ 2 ≤ q) (hd : p ^ 3 ∣ (q + s ^ 2) / 4) : 4 * q * p ^ 5 ≤ (q + s ^ 2) ^ 2
+'Exp7.ForcedNormFactors.fifth_power_bound_of_shift_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.first_row_no_large_cube {q s p : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
+  (hhi : q ≤ 10 ^ 32) (hs : Odd s) (hmax : s ≤ 10 ^ 7) (hp : Nat.Prime p) (hlarge : 1903654 ≤ p) :
+  ¬p ^ 3 ∣ (q + s ^ 2) / 4
+'Exp7.ForcedNormFactors.first_row_no_large_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.fundamental_cube_exclusion (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0) {s v p u : ℕ}
+  (hp : Nat.Prime p) (hp2 : p ≠ 2) (hpq : p ≠ (QuadraticAlgebra.discr a b).natAbs) (hpv : ¬p ∣ v) (hu : 0 < u)
+  (hm : (QuadraticAlgebra.discr a b).natAbs * v ^ 2 + s ^ 2 = 4 * (p ^ 3 * u))
+  (hcheck : Exp7.ForcedNormFactors.possibleNorm (QuadraticAlgebra.discr a b).natAbs (4 * p * u ^ 2) = false) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.ForcedNormFactors.fundamental_cube_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.CubeExample.no_ordinary_cube {s : ℕ} (hs : 0 < s) (hmax : s ≤ 10 ^ 7) :
+  ¬Exp7.ForcedNormFactors.CubeExample.p ^ 3 ∣ Exp7.ForcedNormFactors.CubeExample.q + s ^ 2
+'Exp7.ForcedNormFactors.CubeExample.no_ordinary_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.CubeExample.excluded :
+  Nat.Prime Exp7.ForcedNormFactors.CubeExample.q ∧
+    Nat.Prime Exp7.ForcedNormFactors.CubeExample.p ∧
+      Nat.Prime Exp7.ForcedNormFactors.CubeExample.u ∧
+        Exp7.ForcedNormFactors.CubeExample.p ≠ Exp7.ForcedNormFactors.CubeExample.u ∧
+          39 * 10 ^ 29 ≤ Exp7.ForcedNormFactors.CubeExample.q ∧
+            Exp7.ForcedNormFactors.CubeExample.q ≤ 10 ^ 32 ∧
+              Exp7.ForcedNormFactors.CubeExample.q % 8 = 3 ∧
+                9 * Exp7.ForcedNormFactors.CubeExample.q + 1 =
+                    4 * (Exp7.ForcedNormFactors.CubeExample.p ^ 3 * Exp7.ForcedNormFactors.CubeExample.u) ∧
+                  Exp7.ForcedNormFactors.CubeExample.q ≤
+                      4 * Exp7.ForcedNormFactors.CubeExample.p * Exp7.ForcedNormFactors.CubeExample.u ^ 2 ∧
+                    4 * Exp7.ForcedNormFactors.CubeExample.p * Exp7.ForcedNormFactors.CubeExample.u ^ 2 <
+                        4 * Exp7.ForcedNormFactors.CubeExample.q ∧
+                      Exp7.Splits Exp7.ForcedNormFactors.CubeExample.q 71 ∧
+                        ¬Exp7.IsExp7 Exp7.ForcedNormFactors.CubeExample.q
+'Exp7.ForcedNormFactors.CubeExample.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ForcedNormFactors.CubeExample.excluded_by_million_prime :
+  have r := 1000003;
+  have cofactor := 1050037971101923;
+  Exp7.ForcedNormFactors.CubeExample.q * 17 ^ 2 + 37581892212644079 ^ 2 = 4 * (r ^ 3 * cofactor) ∧
+    (4 * r ^ 7 / Exp7.ForcedNormFactors.CubeExample.q).sqrt = 643951 ∧
+      (4 * r * cofactor ^ 2 / Exp7.ForcedNormFactors.CubeExample.q).sqrt = 676 ∧
+        Exp7.ForcedNormFactors.possibleNorm Exp7.ForcedNormFactors.CubeExample.q (4 * r * cofactor ^ 2) = false ∧
+          ¬Exp7.IsExp7 Exp7.ForcedNormFactors.CubeExample.q
+'Exp7.ForcedNormFactors.CubeExample.excluded_by_million_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+[exit 0, all eleven names and exact axiom lists matched]
+
+Lattice witness reconstruction and controls, from repository root
+$ python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 2500009
+q=9646335860225806973905426398787, p=2500009, s=1, v=3, u=1389057361999
+Positive second coordinates to check: 1
+Empty norm search. Lean certificate inputs for not_isExp7_of_cube_check are above.
+[exit 0]
+
+$ python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 1000003
+q=9646335860225806973905426398787, p=1000003, s=37581892212644079, v=17, u=1050037971101923
+Positive second coordinates to check: 676
+Empty norm search. Lean certificate inputs for not_isExp7_of_cube_check are above.
+[exit 0]
+
+$ python3 frontier/forced-norm-factors/find_cube_witness.py 71 3
+q=71, p=3, s=19, v=1, u=4
+Positive second coordinates to check: 1
+Norm representation X=11, Y=1. This certificate is inconclusive.
+[exit 0]
+
+$ python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 71
+q=9646335860225806973905426398787, p=71, s=268497, v=1, u=6737943134065317197555759
+The split prime already excludes exponent seven by q > 4p⁷.
+[exit 0]
+
+$ python3 frontier/forced-norm-factors/find_cube_witness.py 9646335860225806973905426398787 5
+−q is a quadratic nonresidue at this prime.
+[exit 0]
+
+Independent integer replay of all fourth powers at the ordinary shifts
+$ python3 frontier/forced-norm-factors/replay_cube_example.py
+q=9646335860225806973905426398787, p=2500009, u=1389057361999, residual=9648537150303179569208037537249, floor sqrt=3106209450488356
+Checked 2399781 primes through 39407201 and all 5000000 positive odd shifts.
+No fourth-power divisors.
+Elapsed 46.43s, exit 0

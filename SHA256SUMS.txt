@@ -1108,7 +1108,7 @@ d8b214ae5a222612ed909587a91db2275b2bf398e04105facad1020bfbe82bf0  ./certificate.
 91f53d560206ef64b50502c0cb97eaf7e532bfbe4da4c565c355f0213d655357  ./coordination/LOG_TEMPLATE.md
 826e99ae7fc65fb8634d05f3a893132b545f97777389c3b17f3cb00760d290b7  ./coordination/ROADMAP.md
 0ee2eb92672852c35d9a61694e6995604b04ec8f7f06efda9527d3148577d6ae  ./coordination/logs/A.md
-8b297d873437c52d6fbf2d7bb2a8a3bdfe53c7eecda52f49eb3692ce91492387  ./coordination/logs/precision-smoothed-cubic.md
+f41ea259e19d8745dc49b1d137764b6cc05ad049f51279785803750d596464c2  ./coordination/logs/precision-smoothed-cubic.md
 d874e645b2ca570a2f2820cf9c297acc8d075047651d794e04fe7bae3d0f04c8  ./figures.py
 fcc31e47c98c56b97cf6b686377a55467c5a169e4251f2595fc7d667135927a6  ./frontier/bridge30000/Declarations435.lean
 89db25127c67426f170c35bd83c88d3797a628bd6b3a83a082593ab0d3dd70e7  ./frontier/bridge30000/Declarations437.lean
@@ -1135,7 +1135,8 @@ d2df17509408256ab4a6b3a4bc0d728be17803b4e2a79585c737886ca8d3a221  ./frontier/che
 edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/forced-norm-factors/Audit.lean
 5faf8f00784ac896e68bba51adf43072f9b39cdcb348ab6f91287657e1f66356  ./frontier/forced-norm-factors/CubicAudit.lean
 4955752ecb37e28ce452948f1b50c985762e00b81f8ef151711f2610c86bb1fd  ./frontier/forced-norm-factors/FirstRowAudit.lean
-2a997acd2eb902c91c08eef30180888fa8e530c9eede8d00f8bfddcbcaa45074  ./frontier/forced-norm-factors/README.md
+7018befde604230aece9b434a1ef6524e4eef21f8d446fff9b3ba0d892bb0156  ./frontier/forced-norm-factors/README.md
+96abc365f432f7ed9ee7fbe9ed211dda34df4734c1ff788387682341f67979fc  ./frontier/forced-norm-factors/cubic-verification.log
 543bb74082e6d7c7de675c8224b7658d741220cfc3fab82a607b7a8d8776b822  ./frontier/forced-norm-factors/find_cube_witness.py
 82fb2c7a960498de62c2003a398a7530992c7c86cadd00393332c5969328a466  ./frontier/forced-norm-factors/first-row-verification.log
 80a26a796d6fa13970f6aab6912abeff655e9300fad225fe444f40d0e687368a  ./frontier/forced-norm-factors/replay_cube_example.py
