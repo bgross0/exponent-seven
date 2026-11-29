@@ -146,3 +146,7 @@ done
 "$run" lake env lean -j1 ../frontier/forced-norm-factors/SplitBudgetAudit.lean
 "$run" python3 ../frontier/forced-norm-factors/replay_split_budget.py
 ```
+
+## Pairs of split primes
+
+For each conductor in the first row, at most one prime in a specified 400-integer band can split if its class group has exponent seven. Two split primes in the first slice must also differ by more than ten. A divisor search supplies these obstructions and excludes five explicit progressions in the interior. [Proof, ranges and reproduction](prime-pairs/README.md)
