@@ -1,0 +1,1168 @@
+Prime-pair exclusions in the first conductor interval
+Proof source 54c241867af55518cba2cb6908bbf6acd8b73a57
+Parent 3d4c8272a3685952cdcf6c6f770cf67fa551c8de
+Host precision7670, Lean 4.37.0-rc1
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+UTC 2026-11-29T18:09:54.019709+00:00
+
+Precision 7670, Intel Core i7-12850HX, 24 logical CPUs, 32533328 KiB physical RAM.
+Builds used the pinned workspace dependency cache.
+All final jobs ran serially with one Lean thread in a single systemd scope per job.
+MemoryHigh=1610612736; MemoryMax=2147483648; MemorySwapMax=0. The launcher waited
+for at least 6 GiB available and disabled transparent huge pages in the job only.
+The Precision was on AC. The final numerical builds and replays used separate, restartable ranges.
+The original combined check was stopped (SIGTERM, exit 143) during memory reclaim;
+its cgroup peak was 1648480256 bytes with zero swap. No result is taken from that attempt.
+
+Cached prerequisite build output for the three shared modules:
+✔ [3277/3284] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Kernel (631ms)
+✔ [3279/3284] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Encoding (820ms)
+✔ [3281/3284] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Tables (16s)
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankA
+✔ [3283/3284] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankA (8.0s)
+Build completed successfully (3284 jobs).
+elapsed_s=9.93 user_s=9.45 system_s=0.51 exit_status=0
+cgroup peak_bytes=289632256 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankB
+✔ [3285/3286] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankB (11s)
+Build completed successfully (3286 jobs).
+elapsed_s=12.83 user_s=12.31 system_s=0.64 exit_status=0
+cgroup peak_bytes=290627584 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankC
+✔ [3287/3288] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankC (10s)
+Build completed successfully (3288 jobs).
+elapsed_s=11.34 user_s=10.95 system_s=0.51 exit_status=0
+cgroup peak_bytes=290373632 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankD
+✔ [3289/3290] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankD (11s)
+Build completed successfully (3290 jobs).
+elapsed_s=12.46 user_s=12.00 system_s=0.55 exit_status=0
+cgroup peak_bytes=305504256 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankE
+✔ [3291/3292] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankE (10s)
+Build completed successfully (3292 jobs).
+elapsed_s=11.22 user_s=10.78 system_s=0.55 exit_status=0
+cgroup peak_bytes=316878848 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankF
+✔ [3293/3294] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankF (11s)
+Build completed successfully (3294 jobs).
+elapsed_s=12.53 user_s=12.10 system_s=0.55 exit_status=0
+cgroup peak_bytes=315904000 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankG
+✔ [3295/3296] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankG (9.3s)
+Build completed successfully (3296 jobs).
+elapsed_s=10.22 user_s=9.72 system_s=0.53 exit_status=0
+cgroup peak_bytes=291295232 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankH
+✔ [3297/3298] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankH (8.1s)
+Build completed successfully (3298 jobs).
+elapsed_s=9.06 user_s=8.63 system_s=0.50 exit_status=0
+cgroup peak_bytes=279576576 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsA
+✔ [3299/3300] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsA (6.1s)
+Build completed successfully (3300 jobs).
+elapsed_s=7.02 user_s=6.53 system_s=0.54 exit_status=0
+cgroup peak_bytes=308666368 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsB
+✔ [3301/3302] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsB (31s)
+Build completed successfully (3302 jobs).
+elapsed_s=31.96 user_s=30.55 system_s=1.50 exit_status=0
+cgroup peak_bytes=815071232 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsC
+✔ [3303/3304] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsC (3.4s)
+Build completed successfully (3304 jobs).
+elapsed_s=4.32 user_s=3.88 system_s=0.51 exit_status=0
+cgroup peak_bytes=323461120 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsD
+✔ [3305/3306] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsD (28s)
+Build completed successfully (3306 jobs).
+elapsed_s=29.45 user_s=28.14 system_s=1.38 exit_status=0
+cgroup peak_bytes=861413376 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsE
+✔ [3307/3308] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsE (3.5s)
+Build completed successfully (3308 jobs).
+elapsed_s=4.43 user_s=3.96 system_s=0.50 exit_status=0
+cgroup peak_bytes=300236800 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsF
+✔ [3309/3310] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsF (19s)
+Build completed successfully (3310 jobs).
+elapsed_s=20.84 user_s=19.84 system_s=1.07 exit_status=0
+cgroup peak_bytes=750391296 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsG
+✔ [3311/3312] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsG (3.9s)
+Build completed successfully (3312 jobs).
+elapsed_s=4.93 user_s=4.41 system_s=0.54 exit_status=0
+cgroup peak_bytes=304570368 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsH
+✔ [3313/3314] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsH (24s)
+Build completed successfully (3314 jobs).
+elapsed_s=25.65 user_s=24.43 system_s=1.24 exit_status=0
+cgroup peak_bytes=763035648 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsI
+✔ [3315/3316] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsI (4.5s)
+Build completed successfully (3316 jobs).
+elapsed_s=5.41 user_s=4.93 system_s=0.54 exit_status=0
+cgroup peak_bytes=313085952 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsJ
+✔ [3317/3318] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsJ (30s)
+Build completed successfully (3318 jobs).
+elapsed_s=30.95 user_s=29.63 system_s=1.42 exit_status=0
+cgroup peak_bytes=894484480 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsK
+✔ [3319/3320] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsK (3.3s)
+Build completed successfully (3320 jobs).
+elapsed_s=4.22 user_s=3.81 system_s=0.50 exit_status=0
+cgroup peak_bytes=279453696 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairs.Check
+✔ [3321/3322] Built Exp7Lean.Arithmetic.FirstRow.PrimePairs.Check (899ms)
+Build completed successfully (3322 jobs).
+elapsed_s=1.82 user_s=1.34 system_s=0.57 exit_status=0
+cgroup peak_bytes=252043264 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairExclusion
+⚠ [18339/18508] Replayed Exp7Lean.Basic
+warning: Exp7Lean/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18341/18508] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18343/18508] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18345/18508] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18347/18508] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18351/18508] Replayed Exp7Lean.SieveKernel
+warning: Exp7Lean/SieveKernel.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/SieveKernel.lean:17:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/SieveKernel.lean:36:27: This simp argument is unused:
+  Nat.mul_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Exp7Lean/SieveKernel.lean:120:0: 'Exp7.SieveKernel.exclude_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:121:0: 'Exp7.SieveKernel.makeBits_keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:122:0: 'Exp7.SieveKernel.wheel_decomposition' depends on axioms: [propext]
+⚠ [18357/18508] Replayed Exp7Lean.Final
+warning: Exp7Lean/Final.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18371/18508] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+⚠ [18381/18508] Replayed Exp7Lean.ClassGroup.GenBoundProof
+warning: Exp7Lean/ClassGroup/GenBoundProof.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18383/18508] Replayed Exp7Lean.ClassGroup.Results
+warning: Exp7Lean/ClassGroup/Results.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18385/18508] Replayed Exp7Lean.Analytic.Statement
+warning: Exp7Lean/Analytic/Statement.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18387/18508] Replayed Exp7Lean.Analytic.Reduce
+warning: Exp7Lean/Analytic/Reduce.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18389/18508] Replayed Exp7Lean.Final2
+warning: Exp7Lean/Final2.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18391/18508] Replayed Exp7Lean.Analytic.EF.Defs
+warning: Exp7Lean/Analytic/EF/Defs.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18393/18508] Replayed Exp7Lean.Analytic.EF.Character
+warning: Exp7Lean/Analytic/EF/Character.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Character.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18407/18508] Replayed Exp7Lean.Analytic.EF.HadamardInput
+warning: Exp7Lean/Analytic/EF/HadamardInput.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18411/18508] Replayed Exp7Lean.Analytic.EF.Digamma
+warning: Exp7Lean/Analytic/EF/Digamma.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:187:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:308:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:378:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:566:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18415/18508] Replayed Exp7Lean.Analytic.EF.Pointwise
+warning: Exp7Lean/Analytic/EF/Pointwise.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18419/18508] Replayed Exp7Lean.Analytic.EF.Pairing
+warning: Exp7Lean/Analytic/EF/Pairing.lean:193:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:204:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:213:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:217:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:227:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:236:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:241:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [18427/18508] Replayed Exp7Lean.Analytic.JBound
+warning: Exp7Lean/Analytic/JBound.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18429/18508] Replayed Exp7Lean.Analytic.EF.TestFunction
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:157:21: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:263:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:455:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18433/18508] Replayed Exp7Lean.Final3
+warning: Exp7Lean/Final3.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18467/18508] Replayed Exp7Lean.Rows.PrimePart
+warning: Exp7Lean/Rows/PrimePart.lean:217:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+ℹ [18499/18508] Replayed Exp7Lean.Rows.Margins
+info: Exp7Lean/Rows/Margins.lean:219:0: 'Exp7.rowMargins_allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Rows/Margins.lean:220:0: 'Exp7.rowMargins_lowRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18501/18508] Replayed Exp7Lean.Final4
+warning: Exp7Lean/Final4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18503/18508] Replayed Exp7Lean.Genus.Main
+warning: Exp7Lean/Genus/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18505/18508] Replayed Exp7Lean.Fundamental
+warning: Exp7Lean/Fundamental.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: Exp7Lean/Fundamental.lean:103:0: 'Exp7.theoremA_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Fundamental.lean:104:0: 'Exp7.theoremD_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18507/18508] Built Exp7Lean.Arithmetic.FirstRow.PrimePairExclusion (3.0s)
+Build completed successfully (18508 jobs).
+elapsed_s=8.92 user_s=8.57 system_s=1.42 exit_status=0
+cgroup peak_bytes=1062785024 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairProgressions
+⚠ [18339/18510] Replayed Exp7Lean.Basic
+warning: Exp7Lean/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18341/18510] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18343/18510] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18345/18510] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18347/18510] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18351/18510] Replayed Exp7Lean.SieveKernel
+warning: Exp7Lean/SieveKernel.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/SieveKernel.lean:17:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/SieveKernel.lean:36:27: This simp argument is unused:
+  Nat.mul_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Exp7Lean/SieveKernel.lean:120:0: 'Exp7.SieveKernel.exclude_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:121:0: 'Exp7.SieveKernel.makeBits_keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:122:0: 'Exp7.SieveKernel.wheel_decomposition' depends on axioms: [propext]
+⚠ [18357/18510] Replayed Exp7Lean.Final
+warning: Exp7Lean/Final.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18371/18510] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+⚠ [18381/18510] Replayed Exp7Lean.ClassGroup.GenBoundProof
+warning: Exp7Lean/ClassGroup/GenBoundProof.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18383/18510] Replayed Exp7Lean.ClassGroup.Results
+warning: Exp7Lean/ClassGroup/Results.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18385/18510] Replayed Exp7Lean.Analytic.Statement
+warning: Exp7Lean/Analytic/Statement.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18387/18510] Replayed Exp7Lean.Analytic.Reduce
+warning: Exp7Lean/Analytic/Reduce.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18389/18510] Replayed Exp7Lean.Final2
+warning: Exp7Lean/Final2.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18391/18510] Replayed Exp7Lean.Analytic.EF.Defs
+warning: Exp7Lean/Analytic/EF/Defs.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18393/18510] Replayed Exp7Lean.Analytic.EF.Character
+warning: Exp7Lean/Analytic/EF/Character.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Character.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18407/18510] Replayed Exp7Lean.Analytic.EF.HadamardInput
+warning: Exp7Lean/Analytic/EF/HadamardInput.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18411/18510] Replayed Exp7Lean.Analytic.EF.Digamma
+warning: Exp7Lean/Analytic/EF/Digamma.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:187:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:308:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:378:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:566:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18415/18510] Replayed Exp7Lean.Analytic.EF.Pointwise
+warning: Exp7Lean/Analytic/EF/Pointwise.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18419/18510] Replayed Exp7Lean.Analytic.EF.Pairing
+warning: Exp7Lean/Analytic/EF/Pairing.lean:193:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:204:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:213:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:217:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:227:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:236:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:241:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [18427/18510] Replayed Exp7Lean.Analytic.JBound
+warning: Exp7Lean/Analytic/JBound.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18429/18510] Replayed Exp7Lean.Analytic.EF.TestFunction
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:157:21: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:263:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:455:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18433/18510] Replayed Exp7Lean.Final3
+warning: Exp7Lean/Final3.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18467/18510] Replayed Exp7Lean.Rows.PrimePart
+warning: Exp7Lean/Rows/PrimePart.lean:217:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+ℹ [18499/18510] Replayed Exp7Lean.Rows.Margins
+info: Exp7Lean/Rows/Margins.lean:219:0: 'Exp7.rowMargins_allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Rows/Margins.lean:220:0: 'Exp7.rowMargins_lowRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18501/18510] Replayed Exp7Lean.Final4
+warning: Exp7Lean/Final4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18503/18510] Replayed Exp7Lean.Genus.Main
+warning: Exp7Lean/Genus/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18505/18510] Replayed Exp7Lean.Fundamental
+warning: Exp7Lean/Fundamental.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: Exp7Lean/Fundamental.lean:103:0: 'Exp7.theoremA_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Fundamental.lean:104:0: 'Exp7.theoremD_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18509/18510] Built Exp7Lean.Arithmetic.FirstRow.PrimePairProgressions (2.8s)
+Build completed successfully (18510 jobs).
+elapsed_s=8.85 user_s=7.97 system_s=1.74 exit_status=0
+cgroup peak_bytes=650469376 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.PrimePairExamples
+⚠ [18338/18356] Replayed Exp7Lean.Basic
+warning: Exp7Lean/Basic.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18340/18356] Replayed Exp7Lean.SieveKernel
+warning: Exp7Lean/SieveKernel.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/SieveKernel.lean:17:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/SieveKernel.lean:36:27: This simp argument is unused:
+  Nat.mul_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Exp7Lean/SieveKernel.lean:120:0: 'Exp7.SieveKernel.exclude_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:121:0: 'Exp7.SieveKernel.makeBits_keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/SieveKernel.lean:122:0: 'Exp7.SieveKernel.wheel_decomposition' depends on axioms: [propext]
+⚠ [18344/18512] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18346/18512] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18348/18512] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18350/18512] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18357/18512] Replayed Exp7Lean.Final
+warning: Exp7Lean/Final.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18371/18512] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+⚠ [18381/18512] Replayed Exp7Lean.ClassGroup.GenBoundProof
+warning: Exp7Lean/ClassGroup/GenBoundProof.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18383/18512] Replayed Exp7Lean.ClassGroup.Results
+warning: Exp7Lean/ClassGroup/Results.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18385/18512] Replayed Exp7Lean.Analytic.Statement
+warning: Exp7Lean/Analytic/Statement.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18387/18512] Replayed Exp7Lean.Analytic.Reduce
+warning: Exp7Lean/Analytic/Reduce.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18389/18512] Replayed Exp7Lean.Final2
+warning: Exp7Lean/Final2.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18391/18512] Replayed Exp7Lean.Analytic.EF.Defs
+warning: Exp7Lean/Analytic/EF/Defs.lean:53:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18393/18512] Replayed Exp7Lean.Analytic.EF.Character
+warning: Exp7Lean/Analytic/EF/Character.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Character.lean:38:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18407/18512] Replayed Exp7Lean.Analytic.EF.HadamardInput
+warning: Exp7Lean/Analytic/EF/HadamardInput.lean:17:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18411/18512] Replayed Exp7Lean.Analytic.EF.Digamma
+warning: Exp7Lean/Analytic/EF/Digamma.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:11:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:187:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:308:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:378:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/Digamma.lean:566:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18415/18512] Replayed Exp7Lean.Analytic.EF.Pointwise
+warning: Exp7Lean/Analytic/EF/Pointwise.lean:34:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18419/18512] Replayed Exp7Lean.Analytic.EF.Pairing
+warning: Exp7Lean/Analytic/EF/Pairing.lean:193:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:204:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:213:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:217:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:227:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:236:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: Exp7Lean/Analytic/EF/Pairing.lean:241:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [18427/18512] Replayed Exp7Lean.Analytic.JBound
+warning: Exp7Lean/Analytic/JBound.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18429/18512] Replayed Exp7Lean.Analytic.EF.TestFunction
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:157:21: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:263:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Analytic/EF/TestFunction.lean:455:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18433/18512] Replayed Exp7Lean.Final3
+warning: Exp7Lean/Final3.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18467/18512] Replayed Exp7Lean.Rows.PrimePart
+warning: Exp7Lean/Rows/PrimePart.lean:217:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+ℹ [18499/18512] Replayed Exp7Lean.Rows.Margins
+info: Exp7Lean/Rows/Margins.lean:219:0: 'Exp7.rowMargins_allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Rows/Margins.lean:220:0: 'Exp7.rowMargins_lowRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18501/18512] Replayed Exp7Lean.Final4
+warning: Exp7Lean/Final4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18503/18512] Replayed Exp7Lean.Genus.Main
+warning: Exp7Lean/Genus/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18505/18512] Replayed Exp7Lean.Fundamental
+warning: Exp7Lean/Fundamental.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: Exp7Lean/Fundamental.lean:103:0: 'Exp7.theoremA_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Fundamental.lean:104:0: 'Exp7.theoremD_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18511/18512] Built Exp7Lean.Arithmetic.FirstRow.PrimePairExamples (3.1s)
+Build completed successfully (18512 jobs).
+elapsed_s=9.43 user_s=8.65 system_s=1.45 exit_status=0
+cgroup peak_bytes=655187968 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ python3 ../frontier/forced-norm-factors/prime-pairs/generate.py
+distinct pairs=5025, gap at most ten=1425, {'divisor_pairs': 251320, 'in_range': 11053, 'three_mod_eight': 8456, 'largest_auxiliary': 53}
+floor=3900000000000000000000000000000 band=[23001,23400] primes=43
+floor=7800000000000000000000000000000 band=[25401,25800] primes=40
+floor=15600000000000000000000000000000 band=[28101,28500] primes=34
+floor=31200000000000000000000000000000 band=[31101,31500] primes=39
+floor=62400000000000000000000000000000 band=[34401,34800] primes=40
+p=23003 r=23399 first=3900000009801785228809578828883 stride=15976766002929962510280 count=244104470 sample=3906064438687645378119305890723
+p=25409 r=25799 first=7800000002808527823375644738323 stride=19457970625453298778840 count=400864004 sample=7801038961150073902263940900123
+p=28109 r=28499 first=15600000019727692655182103727883 stride=23778371860263743562840 count=656058375 sample=15600603705032481031103677109803
+p=31121 r=31489 first=31200000008005246912178589144403 stride=29088378333345462691560 count=1072593310 sample=31203971182503693568090703607163
+p=34403 r=34781 first=62400000033710661995504515844323 stride=35517752574312143455320 count=1058625540 sample=62403119806543531851249200787163
+disjoint progression terms=3432245699; prime examples through auxiliary 97=5
+prime-bank entries=26042; generated table matches
+elapsed_s=75.73 user_s=75.77 system_s=0.08 exit_status=0
+cgroup peak_bytes=34037760 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env lean ../frontier/forced-norm-factors/prime-pairs/Audit.lean
+Exp7.PrimePairs.prime_bank_sound {v witness : ℕ → ℕ} {n : ℕ}
+  (checks : ∀ i < n, Exp7.PrimePairs.primeStep v (witness i) i = true) (i : ℕ) : i < n → Nat.Prime (v i)
+'Exp7.PrimePairs.prime_bank_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.bank_primes (i : ℕ) (hi : i < Exp7.PrimePairs.Data.count) :
+  Nat.Prime (Exp7.PrimePairs.value Exp7.PrimePairs.Data.bank i)
+'Exp7.PrimePairs.bank_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.mem_divisors {fs : List (ℕ × ℕ)} (pr : ∀ f ∈ fs, Nat.Prime f.1) {d : ℕ}
+  (hd : d ∣ Exp7.PrimePairs.product fs) : d ∈ Exp7.PrimePairs.divisors fs
+'Exp7.PrimePairs.mem_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.pairCheck_sound {bank rows : Exp7.PrimePairs.Table} {n p r d : ℕ}
+  (hpr : ∀ i < n, Nat.Prime (Exp7.PrimePairs.value bank i)) (h : Exp7.PrimePairs.pairCheck bank rows n p r = true)
+  (hd : d ∣ Exp7.PrimePairs.gapProduct p r) : Exp7.PrimePairs.clear p r d = true
+'Exp7.PrimePairs.pairCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.pairCoverage : Exp7.PrimePairs.RangeOK Exp7.PrimePairs.Checks.conductorTest 19200 37300
+'Exp7.PrimePairs.pairCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.common_divisor {p r q x u : ℕ} (hp : p < r) (hx : q + x ^ 2 = 4 * p ^ 7) (hu : q + u ^ 2 = 4 * r ^ 7) :
+  ∃ d,
+    d ∣ Exp7.PrimePairs.gapProduct p r ∧
+      have e := Exp7.PrimePairs.gapProduct p r / d;
+      d ≤ e ∧ (e - d) % 2 = 0 ∧ 4 * p ^ 7 - (e - d) / 2 * ((e - d) / 2) = q
+'Exp7.PrimePairs.common_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.separated {q p r : ℕ} (hE : Exp7.IsExp7 q) (hl : Exp7.PrimePairs.floorQ ≤ q)
+  (hh : q ≤ Exp7.PrimePairs.ceilingQ) (hp : Nat.Prime p) (hr : Nat.Prime r) (hpr : p < r) (hsmall : r ^ 7 < q)
+  (sp : Exp7.Splits q p) (sr : Exp7.Splits q r) : Exp7.PrimePairs.reach p < r
+'Exp7.PrimePairs.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.split_spacing {q p r : ℕ} (hE : Exp7.IsExp7 q) (hl : Exp7.PrimePairs.floorQ ≤ q)
+  (hh : q ≤ Exp7.PrimePairs.ceilingQ) (hp : Nat.Prime p) (hr : Nat.Prime r) (hpr : p < r) (hsmall : r ^ 7 < q)
+  (sp : Exp7.Splits q p) (sr : Exp7.Splits q r) : p + 10 < r
+'Exp7.PrimePairs.split_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.active_prime_size {q p : ℕ} (hl : Exp7.PrimePairs.floorQ ≤ q) (hh : q ≤ Exp7.PrimePairs.ceilingQ)
+  (hp : p ∈ Exp7.PrimePairs.bandPrimes q) : p ^ 7 < q ∧ q < 4 * p ^ 7
+'Exp7.PrimePairs.active_prime_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.active_prime_count (q : ℕ) : 34 ≤ (Exp7.PrimePairs.bandPrimes q).card
+'Exp7.PrimePairs.active_prime_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.at_most_one {q : ℕ} (hE : Exp7.IsExp7 q) (hl : Exp7.PrimePairs.floorQ ≤ q)
+  (hh : q ≤ Exp7.PrimePairs.ceilingQ) : (Finset.filter (Exp7.Splits q) (Exp7.PrimePairs.bandPrimes q)).card ≤ 1
+'Exp7.PrimePairs.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.fundamental_pair_exclusion (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0)
+  (hl : Exp7.PrimePairs.floorQ ≤ (QuadraticAlgebra.discr a b).natAbs)
+  (hh : (QuadraticAlgebra.discr a b).natAbs ≤ Exp7.PrimePairs.ceilingQ) {p r : ℕ} (hp : Nat.Prime p) (hr : Nat.Prime r)
+  (hpr : p < r)
+  (where_pair :
+    r ≤ p + 10 ∧ r ^ 7 < (QuadraticAlgebra.discr a b).natAbs ∨
+      (Exp7.PrimePairs.activeBand (QuadraticAlgebra.discr a b).natAbs).1 ≤ p ∧
+        r ≤ (Exp7.PrimePairs.activeBand (QuadraticAlgebra.discr a b).natAbs).2)
+  (sp : Exp7.Splits (QuadraticAlgebra.discr a b).natAbs p) (sr : Exp7.Splits (QuadraticAlgebra.discr a b).natAbs r) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.PrimePairs.fundamental_pair_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.Progressions.excluded (i : Fin 5) (j : ℕ) (hj : j < (Exp7.PrimePairs.Progressions.row i).count) :
+  ¬Exp7.IsExp7 (Exp7.PrimePairs.Progressions.term i j)
+'Exp7.PrimePairs.Progressions.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.Progressions.fundamental_excluded (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0) (i : Fin 5) (j : ℕ)
+  (hj : j < (Exp7.PrimePairs.Progressions.row i).count)
+  (hd : (QuadraticAlgebra.discr a b).natAbs = Exp7.PrimePairs.Progressions.term i j) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.PrimePairs.Progressions.fundamental_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.Progressions.small_symbols (i : Fin 5) (j : ℕ) :
+  Exp7.PrimePairs.Progressions.term i j % 8 = 3 ∧
+    ∀ l ∈ Exp7.PrimePairs.Progressions.smallPrimes, jacobiSym (-↑(Exp7.PrimePairs.Progressions.term i j)) l = -1
+'Exp7.PrimePairs.Progressions.small_symbols' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.Progressions.distinct_count :
+  Fintype.card ((i : Fin 5) × Fin (Exp7.PrimePairs.Progressions.row i).count) = 3432245699 ∧
+    Function.Injective fun x => Exp7.PrimePairs.Progressions.term x.fst ↑x.snd
+'Exp7.PrimePairs.Progressions.distinct_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.PrimePairs.Examples.five_discriminants (i : Fin 5) :
+  Nat.Prime (Exp7.PrimePairs.Examples.conductor i) ∧
+    (-↑(Exp7.PrimePairs.Examples.conductor i)).IsFundamentalDiscr ∧
+      (∀ l ∈ Exp7.PrimePairs.auxiliary, jacobiSym (-↑(Exp7.PrimePairs.Examples.conductor i)) l = -1) ∧
+        ¬Exp7.IsExp7 (Exp7.PrimePairs.Examples.conductor i)
+'Exp7.PrimePairs.Examples.five_discriminants' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=1.78 user_s=1.14 system_s=0.85 exit_status=0
+cgroup peak_bytes=420614144 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Kernel
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Kernel
+elapsed_s=2.39 user_s=0.82 system_s=1.41 exit_status=0
+cgroup peak_bytes=188444672 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Encoding
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Encoding
+elapsed_s=2.22 user_s=0.83 system_s=1.40 exit_status=0
+cgroup peak_bytes=198397952 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Tables
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Tables
+elapsed_s=2.58 user_s=0.92 system_s=1.67 exit_status=0
+cgroup peak_bytes=197402624 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankA
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankA
+elapsed_s=11.19 user_s=8.73 system_s=2.49 exit_status=0
+cgroup peak_bytes=198483968 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankB
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankB
+elapsed_s=10.32 user_s=8.93 system_s=1.40 exit_status=0
+cgroup peak_bytes=198541312 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankC
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankC
+elapsed_s=13.18 user_s=10.97 system_s=2.22 exit_status=0
+cgroup peak_bytes=198250496 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankD
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankD
+elapsed_s=11.91 user_s=10.50 system_s=1.41 exit_status=0
+cgroup peak_bytes=199176192 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankE
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankE
+elapsed_s=10.50 user_s=9.07 system_s=1.43 exit_status=0
+cgroup peak_bytes=199106560 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankF
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankF
+elapsed_s=11.72 user_s=10.30 system_s=1.43 exit_status=0
+cgroup peak_bytes=199360512 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankG
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankG
+elapsed_s=9.82 user_s=8.39 system_s=1.44 exit_status=0
+cgroup peak_bytes=198770688 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankH
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.BankH
+elapsed_s=8.99 user_s=7.56 system_s=1.43 exit_status=0
+cgroup peak_bytes=210350080 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsA
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsA
+elapsed_s=7.03 user_s=5.59 system_s=1.44 exit_status=0
+cgroup peak_bytes=244224000 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsB
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsB
+elapsed_s=31.46 user_s=29.03 system_s=2.43 exit_status=0
+cgroup peak_bytes=754757632 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsC
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsC
+elapsed_s=4.69 user_s=3.26 system_s=1.44 exit_status=0
+cgroup peak_bytes=263520256 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsD
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsD
+elapsed_s=29.30 user_s=27.14 system_s=2.16 exit_status=0
+cgroup peak_bytes=801255424 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsE
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsE
+elapsed_s=9.14 user_s=6.37 system_s=2.78 exit_status=0
+cgroup peak_bytes=225402880 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsF
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsF
+elapsed_s=20.90 user_s=18.92 system_s=1.98 exit_status=0
+cgroup peak_bytes=690790400 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsG
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsG
+elapsed_s=5.11 user_s=3.69 system_s=1.43 exit_status=0
+cgroup peak_bytes=233783296 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsH
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsH
+elapsed_s=25.82 user_s=23.61 system_s=2.20 exit_status=0
+cgroup peak_bytes=702185472 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsI
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsI
+elapsed_s=5.57 user_s=4.11 system_s=1.46 exit_status=0
+cgroup peak_bytes=233914368 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsJ
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsJ
+elapsed_s=33.36 user_s=29.54 system_s=3.82 exit_status=0
+cgroup peak_bytes=844656640 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsK
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Checks.PairsK
+elapsed_s=4.58 user_s=3.15 system_s=1.44 exit_status=0
+cgroup peak_bytes=231063552 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairs.Check
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairs.Check
+elapsed_s=2.70 user_s=0.92 system_s=1.79 exit_status=0
+cgroup peak_bytes=197685248 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairExclusion
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairExclusion
+elapsed_s=5.90 user_s=3.15 system_s=2.76 exit_status=0
+cgroup peak_bytes=777609216 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairProgressions
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairProgressions
+elapsed_s=4.65 user_s=1.56 system_s=3.09 exit_status=0
+cgroup peak_bytes=357556224 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.PrimePairExamples
+replaying Exp7Lean.Arithmetic.FirstRow.PrimePairExamples
+elapsed_s=2.88 user_s=1.10 system_s=1.78 exit_status=0
+cgroup peak_bytes=381231104 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+
+Individually kernel-replayed modules: 26
+Named declarations audited: 17
+Peak cgroup memory across final measured commands: 1062785024 bytes, zero swap.
+Sum of elapsed time for the final timed commands: 653.21 s.
+No GRH or ERH hypothesis appears in the class-group exclusions. The two-split criterion
+does not settle conductors with at most one split prime in the active band.

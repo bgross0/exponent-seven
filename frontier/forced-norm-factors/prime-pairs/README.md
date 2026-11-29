@@ -56,3 +56,5 @@ done
 "$run" lake env lean ../frontier/forced-norm-factors/prime-pairs/Audit.lean
 "$run" python3 ../frontier/forced-norm-factors/prime-pairs/generate.py
 ```
+
+On the Precision, all 26 modules passed individual kernel replay and all 17 named declarations reported exactly `propext`, `Classical.choice`, and `Quot.sound`. The final timed commands took 653.21 seconds in total and peaked at 1,062,785,024 bytes with zero cgroup swap. Those timings use the existing dependency cache. [Verification receipt and printed theorems](verification.log)

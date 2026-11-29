@@ -1144,7 +1144,7 @@ d8b214ae5a222612ed909587a91db2275b2bf398e04105facad1020bfbe82bf0  ./certificate.
 91f53d560206ef64b50502c0cb97eaf7e532bfbe4da4c565c355f0213d655357  ./coordination/LOG_TEMPLATE.md
 826e99ae7fc65fb8634d05f3a893132b545f97777389c3b17f3cb00760d290b7  ./coordination/ROADMAP.md
 0ee2eb92672852c35d9a61694e6995604b04ec8f7f06efda9527d3148577d6ae  ./coordination/logs/A.md
-7d0196c5a07975465b33e660d260ca815ac26ef9d96ad98f5f83da5bb1baca2a  ./coordination/logs/precision-smoothed-cubic.md
+7344290cecd8184e3de469e7df70d7c9b93d10f02b602a0cd7fcd5c3b30530e3  ./coordination/logs/precision-smoothed-cubic.md
 d874e645b2ca570a2f2820cf9c297acc8d075047651d794e04fe7bae3d0f04c8  ./figures.py
 fcc31e47c98c56b97cf6b686377a55467c5a169e4251f2595fc7d667135927a6  ./frontier/bridge30000/Declarations435.lean
 89db25127c67426f170c35bd83c88d3797a628bd6b3a83a082593ab0d3dd70e7  ./frontier/bridge30000/Declarations437.lean
@@ -1177,8 +1177,9 @@ fda80f2b0aa8ae8884d41861ac72c3b1b165479a42591095999d04b240b39f92  ./frontier/for
 543bb74082e6d7c7de675c8224b7658d741220cfc3fab82a607b7a8d8776b822  ./frontier/forced-norm-factors/find_cube_witness.py
 82fb2c7a960498de62c2003a398a7530992c7c86cadd00393332c5969328a466  ./frontier/forced-norm-factors/first-row-verification.log
 a467aabe34d0e6bf1c2afc646ce7bf8436da614c925a19b92ed88cf8d905022f  ./frontier/forced-norm-factors/prime-pairs/Audit.lean
-3a80c481689300c051f59db92ba8b8b36fae3cd9b7b74ea757c71d94a6a8d0de  ./frontier/forced-norm-factors/prime-pairs/README.md
+c25c887c4e00fe23a80c821499ac2fdb2f6da71296d34781213c367f61f8c5ae  ./frontier/forced-norm-factors/prime-pairs/README.md
 a4239991e0b2c0bc8aec111bdae3492bd4a9e64307e1ae9253b0601ce8abb241  ./frontier/forced-norm-factors/prime-pairs/generate.py
+06a07c94a1cb94b0773c0a8b3dbf9b006be4ef493863070af41129bfcd639df1  ./frontier/forced-norm-factors/prime-pairs/verification.log
 80a26a796d6fa13970f6aab6912abeff655e9300fad225fe444f40d0e687368a  ./frontier/forced-norm-factors/replay_cube_example.py
 19bf7bf17c62e49e0130ba8c88b0f59c218505fb2baaa9061e3deadd454c4d56  ./frontier/forced-norm-factors/replay_shifted_powers.py
 8860ddc0cc5dd9881695bbf762fe0ad409f11d4d427fecc9ad8b673fbe795ea4  ./frontier/forced-norm-factors/replay_split_budget.py
