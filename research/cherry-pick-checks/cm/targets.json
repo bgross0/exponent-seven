@@ -48,8 +48,8 @@
       "declarations": [
         "PeriodPair.exists_halfPeriod_separated",
         "PeriodPair.invariants_of_two_cosets",
-        "PeriodPair.g₂_of_two_cosets",
-        "PeriodPair.g₃_of_two_cosets",
+        "PeriodPair.g\u2082_of_two_cosets",
+        "PeriodPair.g\u2083_of_two_cosets",
         "Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve"
       ]
     },
@@ -75,6 +75,17 @@
       "module": "Exp7Lean.CM.CurveStepIsogeny71",
       "declarations": [
         "Exp7.K71CurveStep.exists_algebraic_isogeny"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.PeriodPointMap",
+      "declarations": [
+        "PeriodPair.weierstrassP_sub_ne_zero_of_two_cosets",
+        "PeriodPair.weierstrassP_eq_shortTwo_mapX",
+        "PeriodPair.derivWeierstrassP_div_two_eq_shortTwo_mapY",
+        "Exp7.CM.PeriodCurve.point_eq_some_shortTwo_of_two_cosets",
+        "Exp7.CM.PeriodCurve.point_eq_zero_or_kernel_of_two_cosets",
+        "Exp7.CM.PeriodCurve.pointMap_eq_of_two_cosets"
       ]
     }
   ]

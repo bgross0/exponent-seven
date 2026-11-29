@@ -36,6 +36,10 @@
     "Exp7Lean/CM/CurveStepIsogeny71.lean": {
       "source_file": "cm-integration/velu/CurveStepIsogeny71.lean",
       "sha256": "16801798a8ef176de36786849e5db048fcaba2ecaa0ed7185157b3b188f4a7cd"
+    },
+    "Exp7Lean/CM/PeriodPointMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
+      "sha256": "30a85c0565b1f1f5efc3ea2b877787b8e33d12cca7a61a85d3c1d1be5489718b"
     }
   }
 }

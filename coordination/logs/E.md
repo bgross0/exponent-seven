@@ -97,3 +97,13 @@ This is a distinct session from the closed D workstream at workspace `2e3b4ac999
 - Work at the stated scope is verified and ready for review. No merge or
   coordinator acknowledgment is claimed; optional testing stops after
   these complete receipts and the final publication checks.
+
+## 2026-11-29 04:35 UTC — user-directed point-map continuation
+
+- User instruction: “go” following the verified PR #12 handoff.
+- Task E-CM-POINTMAP: identify the algebraic norm-two isogeny's induced point map with the existing analytic `curveMap`, retaining degree two and the same actual source and target curves.
+- Resumed session E in workspace `897425d0369d`; branch `research/cherry-pick-checks`. Current published head is `c51dde97716c14f5a5372397426d319deeb82c49`; accepted CM proof source remains `022f6ac23c1089604f7674f28315721a1161ee12`.
+- Refreshed main's AGENTS.md and coordination/ROADMAP.md, all branch tips, and PR #12. Main and the CM base remain unchanged. Coordinator acknowledgment is still absent; this work continues the user's isolated assigned scope. No direct coordinator transport is available.
+- Owned new scope: `research/cherry-pick-checks/cm/Exp7Lean/CM/{PeriodPointMap,VeluPointMap,PeriodIsogenyMap,CurveStepPointMap71}.lean`, associated scoped target/provenance metadata, scoped documentation and receipts, and this log. Existing verified proof sources remain intact.
+- Acceptance: exact final theorem without additional coefficient or point-map hypotheses; selected-module Lean compilation; complete public-export axiom audit; source-bound receipts.
+- First candidate: analytic coordinate and kernel-coset adapters, submitted to the existing scoped CI workflow. These additions are candidates until their own compiler receipt passes.
