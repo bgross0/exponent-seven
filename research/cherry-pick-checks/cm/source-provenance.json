@@ -27,7 +27,7 @@
     },
     "Exp7Lean/CM/VeluTwoTarget.lean": {
       "source_file": "cm-integration/velu/VeluTwoTarget.lean",
-      "sha256": "76dcd383e3cbd7c3fb02d8fad8161b6a94643b437f7936c5e4fff1eacf1d2270"
+      "sha256": "718c4bd3630158237030de884a7af7fc2d828ab1712bb7eb41c3ac72655a3646"
     },
     "Exp7Lean/CM/PeriodTwoIsogeny.lean": {
       "source_file": "cm-integration/velu/PeriodTwoIsogeny.lean",

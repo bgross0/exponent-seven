@@ -124,8 +124,9 @@ theorem veluX_twoTorsion :
       (algebraMap F W.FunctionField e) W.genericX := by
   classical
   rw [veluX_def,
-    sum_over_two_kernel W e he Φ hmem hcover,
-    sum_over_two_kernel W e he Φ hmem hcover]
+    sum_over_two_kernel W e he Φ hmem hcover
+      (fun Q ↦ translation W Q W.genericX),
+    sum_over_two_kernel W e he Φ hmem hcover Point.xCoord]
   simp only [translation_zero, AlgEquiv.one_apply, Point.xCoord_zero,
     Point.xCoord_some, zero_add]
   rw [translationX_twoTorsion W h₁ h₂ h₃ e he]
@@ -138,8 +139,9 @@ theorem veluY_twoTorsion :
       (algebraMap F W.FunctionField e) W.genericX W.genericY := by
   classical
   rw [veluY_def,
-    sum_over_two_kernel W e he Φ hmem hcover,
-    sum_over_two_kernel W e he Φ hmem hcover]
+    sum_over_two_kernel W e he Φ hmem hcover
+      (fun Q ↦ translation W Q W.genericY),
+    sum_over_two_kernel W e he Φ hmem hcover Point.yCoord]
   simp only [translation_zero, AlgEquiv.one_apply, Point.yCoord_zero,
     Point.yCoord_some, zero_add, map_zero, sub_zero]
   rw [translationY_twoTorsion W h₁ h₂ h₃ e he]
@@ -154,7 +156,7 @@ theorem target_eq_veluCurve :
   rw [veluX_twoTorsion W h₁ h₂ h₃ e he Φ hmem hcover,
     veluY_twoTorsion W h₁ h₂ h₃ e he Φ hmem hcover,
     equation_baseChange_iff]
-  simpa [target, map_add, map_sub, map_neg, map_mul, map_pow] using
+  simpa [target, map_add, map_sub, map_neg, map_mul, map_pow, map_ofNat] using
     rationalEquation
       (algebraMap F W.FunctionField W.a₄)
       (algebraMap F W.FunctionField W.a₆)
