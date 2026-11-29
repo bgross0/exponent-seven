@@ -36,6 +36,9 @@ c250ed6c427eb21b6952d3a0f87387ea7e6ddbb920947a8100a6064b42a282b9  ./Exp7Lean/Exp
 111a7096c57943388fb0ba4aa547e8b2a28e8e3c8c66c025c3f788b46cefb382  ./Exp7Lean/Exp7Lean/Analytic/Statement.lean
 f722c5a96a8fdbe4c4c16cb7518bf398b26a3f143c0122006b9aa97914e429f0  ./Exp7Lean/Exp7Lean/Arithmetic/All.lean
 32a91e80d8fbc03be48486ca6b9598e69e775a241bfbda42e40415dc5dd08a1e  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow.lean
+928c29179d26792789ea61219dbf1b1c3f847b3b7649b3a47533c3bb6c2a0d1e  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Census.lean
+6a984531c7b8b8808a70c0b4630c0a9ac58e6086898d0f5c5c8e84d56527be9a  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/CensusLedger.lean
+fc5a753e6b2fa03355eb2722bffa01b01abb31177df7172da0314e6bd967acb7  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/CensusWitnesses.lean
 01c29f4497e98d63389a5f9eb466913f71209abbc87c5ce5e9d8a2dd767d6ade  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Certificates.lean
 e3f586911c52fe79d290a6d72d5a00908933d5cb719820da80b601e9aee3913a  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Lower.lean
 6936f72a1f2b70dc462866a8c4afb465fc1faf6d145442ce57a4fb9252fefbb5  ./Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Upper.lean
@@ -1173,6 +1176,11 @@ edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/for
 4955752ecb37e28ce452948f1b50c985762e00b81f8ef151711f2610c86bb1fd  ./frontier/forced-norm-factors/FirstRowAudit.lean
 d39eb0745fcb78b4eb76fcada8bb319d50ac8373d9ede2177643bb8d39a54d7f  ./frontier/forced-norm-factors/README.md
 fda80f2b0aa8ae8884d41861ac72c3b1b165479a42591095999d04b240b39f92  ./frontier/forced-norm-factors/SplitBudgetAudit.lean
+646c072d33c566788471b55bb03222c3be711c9b99d4829361d139ce5a4ad2e4  ./frontier/forced-norm-factors/census/Audit.lean
+c119d181342cf3e90b230721d4129772d5e29f9f839edbb7a74cd3b3ba2227a7  ./frontier/forced-norm-factors/census/continuous.cpp
+e7a319fecbcfc6081415d650d962c994b57fcca3d7ede7e8c41975555acc60cb  ./frontier/forced-norm-factors/census/replay.cpp
+5d80fed5e1cfd95dd2f27a3413378801accb9c787183d4e266fffcbe771aded0  ./frontier/forced-norm-factors/census/sieve.cpp
+8cb8cf498f838ec830f1144dc0f0287090b595f32afca455d2e545008c4be9c3  ./frontier/forced-norm-factors/census/verify.py
 96abc365f432f7ed9ee7fbe9ed211dda34df4734c1ff788387682341f67979fc  ./frontier/forced-norm-factors/cubic-verification.log
 543bb74082e6d7c7de675c8224b7658d741220cfc3fab82a607b7a8d8776b822  ./frontier/forced-norm-factors/find_cube_witness.py
 82fb2c7a960498de62c2003a398a7530992c7c86cadd00393332c5969328a466  ./frontier/forced-norm-factors/first-row-verification.log
