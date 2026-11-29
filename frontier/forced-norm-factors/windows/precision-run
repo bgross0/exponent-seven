@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Bound this verification job and every child on the shared Precision workstation.
+set -euo pipefail
+if (( $# == 0 )); then
+    echo "Usage: precision-run COMMAND [ARG ...]" >&2
+    exit 2
+fi
+available_kib=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo)
+if (( available_kib < 6 * 1024 * 1024 )); then
+    echo "Job deferred because less than 6 GiB of system memory is available." >&2
+    exit 75
+fi
+export LEAN_NUM_THREADS=1
+# The fixed unit name prevents overlapping invocations. Scope mode inherits cwd and environment.
+exec systemd-run --user --scope --quiet --collect --unit=exp7-conductor-window-worker.scope \
+    -p MemoryHigh=1536M -p MemoryMax=2G -p MemorySwapMax=0 -p CPUWeight=20 \
+    bash -c '
+        set -eu
+        group="/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup)"
+        read -r high < "$group/memory.high"
+        read -r max < "$group/memory.max"
+        read -r swap < "$group/memory.swap.max"
+        [[ $high == 1610612736 && $max == 2147483648 && $swap == 0 ]]
+        report() {
+            read -r peak < "$group/memory.peak"
+            read -r swap_peak < "$group/memory.swap.peak"
+            echo "cgroup peak_bytes=$peak swap_peak_bytes=$swap_peak high_bytes=$high max_bytes=$max" >&2
+        }
+        trap report EXIT
+        "$@"
+    ' exp7-window "$@"
