@@ -10,7 +10,7 @@ Source-composed implementation targeting:
 * TauCeti 9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd
 * Lean 4.37.0-rc1 / Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
 
-UNCOMPILED until a build receipt says otherwise.
+Verification status is recorded in the source-bound CI receipt.
 
 This supplies the two actual target-invariant identities from the existing
 two-coset lattice description. It does not assume them as additional inputs.

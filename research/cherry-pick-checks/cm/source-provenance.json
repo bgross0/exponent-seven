@@ -7,7 +7,7 @@
   "sources": {
     "Exp7Lean/CM/ShortTwoIsogeny.lean": {
       "source_file": "cm-integration/velu/ShortTwoIsogeny.lean",
-      "sha256": "2cab1c6916f00e2a4e9be656a683caf645177cf655f60bd2c287904ad92e3509"
+      "sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec"
     },
     "Exp7Lean/CM/Addition.lean": {
       "source_file": "cm-integration/adapter/Exp7Lean/CM/Addition.lean",
@@ -23,19 +23,19 @@
     },
     "Exp7Lean/CM/IndexTwoInvariants.lean": {
       "source_file": "cm-integration/velu/IndexTwoInvariants.lean",
-      "sha256": "e5099bbdad1d1d7013e460cab1997ac183c13caf57eb0a4ffcdc43f7ca6991f5"
+      "sha256": "0f0db2d87c6c40df44c4b90c0d90b0ee6bfbcb535c5db32d750c961ca83c6120"
     },
     "Exp7Lean/CM/VeluTwoTarget.lean": {
       "source_file": "cm-integration/velu/VeluTwoTarget.lean",
-      "sha256": "6e645af8e3176b99fec6c2fb0cd6d33cde292285dd9ac8342bd00ecc50e7d47b"
+      "sha256": "76dcd383e3cbd7c3fb02d8fad8161b6a94643b437f7936c5e4fff1eacf1d2270"
     },
     "Exp7Lean/CM/PeriodTwoIsogeny.lean": {
       "source_file": "cm-integration/velu/PeriodTwoIsogeny.lean",
-      "sha256": "b5d55a5a1604640f32af1a1707ae62d296973fb24df82870226e2276b2ab832a"
+      "sha256": "abbab801c84bf87a456419a882442cafb8f2c0b0e1695e548d773b1004e74acd"
     },
     "Exp7Lean/CM/CurveStepIsogeny71.lean": {
       "source_file": "cm-integration/velu/CurveStepIsogeny71.lean",
-      "sha256": "a1a900b315a6b24a7b105c48af2cbca3e6b90364c37d171bdc23bf1c2a2f97cd"
+      "sha256": "b83cbeaaa41f6f1880da99c174bce11cc80ae0e5b1aaea44f28fda7869a171c4"
     }
   }
 }

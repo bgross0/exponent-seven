@@ -8,14 +8,13 @@ import Mathlib.RingTheory.PowerSeries.Order
 /-!
 Conditional algebraic bridge from the existing exact order-seven period seed.
 
-STATUS: source-composed draft, not compiled in this workspace. No `sorry`,
-new axiom, arithmetic family construction, or CM identification is supplied.
-Place alongside BSDCMPeriods.lean in its existing Lake project to check it.
+Verification status is recorded in the source-bound CI receipt.
+The theorems retain explicit augmentation and local-homomorphism hypotheses.
+Constructing and identifying the arithmetic family remains a separate task.
 
 BSD source pin: 42521920ce4b38bddf458128b61d389f27b14313.
-Checked API signatures at the project's Mathlib pin
-fc4f59e577feb1a4956671bc04ac18aaaf8cd842 and current Mathlib pin
-02a839bc624a28155c9f37ede1e7945c955633f4.
+Integration pin: Lean 4.37.0-rc1 and Mathlib
+31ce06eaadf4a200c0e1407c5f10953cf606b8f8.
 -/
 
 namespace P5UnitFamilyBridge

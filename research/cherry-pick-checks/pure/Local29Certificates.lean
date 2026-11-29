@@ -2,10 +2,9 @@ import Mathlib
 
 /-!
 Small exact congruence certificates for E389 at 29.
-STATUS: candidate Lean source, not compiled in this session.
-These congruences were independently verified with exact integer arithmetic.
-The Hensel-lifting interpretation and the arithmetic normalization comparison
-are explained in the accompanying report; they are not asserted here.
+Verification status is recorded in the source-bound CI receipt.
+These congruences supply inputs for a separate Hensel-lifting and
+arithmetic-normalization comparison.
 -/
 
 namespace Local29Certificate

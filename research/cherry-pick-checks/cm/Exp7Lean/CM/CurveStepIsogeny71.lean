@@ -5,7 +5,7 @@ import Exp7Lean.CM.PeriodTwoIsogeny
 /-!
 # The algebraic degree-two isogeny between the actual norm-two ideal curves
 
-UNCOMPILED source-composed implementation.
+Verification status is recorded in the source-bound CI receipt.
 
 The only inputs in the final theorem are the existing conductor, its oddness,
 and the invertible fractional ideal. No target-coefficient, rational-coordinate,

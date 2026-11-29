@@ -4,7 +4,7 @@ import Mathlib.Tactic
 /-!
 # Exact rational formulas for a short Weierstrass two-isogeny
 
-UNCOMPILED source-composed implementation.
+Verification status is recorded in the source-bound CI receipt.
 All statements retain the actual source equation and the kernel-root equation.
 No arithmetic or analytic identification is assumed by these polynomial lemmas.
 -/

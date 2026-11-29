@@ -5,7 +5,7 @@ import Exp7Lean.CM.VeluTwoTarget
 /-!
 # Algebraic quotient between the actual period curves
 
-UNCOMPILED source-composed implementation.
+Verification status is recorded in the source-bound CI receipt.
 
 The source is the project's existing period curve. The target is the actual
 period curve of the prescribed two-coset overlattice. A representative-compatible
@@ -28,6 +28,7 @@ variable {L M : PeriodPair}
     {u : ℂ} (hu : u ∉ L.lattice)
     (hM : ∀ z : ℂ, z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice)
 
+include hg hu hM in
 /-- The representative-compatible quotient has exactly the expected kernel
 points; this is a statement about the actual point map, not its fiber size. -/
 theorem kernel_two_points :
@@ -52,6 +53,7 @@ theorem kernel_two_points :
       apply (point_eq_point_iff L z u).mpr
       convert L.lattice.sub_mem hz h2u using 1 <;> ring
 
+include hg hu hM in
 /-- A genuine algebraic degree-two isogeny to the actual target period curve.
 The index-two invariant identities and the Vélu coordinate identities are
 proved in the imported modules, rather than required as new hypotheses. -/

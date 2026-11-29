@@ -5,7 +5,7 @@ import Mathlib.Tactic
 /-!
 # Identification of the actual Vélu quotient for a two-point kernel
 
-UNCOMPILED source-composed implementation.
+Verification status is recorded in the source-bound CI receipt.
 
 The geometric inputs are a short nonsingular Weierstrass model and a
 genuine finite subgroup consisting of infinity and (e,0). The coordinate
@@ -39,6 +39,7 @@ variable {F : Type*} [Field F] [DecidableEq F]
     (h₁ : W.a₁ = 0) (h₂ : W.a₂ = 0) (h₃ : W.a₃ = 0)
     (e : F) (he : (W⁄F).toAffine.Nonsingular e 0)
 
+include h₁ h₂ h₃ in
 private theorem short_generic_equation :
     W.genericY ^ 2 = W.genericX ^ 3 +
       algebraMap F W.FunctionField W.a₄ * W.genericX +
@@ -46,10 +47,12 @@ private theorem short_generic_equation :
   have h := (equation_baseChange_iff _ _ _).mp W.equation_genericX_genericY
   simpa [h₁, h₂, h₃] using h
 
+include h₁ h₂ h₃ he in
 private theorem short_root_equation : e ^ 3 + W.a₄ * e + W.a₆ = 0 := by
   have h := (equation_baseChange_iff _ _ _).mp he.1
   simpa [h₁, h₂, h₃] using h.symm
 
+include h₁ h₂ h₃ he in
 private theorem short_root_equation_map :
     (algebraMap F W.FunctionField e) ^ 3 +
       algebraMap F W.FunctionField W.a₄ * algebraMap F W.FunctionField e +
@@ -58,6 +61,7 @@ private theorem short_root_equation_map :
     (short_root_equation W h₁ h₂ h₃ e he)
   simpa only [map_add, map_mul, map_pow, map_zero] using h
 
+include h₁ h₂ h₃ in
 theorem translationX_twoTorsion :
     translation W (.some e 0 he) W.genericX =
       algebraMap F W.FunctionField e +
@@ -74,6 +78,7 @@ theorem translationX_twoTorsion :
     (short_root_equation_map W h₁ h₂ h₃ e he)
     (sub_ne_zero.mpr (W.genericX_ne_algebraMap e))
 
+include h₁ h₂ h₃ in
 theorem translationY_twoTorsion :
     translation W (.some e 0 he) W.genericY =
       -(W.genericY * (3 * (algebraMap F W.FunctionField e) ^ 2 +
@@ -95,6 +100,7 @@ variable (Φ : AddSubgroup (W⁄F).toAffine.Point) [Finite Φ]
     (hmem : (.some e 0 he : (W⁄F).toAffine.Point) ∈ Φ)
     (hcover : ∀ Q ∈ Φ, Q = 0 ∨ Q = .some e 0 he)
 
+include hmem hcover in
 private theorem sum_over_two_kernel {A : Type*} [AddCommMonoid A]
     (f : (W⁄F).toAffine.Point → A) :
     ∑ Q : Φ, f Q = f 0 + f (.some e 0 he) := by
@@ -112,6 +118,7 @@ private theorem sum_over_two_kernel {A : Type*} [AddCommMonoid A]
     · exact Or.inr (Subtype.ext h)
   exact sum_two_of_cover 0 p h0p hc (fun Q : Φ ↦ f Q)
 
+include h₁ h₂ h₃ hmem hcover in
 theorem veluX_twoTorsion :
     veluX W Φ = mapX (algebraMap F W.FunctionField W.a₄)
       (algebraMap F W.FunctionField e) W.genericX := by
@@ -125,6 +132,7 @@ theorem veluX_twoTorsion :
   unfold mapX
   ring
 
+include h₁ h₂ h₃ hmem hcover in
 theorem veluY_twoTorsion :
     veluY W Φ = mapY (algebraMap F W.FunctionField W.a₄)
       (algebraMap F W.FunctionField e) W.genericX W.genericY := by
@@ -138,6 +146,7 @@ theorem veluY_twoTorsion :
   unfold mapY
   ring
 
+include h₁ h₂ h₃ hmem hcover in
 /-- Vélu's actual quotient is the explicitly computed short target curve. -/
 theorem target_eq_veluCurve :
     target W.a₄ e = veluCurve W Φ := by
@@ -154,6 +163,7 @@ theorem target_eq_veluCurve :
       (short_root_equation_map W h₁ h₂ h₃ e he)
       (sub_ne_zero.mpr (W.genericX_ne_algebraMap e))
 
+include h₁ h₂ h₃ hmem hcover in
 /-- The actual algebraic degree-two isogeny to the explicit target. -/
 theorem exists_isogeny_to_target_of_card_two (hcard : Nat.card Φ = 2) :
     ∃ φ : TauCeti.Isogeny W (target W.a₄ e).toAffine, φ.degree = 2 := by

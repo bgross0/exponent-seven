@@ -3,9 +3,8 @@ import Mathlib.Tactic
 /-!
 An exact polynomial certificate for the proposed norm-two isogeny adapter.
 
-STATUS: candidate Lean source, not compiled in this session.
-The polynomial identity has been independently checked by exact SymPy
-arithmetic in check_cm_and_local_factors.py.
+Verification status is recorded in the source-bound CI receipt.
+The identity also has an independent exact symbolic-arithmetic check.
 
 For d=x-e and B=3e^2+a, the rational map is
   X=x+B/d, Y=y*(1-B/d^2).
