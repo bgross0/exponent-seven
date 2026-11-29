@@ -199,7 +199,7 @@ theorem first_row_exclusion {q p : ℕ} (hlo : 39 * 10 ^ 29 ≤ q) (hhi : q ≤ 
 
 /-- For any odd shift in the window, the prime beneath a fourth-power factor
 must exceed 19000 and determines the entire norm. -/
-private theorem shift_seventh {q p s : ℕ} (hE : IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
+theorem shift_seventh {q p s : ℕ} (hE : IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q)
     (hs : Odd s) (hmax : s ≤ 10 ^ 13) (hp : p.Prime) (hd : p ^ 4 ∣ (q + s ^ 2) / 4) :
     19000 < p ∧ q + s ^ 2 = 4 * p ^ 7 := by
   have h8 := hE.mod_eight_of_large (by omega)
