@@ -40,6 +40,18 @@
     "Exp7Lean/CM/PeriodPointMap.lean": {
       "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
       "sha256": "30a85c0565b1f1f5efc3ea2b877787b8e33d12cca7a61a85d3c1d1be5489718b"
+    },
+    "Exp7Lean/CM/VeluPointMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
+      "sha256": "98f5173b8ac4d702221d4a6aa4c810faac685f119a09677add76e34d36305b8c"
+    },
+    "Exp7Lean/CM/PeriodIsogenyMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",
+      "sha256": "315e0e7a4079116f4209f38cfd0804dc11b912ca555175415dddb791fe4b5c03"
+    },
+    "Exp7Lean/CM/CurveStepPointMap71.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepPointMap71.lean",
+      "sha256": "98031efa3f7a181d5613f750e944f0d290238121d74214033dd86b98a46f433a"
     }
   }
 }

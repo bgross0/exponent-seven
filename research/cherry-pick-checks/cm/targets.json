@@ -87,6 +87,32 @@
         "Exp7.CM.PeriodCurve.point_eq_zero_or_kernel_of_two_cosets",
         "Exp7.CM.PeriodCurve.pointMap_eq_of_two_cosets"
       ]
+    },
+    {
+      "module": "Exp7Lean.CM.VeluPointMap",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.valuation_mapX_sub_lt_one",
+        "Exp7.CM.ShortTwoIsogeny.valuation_mapY_sub_lt_one",
+        "Exp7.CM.ShortTwoIsogeny.pointMap_veluIsogeny_some_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_some_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_eq_zero_iff"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.PeriodIsogenyMap",
+      "declarations": [
+        "Exp7.CM.PeriodCurve.exists_algebraic_isogeny_inducing_of_two_cosets"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepPointMap71",
+      "declarations": [
+        "Exp7.K71CurveStep.exists_algebraic_isogeny_inducing_curveMap",
+        "Exp7.K71CurveStep.normTwoIsogeny_degree",
+        "Exp7.K71CurveStep.normTwoIsogeny_toPointHom",
+        "Exp7.K71CurveStep.normTwoIsogeny_apply",
+        "Exp7.K71CurveStep.normTwoIsogeny_complexRepresentative"
+      ]
     }
   ]
 }
