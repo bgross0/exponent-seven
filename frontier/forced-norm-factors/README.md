@@ -34,6 +34,21 @@ Coverage of the whole first row still needs an argument for conductors whose lea
 
 From the repository root, the independent integer replay runs with `python3 frontier/forced-norm-factors/replay_shifted_powers.py`. In `Exp7Lean/`, build `Exp7Lean.Arithmetic.FirstRow.Fundamental` with Lake and run `lake env lean ../frontier/forced-norm-factors/FirstRowAudit.lean` to recover the statements and axioms. The receipt includes the separate kernel replays and the generator commands for both prime certificates. [Verification receipt](first-row-verification.log)
 
+## Unconditional conductor windows
+
+Let $L=39\cdot10^{29}$, $H=10^{32}$ and $W=2^{34}=17{,}179{,}869{,}184$. For every negative fundamental discriminant $D$ with $L\le |D|\le L+W$ or $H-W\le |D|\le H$, the class group exponent differs from seven. The endpoints are inclusive. Discriminant size is the only interval-specific input. [Class-group theorem and split witnesses](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/Windows.lean)
+
+| Conductor interval | Primes in certificate | Prime range | Indices $q\equiv3\pmod8$ |
+|---|---:|---:|---:|
+| $[L,L+W]$ | 31 | 19,267–19,531 | 2,147,483,648 |
+| $[H-W,H]$ | 34 | 30,593–30,937 | 2,147,483,648 |
+
+The norm and splitting checks use the same list of primes. For each prime $p$ on the list, the equation $4p^7=x^2+qy^2$ has no positive-$y$ solution anywhere in its window. In these two lists the norm bound forces $y=1$. The interval of possible values of $4p^7-q$ lies strictly between consecutive squares. Even the smallest prime in each list has $4p^7$ above the upper endpoint, so the conductor bound $q\le4p^7$ alone permits the whole window. [General norm-gap proof](../../Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow.lean)
+
+For every *prime* $q\equiv3\pmod8$ in the window, at least one listed $p$ splits. Lean marks explicit square roots of $-q$ modulo $p$ and intersects the surviving residue masks over 512 consecutive blocks. Each intersection is zero. Primality and $q>p$ exclude ramification. The project's unconditional norm equation for a split prime now rules out exponent seven. No small-split or cube witness is required as a hypothesis. [Lower certificate](../../Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Lower.lean) · [Upper certificate](../../Exp7Lean/Exp7Lean/Arithmetic/ConductorWindow/Upper.lean)
+
+The remaining interior is $L+W<|D|<H-W$. Both windows together cover 34,359,738,370 integer sizes. This finite computation gives no estimate for the number of exponent-seven fields in the interior. [Reproduction and resource limits](windows/README.md) · [Verification receipt](windows/verification.log)
+
 ## Binary cube certificates
 
 For a candidate conductor $q$, suppose $s^2+qv^2=4p^3u$ with $u>0$, $p$ an odd prime different from $q$, and $p\nmid v$. If the class group has exponent seven, then there must be integers $X,Y$ satisfying

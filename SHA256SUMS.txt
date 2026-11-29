@@ -1113,7 +1113,7 @@ d8b214ae5a222612ed909587a91db2275b2bf398e04105facad1020bfbe82bf0  ./certificate.
 91f53d560206ef64b50502c0cb97eaf7e532bfbe4da4c565c355f0213d655357  ./coordination/LOG_TEMPLATE.md
 826e99ae7fc65fb8634d05f3a893132b545f97777389c3b17f3cb00760d290b7  ./coordination/ROADMAP.md
 0ee2eb92672852c35d9a61694e6995604b04ec8f7f06efda9527d3148577d6ae  ./coordination/logs/A.md
-f41ea259e19d8745dc49b1d137764b6cc05ad049f51279785803750d596464c2  ./coordination/logs/precision-smoothed-cubic.md
+8aad5f42437191cc1e2b8da448908ac634a4fd5a9c67d2401ae951838b493742  ./coordination/logs/precision-smoothed-cubic.md
 d874e645b2ca570a2f2820cf9c297acc8d075047651d794e04fe7bae3d0f04c8  ./figures.py
 fcc31e47c98c56b97cf6b686377a55467c5a169e4251f2595fc7d667135927a6  ./frontier/bridge30000/Declarations435.lean
 89db25127c67426f170c35bd83c88d3797a628bd6b3a83a082593ab0d3dd70e7  ./frontier/bridge30000/Declarations437.lean
@@ -1140,7 +1140,7 @@ d2df17509408256ab4a6b3a4bc0d728be17803b4e2a79585c737886ca8d3a221  ./frontier/che
 edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/forced-norm-factors/Audit.lean
 5faf8f00784ac896e68bba51adf43072f9b39cdcb348ab6f91287657e1f66356  ./frontier/forced-norm-factors/CubicAudit.lean
 4955752ecb37e28ce452948f1b50c985762e00b81f8ef151711f2610c86bb1fd  ./frontier/forced-norm-factors/FirstRowAudit.lean
-7018befde604230aece9b434a1ef6524e4eef21f8d446fff9b3ba0d892bb0156  ./frontier/forced-norm-factors/README.md
+55fda82df05defcefd9522f03db9fb22a8048d56096e7ddf946e3939f4b47c53  ./frontier/forced-norm-factors/README.md
 96abc365f432f7ed9ee7fbe9ed211dda34df4734c1ff788387682341f67979fc  ./frontier/forced-norm-factors/cubic-verification.log
 543bb74082e6d7c7de675c8224b7658d741220cfc3fab82a607b7a8d8776b822  ./frontier/forced-norm-factors/find_cube_witness.py
 82fb2c7a960498de62c2003a398a7530992c7c86cadd00393332c5969328a466  ./frontier/forced-norm-factors/first-row-verification.log
@@ -1148,8 +1148,10 @@ edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/for
 19bf7bf17c62e49e0130ba8c88b0f59c218505fb2baaa9061e3deadd454c4d56  ./frontier/forced-norm-factors/replay_shifted_powers.py
 836e7807b1740bfaace6c137914d0ad1563a7127fe7610f02839e5c8d3ae2143  ./frontier/forced-norm-factors/verification.log
 d9af243640244b5ee64dfa5b6e13af146cb3fa34a365c4e0658346e259c518ea  ./frontier/forced-norm-factors/windows/Audit.lean
+f4c897b236b32851a474d1928436b2b9ec2e405fb66066b84f3c2e4abbba940a  ./frontier/forced-norm-factors/windows/README.md
 a5359c7b75bd227b66d63d6ca6eefa02c389c329835235861f3263467be1f022  ./frontier/forced-norm-factors/windows/precision-run
 0b0303a0e4dd91ceae51259c1fe6f0369eb8b4e2b7c80dbc9fb7f109be6dbae5  ./frontier/forced-norm-factors/windows/replay.py
+38763f480c47e37bfd42b9ce52dd5a6ab7cef9bac157c51338be175a2576c2b1  ./frontier/forced-norm-factors/windows/verification.log
 5b7782c2a12db390957b6ef011c7d833887bbcb0367c66dd1060ca4291b5626f  ./frontier/grh-integration/README.md
 9bf337f309bc0f735d3d1c879c54a1b0152832a0d7179b6302aeb05de8682948  ./frontier/grh-integration/bridge/Final.lean
 e0a6a8a225bab9889509e10eb8229a72649c2996d8f8683530839e2b5bf017c5  ./frontier/grh-integration/bridge/Imported.lean

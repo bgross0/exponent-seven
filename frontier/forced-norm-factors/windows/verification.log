@@ -1,0 +1,123 @@
+Unconditional first-row conductor windows — Precision 7670
+Proof source 61f45fae16abfbf1a0ecff31853459c58f6b95f6
+Host precision7670
+Lean leanprover/lean4:v4.37.0-rc1
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+UTC receipt 2026-11-29T16:00:02+00:00
+
+Inclusive windows [39*10^29, 39*10^29 + 2^34] and [10^32 - 2^34, 10^32].
+There are 512 blocks of 4194304 progression indices in each window.
+Both builds and replays used the project’s pinned compiled dependencies on the builder.
+Two separate leanchecker calls replayed all five new modules against compiled imports.
+The final workstation jobs ran serially with a cgroup ceiling of 2147483648 bytes,
+a reclaim threshold of 1610612736 bytes, and cgroup swap capped at zero.
+
+Source check and Lake build summaries, from Exp7Lean/
+$ ../frontier/forced-norm-factors/windows/precision-run lake env lean -j1 Exp7Lean/Arithmetic/ConductorWindow.lean
+cgroup peak_bytes=464416768 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=2.14 exit=0
+
+$ ../frontier/forced-norm-factors/windows/precision-run lake build Exp7Lean.Arithmetic.ConductorWindow.Certificates
+✔ [18309/18310] Built Exp7Lean.Arithmetic.ConductorWindow.Certificates (1.6s)
+Build completed successfully (18310 jobs).
+cgroup peak_bytes=691945472 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=6.84 exit=0
+
+$ ../frontier/forced-norm-factors/windows/precision-run lake build Exp7Lean.Arithmetic.ConductorWindow.Lower
+✔ [18311/18312] Built Exp7Lean.Arithmetic.ConductorWindow.Lower (64s)
+Build completed successfully (18312 jobs).
+cgroup peak_bytes=1056460800 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=69.66 exit=0
+
+$ ../frontier/forced-norm-factors/windows/precision-run lake build Exp7Lean.Arithmetic.ConductorWindow.Upper
+✔ [18311/18312] Built Exp7Lean.Arithmetic.ConductorWindow.Upper (94s)
+Build completed successfully (18312 jobs).
+cgroup peak_bytes=1158938624 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=100.55 exit=0
+
+$ ../frontier/forced-norm-factors/windows/precision-run lake build Exp7Lean.Arithmetic.FirstRow.Windows
+✔ [18465/18466] Built Exp7Lean.Arithmetic.FirstRow.Windows (1.3s)
+Build completed successfully (18466 jobs).
+cgroup peak_bytes=685191168 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=9.32 exit=0
+
+Kernel replays for all five modules, from Exp7Lean/ (leanchecker matches module prefixes)
+$ ../frontier/forced-norm-factors/windows/precision-run lake env leanchecker -v Exp7Lean.Arithmetic.ConductorWindow
+replaying Exp7Lean.Arithmetic.ConductorWindow.Upper
+replaying Exp7Lean.Arithmetic.ConductorWindow.Certificates
+replaying Exp7Lean.Arithmetic.ConductorWindow.Lower
+replaying Exp7Lean.Arithmetic.ConductorWindow
+cgroup peak_bytes=868605952 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=143.07 exit=0
+
+$ ../frontier/forced-norm-factors/windows/precision-run lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.Windows
+replaying Exp7Lean.Arithmetic.FirstRow.Windows
+cgroup peak_bytes=387493888 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=2.79 exit=0
+
+Declared theorem types and axiom inventory, from Exp7Lean/
+$ ../frontier/forced-norm-factors/windows/precision-run lake env lean -j1 ../frontier/forced-norm-factors/windows/Audit.lean
+Exp7.ConductorWindow.gap_excludes_norm {lo hi p q x y : ℕ} (hlo : 0 < lo) (hl : lo ≤ q) (hh : q ≤ hi) (hy : 0 < y)
+  (hg : Exp7.ConductorWindow.gap lo hi p = true) : 4 * p ^ 7 ≠ x ^ 2 + q * y ^ 2
+'Exp7.ConductorWindow.gap_excludes_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.period_keeps {base k q p : ℕ} (hq : Nat.Prime q) (hp : Nat.Prime p) (hp2 : 2 < p) (hpq : p < q)
+  (he : q = base + 8 * k) (hinv : 8 * Exp7.ConductorWindow.invEight p ≡ 1 [MOD p]) (hs : ¬Exp7.Splits q p) :
+  (Exp7.ConductorWindow.period base p).testBit (k % p) = true
+'Exp7.ConductorWindow.period_keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.block_forces_split {base phase width q i : ℕ} (hq : Nat.Prime q) (he : q = base + 8 * (phase + i))
+  (hi : i < width) (rows : List (ℕ × ℕ))
+  (hw :
+    ∀ r ∈ rows,
+      Nat.Prime r.1 ∧
+        2 < r.1 ∧
+          r.1 < q ∧ 8 * Exp7.ConductorWindow.invEight r.1 ≡ 1 [MOD r.1] ∧ r.2 = Exp7.ConductorWindow.period base r.1)
+  (empty :
+    Exp7.SieveKernel.intersect (List.map (fun r => Exp7.ConductorWindow.pattern r.1 r.2 phase width) rows) width = 0) :
+  ∃ r ∈ rows, Exp7.Splits q r.1
+'Exp7.ConductorWindow.block_forces_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.window_forces_split {lo hi q width blocks : ℕ} (hq : Nat.Prime q) (h8 : q % 8 = 3) (hl : lo ≤ q)
+  (hh : q ≤ hi) (h0 : lo % 8 = 0) (hw : 0 < width) (hsize : hi ≤ lo + 8 * (blocks * width))
+  (rows : List (Exp7.ConductorWindow.Row lo hi))
+  (hblocks : ∀ j < blocks, Exp7.ConductorWindow.block rows (j * width) width = 0) : ∃ r ∈ rows, Exp7.Splits q r.p
+'Exp7.ConductorWindow.window_forces_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.window_excludes {lo hi q width blocks : ℕ} (hl : lo ≤ q) (hh : q ≤ hi) (h0 : lo % 8 = 0)
+  (hlarge : 512 < lo) (hw : 0 < width) (hsize : hi ≤ lo + 8 * (blocks * width))
+  (rows : List (Exp7.ConductorWindow.Row lo hi))
+  (hblocks : ∀ j < blocks, Exp7.ConductorWindow.block rows (j * width) width = 0) : ¬Exp7.IsExp7 q
+'Exp7.ConductorWindow.window_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.ConductorWindow.Lower.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.ConductorWindow.Upper.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.lower_split_witness {q : ℕ} (hq : Nat.Prime q) (h8 : q % 8 = 3) (hl : 39 * 10 ^ 29 ≤ q)
+  (hh : q ≤ 39 * 10 ^ 29 + 2 ^ 34) :
+  ∃ p, Nat.Prime p ∧ 19267 ≤ p ∧ p ≤ 19531 ∧ Exp7.Splits q p ∧ ∀ (x y : ℕ), 0 < y → 4 * p ^ 7 ≠ x ^ 2 + q * y ^ 2
+'Exp7.ConductorWindow.lower_split_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.upper_split_witness {q : ℕ} (hq : Nat.Prime q) (h8 : q % 8 = 3) (hl : 10 ^ 32 - 2 ^ 34 ≤ q)
+  (hh : q ≤ 10 ^ 32) :
+  ∃ p, Nat.Prime p ∧ 30593 ≤ p ∧ p ≤ 30937 ∧ Exp7.Splits q p ∧ ∀ (x y : ℕ), 0 < y → 4 * p ^ 7 ≠ x ^ 2 + q * y ^ 2
+'Exp7.ConductorWindow.upper_split_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.endpoint_windows_exclude {q : ℕ}
+  (where_q : 39 * 10 ^ 29 ≤ q ∧ q ≤ 39 * 10 ^ 29 + 2 ^ 34 ∨ 10 ^ 32 - 2 ^ 34 ≤ q ∧ q ≤ 10 ^ 32) : ¬Exp7.IsExp7 q
+'Exp7.ConductorWindow.endpoint_windows_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.ConductorWindow.fundamental_endpoint_windows_exclude (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0)
+  (hwin :
+    39 * 10 ^ 29 ≤ (QuadraticAlgebra.discr a b).natAbs ∧ (QuadraticAlgebra.discr a b).natAbs ≤ 39 * 10 ^ 29 + 2 ^ 34 ∨
+      10 ^ 32 - 2 ^ 34 ≤ (QuadraticAlgebra.discr a b).natAbs ∧ (QuadraticAlgebra.discr a b).natAbs ≤ 10 ^ 32) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.ConductorWindow.fundamental_endpoint_windows_exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+cgroup peak_bytes=442826752 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=1.76 exit=0
+
+All 11 declarations matched. Extra axioms: none.
+
+Independent Python integer replay (Euler’s criterion), from Exp7Lean/
+$ ../frontier/forced-norm-factors/windows/precision-run python3 ../frontier/forced-norm-factors/windows/replay.py
+[3900000000000000000000000000000, 3900000000000000000017179869184]: 2147483648 progression indices, 512 blocks; 31 primes suffice, largest 19531
+19267 19273 19289 19301 19309 19319 19333 19373 19379 19381 19387 19391 19403 19417 19421 19423 19427 19429 19433 19441 19447 19457 19463 19469 19471 19477 19483 19489 19501 19507 19531
+[99999999999999999999982820130816, 100000000000000000000000000000000]: 2147483648 progression indices, 512 blocks; 34 primes suffice, largest 30937
+30593 30631 30637 30643 30649 30661 30671 30677 30689 30697 30703 30707 30713 30727 30757 30763 30773 30781 30803 30809 30817 30829 30839 30841 30851 30853 30859 30869 30871 30881 30893 30911 30931 30937
+cgroup peak_bytes=70377472 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+wall_seconds=4.10 exit=0
+
+Largest measured cgroup peak across the final jobs: 1158938624 bytes.
+Maximum measured cgroup swap peak: 0 bytes.
