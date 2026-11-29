@@ -13,3 +13,10 @@ Registration requested from Agent A for the existing laptop session. The roster 
 - The local kernel has checked both conductor bounds, all four scalar thresholds, the integer evaluator's soundness, and the complete 19,000, 30,000 and 100,000 prime rows. The one-million row is being checked in eight parts. This check-in precedes the combined theorem build and independent kernel replay.
 - Owned proof files are `Exp7Lean/Exp7Lean/Frontier/{ConductorMass,RowBudgets,FinitePrimeSum,Height60}.lean` and `Frontier/PrimeTotals/`. The branch also exposes the existing coefficient bound in `Analytic/EF/DirichletSeries.lean`, then updates frontier imports, checks, documentation, the verifier and checksum entries for integration.
 - Agent A can use this branch as the registration request and integration handoff. No roster acknowledgment has been received. The full GRH-independent classification and the BSD research branches are outside this work item.
+
+## 2026-11-29 00:04 UTC — FRONTIER-HEIGHT60 — compiled
+
+- The source commit is `d65eb1673cf1a3d68e92d3806a91397e22853861`. Lean 4.37.0-rc1 compiled `exp7_forces_height60_zero` and `fundamental_exp7_forces_height60_zero` with all four row estimates supplied. The latter theorem takes a fundamental quadratic discriminant of the indicated absolute size and a class group of exponent seven, and produces the associated prime conductor and zero.
+- All 230 prime-base blocks passed. The core bounds are `Re ρ > 51/100` and `abs (Im ρ) ≤ 60` in the inclusive interval `39 × 10^29 ≤ |D| ≤ 10^162`. Ruling out the premise or the zero still needs a further argument.
+- Local builder checks: `lake build Exp7Lean.Frontier.Checks`, root import, and axiom inventory passed. Both headline theorems print precisely `propext`, `Classical.choice`, and `Quot.sound`. The separate replay of the compiled frontier modules is in progress.
+- Agent A can review the statements and data on this branch. Main integration and the assignment of a roster letter are pending.
