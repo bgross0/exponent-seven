@@ -1,0 +1,24 @@
+name = "CherryPickCM"
+version = "0.1.0"
+defaultTargets = []
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd"
+
+[[lean_lib]]
+name = "Exp7Lean"
+allowNonModules = true
+

@@ -1,0 +1,41 @@
+{
+  "base_commit": "59323c28b1c1a2f04654dcc8bd2c349154914a72",
+  "tauceti_commit": "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd",
+  "session": "E",
+  "workspace": "897425d0369d",
+  "coordination_acknowledged": false,
+  "sources": {
+    "Exp7Lean/CM/ShortTwoIsogeny.lean": {
+      "source_file": "cm-integration/velu/ShortTwoIsogeny.lean",
+      "sha256": "01cf0cc92fd8a9a787adc22220f1c402388ee52f28a6ac0552b330943b5b6c52"
+    },
+    "Exp7Lean/CM/Addition.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/Addition.lean",
+      "sha256": "b5e540fcf2ad9903c1daee2851096f22f26dc9ecbb59c035dfb88a5954654cf2"
+    },
+    "Exp7Lean/CM/CurveStepAddition71.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/CurveStepAddition71.lean",
+      "sha256": "f035b0640ce232903edad2f0bc56a157a7de7b51ec2335d56838fb74bd6bdeaa"
+    },
+    "Exp7Lean/CM/CurveStepOverlattice71.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/CurveStepOverlattice71.lean",
+      "sha256": "d047a8d958af2e74c97b2875d53a4766752419163d8639fab95a838318e02585"
+    },
+    "Exp7Lean/CM/IndexTwoInvariants.lean": {
+      "source_file": "cm-integration/velu/IndexTwoInvariants.lean",
+      "sha256": "e5099bbdad1d1d7013e460cab1997ac183c13caf57eb0a4ffcdc43f7ca6991f5"
+    },
+    "Exp7Lean/CM/VeluTwoTarget.lean": {
+      "source_file": "cm-integration/velu/VeluTwoTarget.lean",
+      "sha256": "6e645af8e3176b99fec6c2fb0cd6d33cde292285dd9ac8342bd00ecc50e7d47b"
+    },
+    "Exp7Lean/CM/PeriodTwoIsogeny.lean": {
+      "source_file": "cm-integration/velu/PeriodTwoIsogeny.lean",
+      "sha256": "b5d55a5a1604640f32af1a1707ae62d296973fb24df82870226e2276b2ab832a"
+    },
+    "Exp7Lean/CM/CurveStepIsogeny71.lean": {
+      "source_file": "cm-integration/velu/CurveStepIsogeny71.lean",
+      "sha256": "a1a900b315a6b24a7b105c48af2cbca3e6b90364c37d171bdc23bf1c2a2f97cd"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "requires_tauceti": true,
+  "modules": [
+    {
+      "module": "Exp7Lean.CM.ShortTwoIsogeny",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.translateX",
+        "Exp7.CM.ShortTwoIsogeny.translateY",
+        "Exp7.CM.ShortTwoIsogeny.clearedEquation",
+        "Exp7.CM.ShortTwoIsogeny.rationalEquation",
+        "Exp7.CM.ShortTwoIsogeny.equation_map"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.Addition",
+      "declarations": [
+        "Exp7.CM.PeriodCurve.curve_eq_upstream",
+        "Exp7.CM.PeriodCurve.pointComparison_point",
+        "Exp7.CM.PeriodCurve.point_add",
+        "Exp7.CM.PeriodCurve.pointEquiv_add",
+        "Exp7.CM.PeriodCurve.pointAddEquiv_apply"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepAddition71",
+      "declarations": [
+        "Exp7.K71IdealCurve.pointAddEquiv_apply",
+        "Exp7.K71IdealCurve.pointEquiv_add",
+        "Exp7.K71CurveStep.curveMapHom_apply",
+        "Exp7.K71CurveStep.curveMap_add",
+        "Exp7.K71CurveStep.curveMapHom_kernel_card"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepOverlattice71",
+      "declarations": [
+        "Exp7.CM.Torus.relIndex_eq_kernel_card",
+        "Exp7.CM.Torus.exists_two_cosets",
+        "Exp7.K71Torus.normTwoStep_relIndex",
+        "Exp7.K71CurveStep.periods_lattice_le",
+        "Exp7.K71CurveStep.periods_relIndex",
+        "Exp7.K71CurveStep.exists_kernel_parameter",
+        "Exp7.K71CurveStep.exists_weierstrass_formula"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.IndexTwoInvariants",
+      "declarations": [
+        "PeriodPair.exists_halfPeriod_separated",
+        "PeriodPair.invariants_of_two_cosets",
+        "PeriodPair.g₂_of_two_cosets",
+        "PeriodPair.g₃_of_two_cosets",
+        "Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.VeluTwoTarget",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.translationX_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.translationY_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.veluX_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.veluY_twoTorsion",
+        "Exp7.CM.ShortTwoIsogeny.target_eq_veluCurve",
+        "Exp7.CM.ShortTwoIsogeny.exists_isogeny_to_target_of_card_two"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.PeriodTwoIsogeny",
+      "declarations": [
+        "Exp7.CM.PeriodCurve.kernel_two_points",
+        "Exp7.CM.PeriodCurve.exists_algebraic_isogeny_of_two_cosets"
+      ]
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepIsogeny71",
+      "declarations": [
+        "Exp7.K71CurveStep.exists_algebraic_isogeny"
+      ]
+    }
+  ]
+}
