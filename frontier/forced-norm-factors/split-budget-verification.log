@@ -1,0 +1,121 @@
+First-row simultaneous splitting and moving-band theorem verification
+Proof source 6b8fd1aec4453e1388a0f2292e86e4fdb59af4d6
+Parent d6b27140c4bfdcd375f485865c310bd51d9a3145
+Host precision7670, native project Lean v4.37.0-rc1
+Mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+UTC receipt 2026-11-29T16:58:36+00:00
+
+The arithmetic imports the project's unconditional norm theorem. All five changed modules
+were kernel-replayed individually against the native workspace's compiled imports.
+Every final build and replay ran serially inside windows/precision-run under systemd.
+MemoryHigh=1610612736, MemoryMax=2147483648, MemorySwapMax=0, LEAN_NUM_THREADS=1.
+The launcher waited for at least 6 GiB MemAvailable before starting. The final Lean jobs
+also disabled transparent huge pages for their own process tree using Linux prctl
+(PR_SET_THP_DISABLE, 1). The Python replay used the same scope and default page policy.
+
+Lake build targets (using the existing dependency cache)
+$ lake build Exp7Lean.Arithmetic.FirstRow.SplitResidueSamples
+✔ [1739/1740] Built Exp7Lean.Arithmetic.FirstRow.SplitResidueSamples (5.5s)
+Build completed successfully (1740 jobs).
+cgroup peak_bytes=539013120 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+exit_status=0
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.SplitBudgetTables
+⚠ [1309/1310] Built Exp7Lean.Arithmetic.FirstRow.SplitBudgetTables (6.7s)
+Build completed successfully (1310 jobs).
+cgroup peak_bytes=788361216 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+exit_status=0
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.SplitBudgetCheck
+⚠ [1311/1312] Built Exp7Lean.Arithmetic.FirstRow.SplitBudgetCheck (242s)
+Build completed successfully (1312 jobs).
+cgroup peak_bytes=1118068736 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+exit_status=0
+
+$ lake build Exp7Lean.Arithmetic.FirstRow.SplitMass
+✔ [18467/18468] Built Exp7Lean.Arithmetic.FirstRow.SplitMass (12s)
+Build completed successfully (18468 jobs).
+cgroup peak_bytes=1610874880 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+exit_status=0
+
+Separate kernel replay on the builder
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.SplitBudgetData
+replaying Exp7Lean.Arithmetic.FirstRow.SplitBudgetData
+cgroup peak_bytes=345092096 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=3.52 exit_status=0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.SplitBudgetTables
+replaying Exp7Lean.Arithmetic.FirstRow.SplitBudgetTables
+cgroup peak_bytes=700915712 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=7.25 exit_status=0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.SplitBudgetCheck
+replaying Exp7Lean.Arithmetic.FirstRow.SplitBudgetCheck
+cgroup peak_bytes=1080684544 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=255.94 exit_status=0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.SplitResidueSamples
+replaying Exp7Lean.Arithmetic.FirstRow.SplitResidueSamples
+cgroup peak_bytes=772759552 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=6.72 exit_status=0
+
+$ lake env leanchecker -v Exp7Lean.Arithmetic.FirstRow.SplitMass
+replaying Exp7Lean.Arithmetic.FirstRow.SplitMass
+cgroup peak_bytes=1610874880 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=33.91 exit_status=0
+
+Theorem statements and printed axioms
+$ lake env lean -j1 ../frontier/forced-norm-factors/SplitBudgetAudit.lean
+Exp7.SplitBudget.mem_primes {p : ℕ} : p ∈ Exp7.SplitBudget.primes ↔ 19267 ≤ p ∧ p ≤ 23447 ∧ Nat.Prime p
+'Exp7.SplitBudget.mem_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.row_sound {q l : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q) (hl : Nat.Prime l)
+  (hb : 2 < l ∧ l ≤ 251) (hinv : 8 * Exp7.ConductorWindow.invEight l ≡ 1 [MOD l])
+  (phase : ∀ (a : Fin l), (Exp7.ConductorWindow.period 3 l).testBit ↑a = true → Exp7.SplitBudget.phaseOK l ↑a = true) :
+  ∃ g,
+    Exp7.SplitBudget.pack g Exp7.SplitBudget.primes ∈ Exp7.SplitBudget.row l ∧
+      ∀ p ∈ Exp7.SplitBudget.primes, Exp7.Splits q p → g p = true
+'Exp7.SplitBudget.row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.certify_sound (ps : List ℕ) (hs : ps.length < 511) (f : ℕ → Bool) (limit : ℕ) (rows : List (List ℕ))
+  (admissible : ∀ row ∈ rows, ∃ g, Exp7.SplitBudget.pack g ps ∈ row ∧ ∀ p ∈ ps, f p = true → g p = true) (g : ℕ → Bool)
+  (hg : ∀ p ∈ ps, f p = true → g p = true)
+  (ok : Exp7.SplitBudget.certify limit rows (Exp7.SplitBudget.pack g ps) = true) : List.countP f ps ≤ limit
+'Exp7.SplitBudget.certify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.Certificate.at_most_ten {q : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q) :
+  {p ∈ Finset.Icc 19267 23447 | Nat.Prime p ∧ Exp7.Splits q p}.card ≤ 10
+'Exp7.SplitBudget.Certificate.at_most_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.band_card : Exp7.SplitBudget.band.card = 426
+'Exp7.SplitBudget.band_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.character_sum_le {q : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q) :
+  ∑ p ∈ Exp7.SplitBudget.band, jacobiSym (-↑q) p ≤ -406
+'Exp7.SplitBudget.character_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitBudget.fundamental_exclusion (a b : ℤ) [IsDomain (QuadraticAlgebra ℤ a b)]
+  (hf : (QuadraticAlgebra.discr a b).IsFundamentalDiscr) (hn : QuadraticAlgebra.discr a b < 0)
+  (hlo : 39 * 10 ^ 29 ≤ (QuadraticAlgebra.discr a b).natAbs)
+  (hsum : -406 < ∑ p ∈ Exp7.SplitBudget.band, jacobiSym (QuadraticAlgebra.discr a b) p) :
+  Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) ≠ 7
+'Exp7.SplitBudget.fundamental_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitResidues.split_mod_nine {q p : ℕ} (hE : Exp7.IsExp7 q) (h3 : 3 < q) (hp : Nat.Prime p) (hsize : p ^ 7 < q)
+  (hp3 : p % 3 = 1) (hs : Exp7.Splits q p) : q % 9 = 4 * p % 9
+'Exp7.SplitResidues.split_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.SplitResidues.sixty_eight_nonsplit {q : ℕ} (hE : Exp7.IsExp7 q) (hlo : 39 * 10 ^ 29 ≤ q) (hhi : q ≤ 10 ^ 32) :
+  ∃ s, s.card = 68 ∧ ∀ p ∈ s, Nat.Prime p ∧ p ^ 7 < q ∧ q < 4 * p ^ 7 ∧ ¬Exp7.Splits q p
+'Exp7.SplitResidues.sixty_eight_nonsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+cgroup peak_bytes=1611132928 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=69.69 exit_status=0
+
+Independent integer replay
+$ python3 ../frontier/forced-norm-factors/replay_split_budget.py
+floor=3900000000000000000000000000000 prime_band=[19267,23447] prime_count=426
+fixed_band_norm_ceiling=15583714220789305365078501322652
+auxiliary_primes=(5, 7, 11, 13, 17, 19, 23, 31, 37, 41, 47, 53)
+expanded_branches_by_depth=[1, 2, 6, 30, 180, 1440, 12957, 109167, 138965, 18685, 707, 15]
+verified split-count upper bound=10; at least 416 inert
+moving floor=3900000000000000000000000000000 residue counts=[104, 68, 104, 104, 72, 104, 104, 68, 104]
+moving floor=7800000000000000000000000000000 residue counts=[124, 89, 124, 124, 77, 124, 124, 82, 124]
+moving floor=15600000000000000000000000000000 residue counts=[124, 79, 124, 124, 77, 124, 124, 92, 124]
+moving floor=31200000000000000000000000000000 residue counts=[150, 96, 150, 150, 99, 150, 150, 105, 150]
+moving floor=62400000000000000000000000000000 residue counts=[157, 102, 157, 157, 110, 157, 157, 102, 157]
+cgroup peak_bytes=5271552 swap_peak_bytes=0 high_bytes=1610612736 max_bytes=2147483648
+elapsed_s=0.39 exit_status=0
+
+Maximum measured cgroup peak for these final runs: 1611132928 bytes. All swap peaks: 0.

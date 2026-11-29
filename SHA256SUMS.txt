@@ -1118,7 +1118,7 @@ d8b214ae5a222612ed909587a91db2275b2bf398e04105facad1020bfbe82bf0  ./certificate.
 91f53d560206ef64b50502c0cb97eaf7e532bfbe4da4c565c355f0213d655357  ./coordination/LOG_TEMPLATE.md
 826e99ae7fc65fb8634d05f3a893132b545f97777389c3b17f3cb00760d290b7  ./coordination/ROADMAP.md
 0ee2eb92672852c35d9a61694e6995604b04ec8f7f06efda9527d3148577d6ae  ./coordination/logs/A.md
-8aad5f42437191cc1e2b8da448908ac634a4fd5a9c67d2401ae951838b493742  ./coordination/logs/precision-smoothed-cubic.md
+00ce17e0780bcc6d0044dddd8d6f0d3e12ab1c33a3c3c740766e00dc7c157dad  ./coordination/logs/precision-smoothed-cubic.md
 d874e645b2ca570a2f2820cf9c297acc8d075047651d794e04fe7bae3d0f04c8  ./figures.py
 fcc31e47c98c56b97cf6b686377a55467c5a169e4251f2595fc7d667135927a6  ./frontier/bridge30000/Declarations435.lean
 89db25127c67426f170c35bd83c88d3797a628bd6b3a83a082593ab0d3dd70e7  ./frontier/bridge30000/Declarations437.lean
@@ -1145,7 +1145,7 @@ d2df17509408256ab4a6b3a4bc0d728be17803b4e2a79585c737886ca8d3a221  ./frontier/che
 edf55839154ea59a32012b911d989dd2f152be22a1ceac8fc01d5c74405fa85a  ./frontier/forced-norm-factors/Audit.lean
 5faf8f00784ac896e68bba51adf43072f9b39cdcb348ab6f91287657e1f66356  ./frontier/forced-norm-factors/CubicAudit.lean
 4955752ecb37e28ce452948f1b50c985762e00b81f8ef151711f2610c86bb1fd  ./frontier/forced-norm-factors/FirstRowAudit.lean
-55fda82df05defcefd9522f03db9fb22a8048d56096e7ddf946e3939f4b47c53  ./frontier/forced-norm-factors/README.md
+b258e64d7f00ebce6682a0fa25dee4df5cb2b835b3ecf148478a098423d51068  ./frontier/forced-norm-factors/README.md
 fda80f2b0aa8ae8884d41861ac72c3b1b165479a42591095999d04b240b39f92  ./frontier/forced-norm-factors/SplitBudgetAudit.lean
 96abc365f432f7ed9ee7fbe9ed211dda34df4734c1ff788387682341f67979fc  ./frontier/forced-norm-factors/cubic-verification.log
 543bb74082e6d7c7de675c8224b7658d741220cfc3fab82a607b7a8d8776b822  ./frontier/forced-norm-factors/find_cube_witness.py
@@ -1153,6 +1153,7 @@ fda80f2b0aa8ae8884d41861ac72c3b1b165479a42591095999d04b240b39f92  ./frontier/for
 80a26a796d6fa13970f6aab6912abeff655e9300fad225fe444f40d0e687368a  ./frontier/forced-norm-factors/replay_cube_example.py
 19bf7bf17c62e49e0130ba8c88b0f59c218505fb2baaa9061e3deadd454c4d56  ./frontier/forced-norm-factors/replay_shifted_powers.py
 8860ddc0cc5dd9881695bbf762fe0ad409f11d4d427fecc9ad8b673fbe795ea4  ./frontier/forced-norm-factors/replay_split_budget.py
+e753042bc6486b8f63a7b28004957e23b548094eb9af9ea2b6c93ae6d8d5441a  ./frontier/forced-norm-factors/split-budget-verification.log
 836e7807b1740bfaace6c137914d0ad1563a7127fe7610f02839e5c8d3ae2143  ./frontier/forced-norm-factors/verification.log
 d9af243640244b5ee64dfa5b6e13af146cb3fa34a365c4e0658346e259c518ea  ./frontier/forced-norm-factors/windows/Audit.lean
 f4c897b236b32851a474d1928436b2b9ec2e405fb66066b84f3c2e4abbba940a  ./frontier/forced-norm-factors/windows/README.md

@@ -111,3 +111,38 @@ lake env lean ../frontier/forced-norm-factors/Audit.lean
 ```
 
 The receipt records the proof source commit, toolchain, Mathlib revision, command exits, statements and axiom lists. [Local verification receipt](verification.log)
+
+## How many primes can split together?
+
+Let $B$ be the 426 primes from 19,267 through 23,447 inclusive. If $q\ge39\cdot10^{29}$ is a prime conductor with class group exponent seven, at most **ten** primes in $B$ split. All primes in $B$ are unramified. Consequently at least 416 are inert, and the signed sum satisfies
+
+$$
+\sum_{p\in B}\left(\frac{-q}{p}\right)\le -406.
+$$
+
+The same bound applies at every point in the first row and continues above its upper endpoint. Eleven split primes in this band exclude exponent seven, even when all smaller primes tested are inert. To exclude the remaining conductors by this criterion, one still needs to show that each has eleven such primes or has another exclusion witness. [Split count, character sum and fundamental-discriminant theorem](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/SplitMass.lean)
+
+For every $p\in B$, $p^7<39\cdot10^{29}\le q$. Splitting therefore forces a first-slice equation $q+x_p^2=4p^7$. The coordinate $x_p$ may differ for each $p$, but all the equations have the same $q$. At an auxiliary prime $\ell$, the arithmetic norm bound forces inertness, which restricts $q\bmod\ell$. For each allowed residue we retain exactly the prime bases for which $4p^7-q$ is a square modulo $\ell$, including zero. Intersections over twelve auxiliary primes bound every possible set of simultaneous splits. The proof uses no GRH input. [Counting proof](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/SplitBudgetData.lean)
+
+The independent Python replay enumerates conductor residues using Euler’s criterion and counts ordinary bitsets. Lean indexes the progression $q=3+8k$ and counts packed base-512 digits modulo 511. The band has only 426 entries, so a count cannot wrap. The first four auxiliary primes give 180 cases, each checked separately. [Python replay](replay_split_budget.py) · [Verification receipt](split-budget-verification.log)
+
+For $q>4\cdot23447^7$, the elementary norm-size bound already makes the entire fixed band inert. A separate moving-band theorem handles this change of scale. At **every** exponent-seven conductor in the closed first row, there must be at least **68 distinct inert primes** with
+
+$$
+p^7<q<4p^7.
+$$
+
+Each of these primes passes the elementary size test. If any such $p\equiv1\pmod3$ splits, the first norm equation gives $q+x^2=4p^7$. Since the prime conductor exceeds three, reduction modulo three forces $q\equiv1\pmod3$ and $3\mid x$. Every unit modulo nine satisfies $p^6\equiv1\pmod9$, so the equation gives $q\equiv4p\pmod9$. Prime bases in the other residue classes are inert. Five overlapping-endpoint intervals $[F,2F]$, starting at $F=39\cdot10^{29}$ and doubling, supply 68 verified prime witnesses for every possible conductor residue. [Moving-band theorem](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/SplitMass.lean) · [Prime witnesses](../../Exp7Lean/Exp7Lean/Arithmetic/FirstRow/SplitResidueSamples.lean)
+
+With the pinned Lean toolchain available, the following commands reproduce the split-count and moving-band checks on the Precision. The normal imports and compiled dependencies from the native workspace are required.
+
+```sh
+cd Exp7Lean
+run=../frontier/forced-norm-factors/windows/precision-run
+"$run" lake build Exp7Lean.Arithmetic.FirstRow.SplitMass
+for module in SplitBudgetData SplitBudgetTables SplitBudgetCheck SplitResidueSamples SplitMass; do
+  "$run" lake env leanchecker -v "Exp7Lean.Arithmetic.FirstRow.$module" || exit
+done
+"$run" lake env lean -j1 ../frontier/forced-norm-factors/SplitBudgetAudit.lean
+"$run" python3 ../frontier/forced-norm-factors/replay_split_budget.py
+```
