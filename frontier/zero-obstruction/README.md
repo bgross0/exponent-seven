@@ -161,8 +161,7 @@ integer cutoff from 2 to one million at `d = 1/100`.
 The implication gives a finite-height target for any proposed counterexample
 in the stated conductor range. To exclude exponent seven there without GRH,
 one must still rule out such zeros for the relevant characters or exclude the
-fields by a different arithmetic argument. The theorem does not exhibit a
-field of exponent seven in this range or an off-line zero.
+fields by a different arithmetic argument. This route leaves the existence of such a field unresolved.
 
 The normalization of the undamped identity agrees with the normalization in
 [Carneiro et al., Lemma 9, equation (3.1)](https://arxiv.org/html/2404.08380v2#S3).

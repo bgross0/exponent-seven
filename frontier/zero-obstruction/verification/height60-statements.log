@@ -1,0 +1,20 @@
+@Exp7.Frontier.exp7_forces_height60_zero : ∀ {q : ℕ} [inst : Fact (Nat.Prime q)],
+  Exp7.IsExp7 q →
+    39 * 10 ^ 29 ≤ q →
+      q ≤ 10 ^ 162 →
+        ∃ ρ, 0 < ρ.re ∧ ρ.re < 1 ∧ DirichletCharacter.LFunction (Exp7.chi q) ρ = 0 ∧ 51 / 100 < ρ.re ∧ |ρ.im| ≤ 60
+Exp7.Frontier.fundamental_exp7_forces_height60_zero : ∀ (a b : ℤ),
+  (QuadraticAlgebra.discr a b).IsFundamentalDiscr →
+    ∀ [inst : IsDomain (QuadraticAlgebra ℤ a b)],
+      39 * 10 ^ 29 ≤ -QuadraticAlgebra.discr a b →
+        -QuadraticAlgebra.discr a b ≤ 10 ^ 162 →
+          Monoid.exponent (ClassGroup (QuadraticAlgebra ℤ a b)) = 7 →
+            ∃ q,
+              ∃ (hq : Nat.Prime q),
+                QuadraticAlgebra.discr a b = -↑q ∧
+                  q % 4 = 3 ∧
+                    ∃ ρ,
+                      0 < ρ.re ∧
+                        ρ.re < 1 ∧ DirichletCharacter.LFunction (Exp7.chi q) ρ = 0 ∧ 51 / 100 < ρ.re ∧ |ρ.im| ≤ 60
+'Exp7.Frontier.exp7_forces_height60_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exp7.Frontier.fundamental_exp7_forces_height60_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

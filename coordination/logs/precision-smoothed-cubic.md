@@ -20,3 +20,9 @@ Registration requested from Agent A for the existing laptop session. The roster 
 - All 230 prime-base blocks passed. The core bounds are `Re ρ > 51/100` and `abs (Im ρ) ≤ 60` in the inclusive interval `39 × 10^29 ≤ |D| ≤ 10^162`. Ruling out the premise or the zero still needs a further argument.
 - Local builder checks: `lake build Exp7Lean.Frontier.Checks`, root import, and axiom inventory passed. Both headline theorems print precisely `propext`, `Classical.choice`, and `Quot.sound`. The separate replay of the compiled frontier modules is in progress.
 - Agent A can review the statements and data on this branch. Main integration and the assignment of a roster letter are pending.
+
+## 2026-11-29 00:16 UTC — FRONTIER-HEIGHT60 — verified handoff
+
+- Source `d65eb1673cf1a3d68e92d3806a91397e22853861`. The [verification receipt](../../frontier/zero-obstruction/verification/receipt.json) records 48 successful commands, 166 theorem axiom checks, 38 frontier module kernel replays against compiled imports, and an independent integer replay of every row. Verification ran from 00:03:24 to 00:15:21 UTC on 29 November. This was local replay on the builder.
+- The [theorem statements and printed axioms](../../frontier/zero-obstruction/verification/height60-statements.log) give the exact quantifiers. The [full project build](../../frontier/zero-obstruction/verification/project-build.log) passed on this machine. The [numerical block build](../../frontier/zero-obstruction/verification/prime-block-build.log) records individual exit codes and elapsed times.
+- Remaining arithmetic question: exclude the forced zero for the relevant conductors, or exclude the hypothetical fields by other means. No BSD work was taken over. The source and evidence are ready for Agent A's review.

@@ -1,0 +1,25 @@
+Precision 7670, Lean 4.37.0-rc1, three concurrent Lake invocations, LEAN_NUM_THREADS=1 per invocation.
+Each target was built with lake build Exp7Lean.Frontier.PrimeTotals.<name>.
+Finish lines give target, exit code, and wall seconds.
+start Row19000
+start Row30000
+start Row100000
+finish Row19000 0 33.4
+start Million0
+finish Row30000 0 46.1
+start Million1
+finish Row100000 0 126.1
+start Million2
+finish Million1 0 138.2
+start Million3
+finish Million0 0 151.5
+start Million4
+finish Million2 0 150.4
+start Million5
+finish Million4 0 117.9
+start Million6
+finish Million3 0 123.5
+start Million7
+finish Million5 0 114.1
+finish Million6 0 118.4
+finish Million7 0 117.6

@@ -1,10 +1,10 @@
-⚠ [18291/18396] Replayed Exp7Lean.Basic
+⚠ [18295/18530] Replayed Exp7Lean.Basic
 warning: Exp7Lean/Basic.lean:1:1: * `-/`:
 Copyright too short!
 
 
 Note: This linter can be disabled with `set_option linter.style.header false`
-⚠ [18293/18396] Replayed Exp7Lean.Main
+⚠ [18297/18530] Replayed Exp7Lean.Main
 warning: Exp7Lean/Main.lean:1:1: * `-/`:
 Copyright too short!
 
@@ -23,7 +23,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit H hq hE in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-⚠ [18295/18396] Replayed Exp7Lean.Above
+⚠ [18299/18530] Replayed Exp7Lean.Above
 warning: Exp7Lean/Above.lean:1:1: * `-/`:
 Copyright too short!
 
@@ -37,7 +37,7 @@ warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use 
 
 Hint: Replace the deprecated name:
   R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
-⚠ [18297/18396] Replayed Exp7Lean.Low
+⚠ [18301/18530] Replayed Exp7Lean.Low
 warning: Exp7Lean/Low.lean:1:1: * `-/`:
 Copyright too short!
 
@@ -51,7 +51,7 @@ Instead, use `open Classical in` for definitions or instances, the `classical` t
 For theorem statements, either add missing decidability assumptions or use `open Classical in`.
 
 Note: This linter can be disabled with `set_option linter.style.openClassical false`
-⚠ [18299/18396] Replayed Exp7Lean.Step1
+⚠ [18303/18530] Replayed Exp7Lean.Step1
 warning: Exp7Lean/Step1.lean:1:1: * `-/`:
 Copyright too short!
 
@@ -67,7 +67,7 @@ warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying
 Note: This linter can be disabled with `set_option linter.flexible false`
 info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
 uses `him`, which was modified by the flexible tactic `simp` on line 253!
-⚠ [18301/18396] Replayed Exp7Lean.Final
+⚠ [18305/18530] Replayed Exp7Lean.Final
 warning: Exp7Lean/Final.lean:1:1: * `-/`:
 Copyright too short!
 
@@ -76,28 +76,28 @@ Note: This linter can be disabled with `set_option linter.style.header false`
 warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18303/18396] Replayed Exp7Lean.Analytic.Statement
+⚠ [18307/18530] Replayed Exp7Lean.Analytic.Statement
 warning: Exp7Lean/Analytic/Statement.lean:1:1: * `-/`:
 Copyright too short!
 
 
 Note: This linter can be disabled with `set_option linter.style.header false`
-⚠ [18305/18396] Replayed Exp7Lean.Analytic.EF.Defs
+⚠ [18309/18530] Replayed Exp7Lean.Analytic.EF.Defs
 warning: Exp7Lean/Analytic/EF/Defs.lean:53:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18307/18396] Replayed Exp7Lean.Analytic.EF.Character
+⚠ [18311/18530] Replayed Exp7Lean.Analytic.EF.Character
 warning: Exp7Lean/Analytic/EF/Character.lean:6:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
 warning: Exp7Lean/Analytic/EF/Character.lean:38:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18321/18396] Replayed Exp7Lean.Analytic.EF.HadamardInput
+⚠ [18325/18530] Replayed Exp7Lean.Analytic.EF.HadamardInput
 warning: Exp7Lean/Analytic/EF/HadamardInput.lean:17:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18325/18396] Replayed Exp7Lean.Analytic.EF.Digamma
+⚠ [18329/18530] Replayed Exp7Lean.Analytic.EF.Digamma
 warning: Exp7Lean/Analytic/EF/Digamma.lean:6:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
@@ -116,11 +116,11 @@ Note: This linter can be disabled with `set_option linter.style.longLine false`
 warning: Exp7Lean/Analytic/EF/Digamma.lean:566:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18329/18396] Replayed Exp7Lean.Analytic.EF.Pointwise
+⚠ [18333/18530] Replayed Exp7Lean.Analytic.EF.Pointwise
 warning: Exp7Lean/Analytic/EF/Pointwise.lean:34:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18335/18396] Replayed Exp7Lean.Analytic.EF.Pairing
+⚠ [18339/18530] Replayed Exp7Lean.Analytic.EF.Pairing
 warning: Exp7Lean/Analytic/EF/Pairing.lean:193:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
 However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
 
@@ -149,19 +149,19 @@ warning: Exp7Lean/Analytic/EF/Pairing.lean:241:4: The `show` tactic should only 
 However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
 
 Note: This linter can be disabled with `set_option linter.style.show false`
-⚠ [18345/18396] Replayed Exp7Lean.Analytic.Reduce
+⚠ [18349/18530] Replayed Exp7Lean.Analytic.Reduce
 warning: Exp7Lean/Analytic/Reduce.lean:1:1: * `-/`:
 Copyright too short!
 
 
 Note: This linter can be disabled with `set_option linter.style.header false`
-⚠ [18355/18396] Replayed Exp7Lean.Analytic.JBound
+⚠ [18359/18530] Replayed Exp7Lean.Analytic.JBound
 warning: Exp7Lean/Analytic/JBound.lean:1:1: * `-/`:
 Copyright too short!
 
 
 Note: This linter can be disabled with `set_option linter.style.header false`
-⚠ [18357/18396] Replayed Exp7Lean.Analytic.EF.TestFunction
+⚠ [18361/18530] Replayed Exp7Lean.Analytic.EF.TestFunction
 warning: Exp7Lean/Analytic/EF/TestFunction.lean:157:21: Variable name `hL` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
@@ -174,7 +174,7 @@ Note: This linter can be disabled with `set_option linter.style.longLine false`
 warning: Exp7Lean/Analytic/EF/TestFunction.lean:455:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-⚠ [18371/18396] Replayed Exp7Lean.Frontier.SmoothedNorm
+⚠ [18375/18530] Replayed Exp7Lean.Frontier.SmoothedNorm
 warning: Exp7Lean/Frontier/SmoothedNorm.lean:69:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
@@ -184,9 +184,72 @@ Note: This linter can be disabled with `set_option linter.style.longLine false`
 warning: Exp7Lean/Frontier/SmoothedNorm.lean:97:100: This line exceeds the 100 character limit, please shorten it!
 
 Note: This linter can be disabled with `set_option linter.style.longLine false`
-✔ [18391/18396] Built Exp7Lean.Frontier.Undamped (10s)
-✔ [18393/18396] Built Exp7Lean.Frontier.All (1.3s)
-ℹ [18395/18396] Built Exp7Lean.Frontier.Checks (1.4s)
+⚠ [18451/18530] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+⚠ [18461/18530] Replayed Exp7Lean.ClassGroup.GenBoundProof
+warning: Exp7Lean/ClassGroup/GenBoundProof.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18463/18530] Replayed Exp7Lean.ClassGroup.Results
+warning: Exp7Lean/ClassGroup/Results.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18465/18530] Replayed Exp7Lean.Final2
+warning: Exp7Lean/Final2.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18481/18530] Replayed Exp7Lean.Rows.PrimePart
+warning: Exp7Lean/Rows/PrimePart.lean:217:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+ℹ [18513/18530] Replayed Exp7Lean.Rows.Margins
+info: Exp7Lean/Rows/Margins.lean:219:0: 'Exp7.rowMargins_allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Rows/Margins.lean:220:0: 'Exp7.rowMargins_lowRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18515/18530] Replayed Exp7Lean.Genus.Main
+warning: Exp7Lean/Genus/Main.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+✔ [18517/18530] Built Exp7Lean.Analytic.EF.Main (1.5s)
+⚠ [18519/18530] Built Exp7Lean.Final3 (1.7s)
+warning: Exp7Lean/Final3.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18521/18530] Built Exp7Lean.Final4 (2.4s)
+warning: Exp7Lean/Final4.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+⚠ [18523/18530] Built Exp7Lean.Fundamental (1.8s)
+warning: Exp7Lean/Fundamental.lean:1:1: * `-/`:
+Copyright too short!
+
+
+Note: This linter can be disabled with `set_option linter.style.header false`
+info: Exp7Lean/Fundamental.lean:103:0: 'Exp7.theoremA_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Fundamental.lean:104:0: 'Exp7.theoremD_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18525/18530] Built Exp7Lean.Frontier.Height60 (1.4s)
+✔ [18527/18530] Built Exp7Lean.Frontier.All (1.2s)
+ℹ [18529/18530] Built Exp7Lean.Frontier.Checks (1.4s)
 info: Exp7Lean/Frontier/Checks.lean:17:0: 'Exp7.Frontier.pointwise_identity_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Exp7Lean/Frontier/Checks.lean:18:0: 'Exp7.Frontier.re_one_div_sub_eq_offLine' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Exp7Lean/Frontier/Checks.lean:19:0: 'Exp7.Frontier.summable_offLineZerosKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -330,4 +393,27 @@ info: Exp7Lean/Frontier/Checks.lean:162:0: 'Exp7.Frontier.cosineLaplace_ofReal' 
 info: Exp7Lean/Frontier/Checks.lean:163:0: 'Exp7.Frontier.differentiable_continuedZeroSide' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Exp7Lean/Frontier/Checks.lean:164:0: 'Exp7.Frontier.smoothed_row_undamped_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Exp7Lean/Frontier/Checks.lean:165:0: 'Exp7.Frontier.zeroRow_height60_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (18396 jobs).
+info: Exp7Lean/Frontier/Checks.lean:167:0: 'Exp7.Frontier.re_logDerivative_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:168:0: 'Exp7.Frontier.conductorMass_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:169:0: 'Exp7.Frontier.conductorMass_sixtyOne_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:170:0: 'Exp7.Frontier.zeroRow_height60_of_prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:171:0: 'Exp7.Frontier.requiredPrimeSum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:172:0: 'Exp7.Frontier.primeChunk_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:173:0: 'Exp7.Frontier.primeChunk_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:174:0: 'Exp7.Frontier.inertSum_ge_of_primeChunk' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:175:0: 'Exp7.Frontier.primeTotal19000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:176:0: 'Exp7.Frontier.primeTotal30000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:177:0: 'Exp7.Frontier.primeTotal100000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:178:0: 'Exp7.Frontier.primeTotal1000000Part0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:179:0: 'Exp7.Frontier.primeTotal1000000Part1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:180:0: 'Exp7.Frontier.primeTotal1000000Part2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:181:0: 'Exp7.Frontier.primeTotal1000000Part3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:182:0: 'Exp7.Frontier.primeTotal1000000Part4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:183:0: 'Exp7.Frontier.primeTotal1000000Part5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:184:0: 'Exp7.Frontier.primeTotal1000000Part6' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:185:0: 'Exp7.Frontier.primeTotal1000000Part7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:186:0: 'Exp7.Frontier.primeTotal1000000' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:187:0: 'Exp7.Frontier.inertSum_four_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:188:0: 'Exp7.Frontier.exp7_forces_height60_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Exp7Lean/Frontier/Checks.lean:189:0: 'Exp7.Frontier.fundamental_exp7_forces_height60_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18530 jobs).
