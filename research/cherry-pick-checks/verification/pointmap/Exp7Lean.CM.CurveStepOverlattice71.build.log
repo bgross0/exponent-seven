@@ -1,0 +1,58 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.CurveStepOverlattice71"]
+✔ [18301/18368] Fetched TauCeti.Topology.Algebra.InfiniteSum.Basic
+✔ [18303/18368] Fetched TauCeti.Analysis.SpecialFunctions.Elliptic.Weierstrass.Overlattice
+⚠ [18309/18368] Replayed Exp7Lean.Main
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18311/18368] Replayed Exp7Lean.Above
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18313/18368] Replayed Exp7Lean.Low
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18315/18368] Replayed Exp7Lean.Step1
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18317/18368] Replayed Exp7Lean.Final
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18319/18368] Replayed Exp7Lean.ClassGroup.Defs
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+✔ [18367/18368] Built Exp7Lean.CM.CurveStepOverlattice71 (1.8s)
+Build completed successfully (18368 jobs).

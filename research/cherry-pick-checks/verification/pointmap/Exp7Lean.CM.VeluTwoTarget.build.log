@@ -1,0 +1,441 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.VeluTwoTarget"]
+✔ [6676/6854] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Eval
+✔ [6678/6854] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Denominator
+✔ [6740/6854] Fetched TauCeti.LinearAlgebra.End.Restrict
+✔ [6742/6854] Fetched TauCeti.LinearAlgebra.Submodule.Quotient
+✔ [6816/6864] Fetched TauCeti.RingTheory.Regular.Pair
+✔ [6822/6864] Fetched TauCeti.FieldTheory.SeparableDegree
+✔ [6823/6864] Fetched TauCeti.RingTheory.AlgebraicIndependent.TranscendenceBasis
+✔ [6825/6864] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Basic
+✔ [6827/6864] Fetched TauCeti.FieldTheory.IntermediateField.ScalarTower
+✔ [6829/6864] Fetched TauCeti.RingTheory.Algebraic.LinearIndependent
+✔ [6833/6884] Fetched TauCeti.RingTheory.Ideal.Operations
+✔ [6835/6884] Fetched TauCeti.RingTheory.Ideal.Extended
+✔ [6838/6884] Fetched TauCeti.FieldTheory.IntermediateField.FieldRange
+✔ [6840/6884] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Defs
+✔ [6842/6884] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.BaseChange
+✔ [6844/6884] Fetched TauCeti.RingTheory.Ideal.Quotient.Coprime
+✔ [6848/6884] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Derivative
+✔ [6852/6884] Fetched TauCeti.Algebra.Group.Subgroup.ZPowers
+✔ [6856/6920] Fetched TauCeti.Algebra.Module.Submodule.MultiplierRing
+✔ [6858/6920] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Transcendental
+✔ [6860/6920] Fetched TauCeti.FieldTheory.FunctionField.Basic
+✔ [6862/6920] Fetched TauCeti.RingTheory.AdjoinRoot.Basic
+✔ [6864/6920] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRingMap
+✔ [6888/6920] Fetched TauCeti.GroupTheory.GroupAction.Hom
+✔ [6890/6920] Fetched TauCeti.Algebra.Algebra.Hom
+✔ [6892/6978] Fetched TauCeti.RingTheory.IntegralClosure.IsIntegral.Basic
+✔ [6894/6978] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Integrality
+✔ [6896/6978] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Finrank
+✔ [6898/6978] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing
+✔ [6900/6978] Fetched TauCeti.FieldTheory.Galois.FixedField
+✔ [6902/6978] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Basic
+✔ [6908/6978] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Norm
+✔ [6938/7002] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Basic
+✔ [6940/7002] Fetched TauCeti.RingTheory.Valuation.RootMonic
+✔ [6942/7002] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.ValuationIntegrality
+✔ [6943/7002] Fetched TauCeti.Algebra.GroupWithZero.Range
+✔ [6945/7002] Fetched TauCeti.RingTheory.Valuation.ValueGroupTransport
+✔ [6948/7002] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.Basis
+✔ [6958/7002] Fetched TauCeti.Algebra.Polynomial.CommonXPower
+✔ [6959/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Basic
+✔ [6961/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.FixedField
+✔ [6963/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.FunctionField
+✔ [6965/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Degree
+✔ [6967/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.TautologicalPoint
+✔ [6969/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Basic
+✔ [6973/7022] Fetched TauCeti.RingTheory.Valuation.Surjective
+✔ [6979/7022] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MapsInfinity
+✔ [6984/7028] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Separability
+✔ [6986/7028] Fetched TauCeti.RingTheory.Valuation.ValuationSubring
+✔ [6988/7028] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.ScalarExtension
+✔ [6990/7028] Fetched TauCeti.GroupTheory.SpecificGroups.Cyclic.Basic
+✔ [6992/7028] Fetched TauCeti.Algebra.Order.GroupWithZero.WithZeroInt
+✔ [6993/7028] Fetched TauCeti.RingTheory.Valuation.UnitGroup
+✔ [6995/7028] Fetched TauCeti.RingTheory.Subsemiring.SpanSingleton
+✔ [6996/7088] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Kernel
+✔ [6998/7088] Fetched TauCeti.RingTheory.Valuation.LinearIndependent
+✔ [7000/7088] Fetched TauCeti.RingTheory.Valuation.IsTrivialOn
+✔ [7002/7088] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Map.Basic
+✔ [7004/7088] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Basic
+✔ [7007/7088] Fetched TauCeti.RingTheory.Valuation.Discrete.Order
+✔ [7010/7088] Fetched TauCeti.RingTheory.Valuation.ValuationRing.Basic
+✔ [7012/7088] Fetched TauCeti.RingTheory.Valuation.Center
+✔ [7065/7240] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.Unique
+✔ [7067/7240] Fetched TauCeti.RingTheory.Valuation.Discrete.UnitPart
+✔ [7069/7240] Fetched TauCeti.RingTheory.Valuation.Discrete.IsDiscreteValuationRing
+✔ [7071/7240] Fetched TauCeti.FieldTheory.FunctionField.Place.Basic
+✔ [7216/7258] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.BaseChange
+✔ [7220/7258] Fetched TauCeti.RingTheory.Valuation.Discrete.Normalize
+✔ [7222/7258] Fetched TauCeti.RingTheory.Localization.AsSubring
+✔ [7224/7258] Fetched TauCeti.RingTheory.DedekindDomain.AdicValuation.Basic
+✔ [7226/7258] Fetched TauCeti.RingTheory.Valuation.Sum
+✔ [7228/7258] Fetched TauCeti.RingTheory.Valuation.Polynomial.Weighted
+✔ [7230/7258] Fetched TauCeti.RingTheory.IntegralClosure.Quotient
+✔ [7232/7258] Fetched TauCeti.Algebra.CharP.LocalRing
+✔ [7234/7284] Fetched TauCeti.FieldTheory.FunctionField.Place.Adic
+✔ [7236/7284] Fetched TauCeti.RingTheory.Polynomial.Gauss.Valuation.Basic
+✔ [7238/7284] Fetched TauCeti.RingTheory.Valuation.ValuativeRel.Basic
+✔ [7240/7284] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.GenericPoint
+✔ [7250/7284] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Cusp
+✔ [7252/7284] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.Basic
+✔ [7254/7284] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.NormEDS
+✔ [7258/7302] Fetched TauCeti.RingTheory.Valuation.Polynomial.Basic
+✔ [7260/7302] Fetched TauCeti.RingTheory.Valuation.Polynomial.LocalSubring
+✔ [7262/7302] Fetched TauCeti.RingTheory.Valuation.ValuativeRel.Comap
+✔ [7264/7302] Fetched TauCeti.RingTheory.Valuation.Integral.OfValuationLeOne
+✔ [7266/7302] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Invariant
+✔ [7272/7302] Fetched TauCeti.RingTheory.Noetherian.ULift
+✔ [7274/7302] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.ComplAux
+✔ [7276/7302] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.Complement
+✔ [7280/7336] Fetched TauCeti.FieldTheory.FunctionField.Place.OfValuationSubring
+✔ [7282/7336] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.InfinityPlace.Basic
+✔ [7284/7336] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Universal
+✔ [7286/7336] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.Universal
+✔ [7288/7336] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.Invariant.NormEDS
+✔ [7290/7336] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.Six
+✔ [7300/7336] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Eval
+✔ [7304/7336] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.IsAlgClosed
+✔ [7310/7420] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Factorisation
+✔ [7312/7420] Fetched TauCeti.NumberTheory.EllipticDivisibilitySequence.ReducedInvariant
+✔ [7314/7420] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Basic
+✔ [7316/7420] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Discriminant
+✔ [7318/7420] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Integral
+✔ [7320/7420] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GeneratedByY
+✔ [7370/7432] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Omega
+✔ [7372/7432] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Universal
+✔ [7374/7432] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separable
+✔ [7384/7432] Fetched TauCeti.LinearAlgebra.TensorProduct.Basic
+✔ [7386/7432] Fetched TauCeti.Algebra.Colimit.DirectLimit
+✔ [7388/7432] Fetched TauCeti.RingTheory.IntegralClosure.FilteredColimits
+✔ [7392/7462] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Separating
+✔ [7402/7462] Fetched TauCeti.RingTheory.TensorProduct.Maps
+✔ [7404/7462] Fetched TauCeti.RingTheory.TensorProduct.DirectLimit
+✔ [7406/7462] Fetched TauCeti.RingTheory.FiniteType.PointSeparation
+✔ [7408/7462] Fetched TauCeti.LinearAlgebra.TensorProduct.Basis
+✔ [7410/7462] Fetched TauCeti.RingTheory.Localization.TensorProduct
+✔ [7434/7508] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.ZSMul
+✔ [7436/7508] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Coprimality
+✔ [7438/7508] Fetched TauCeti.RingTheory.TensorProduct.IsIntegral
+✔ [7440/7508] Fetched TauCeti.RingTheory.TensorProduct.MvPolynomial
+✔ [7442/7508] Fetched TauCeti.LinearAlgebra.TensorProduct.Separation
+✔ [7474/7508] Fetched TauCeti.RingTheory.Ideal.MinimalPrime.Basic
+✔ [7476/7508] Fetched TauCeti.RingTheory.TensorProduct.IsDomain
+✔ [7478/7530] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Basic
+✔ [7480/7530] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.MapsInfinity
+✔ [7482/7530] Fetched TauCeti.RingTheory.AlgebraicIndependent.BaseChange
+✔ [7484/7530] Fetched TauCeti.RingTheory.FiniteType.Tensor.Product
+✔ [7494/7530] Fetched TauCeti.LinearAlgebra.LinearIndependent.Algebra
+✔ [7496/7530] Fetched TauCeti.RingTheory.AlgebraTower
+✔ [7498/7530] Fetched TauCeti.Algebra.Algebra.Subalgebra.Adjoin
+✔ [7500/7530] Fetched TauCeti.FieldTheory.PurelyInseparable.TensorProduct
+✔ [7502/7544] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Kernel
+✔ [7506/7544] Fetched TauCeti.FieldTheory.IntermediateField.LinearDisjoint
+✔ [7508/7544] Fetched TauCeti.RingTheory.Localization.Away.Basic
+✔ [7510/7544] Fetched TauCeti.FieldTheory.Separable.FixedField
+✔ [7512/7544] Fetched TauCeti.RingTheory.Algebraic.Basic
+✔ [7514/7544] Fetched TauCeti.FieldTheory.RatFunc.Automorphism
+✔ [7516/7544] Fetched TauCeti.FieldTheory.Separable.SimpleRoot
+✔ [7518/7584] Fetched TauCeti.RingTheory.Smooth.GeometricallyReduced
+✔ [7520/7584] Fetched TauCeti.RingTheory.TensorProduct.Reduced
+✔ [7522/7584] Fetched TauCeti.FieldTheory.Minpoly.IsIntegrallyClosedIn
+✔ [7524/7584] Fetched TauCeti.RingTheory.IntegralClosure.IntegrallyClosed
+✔ [7526/7584] Fetched TauCeti.RingTheory.Localization.FractionRing
+✔ [7528/7584] Fetched TauCeti.FieldTheory.RatFunc.Transcendental
+✔ [7530/7584] Fetched TauCeti.FieldTheory.FunctionField.Automorphism.FixedField
+✔ [7532/7584] Fetched TauCeti.RingTheory.Kaehler.BaseChange
+✔ [7554/7598] Fetched TauCeti.FieldTheory.Separable.GeometricallyReduced
+✔ [7556/7598] Fetched TauCeti.FieldTheory.AlgebraicClosure
+✔ [7558/7598] Fetched TauCeti.LinearAlgebra.Pi.Detection
+✔ [7560/7598] Fetched TauCeti.RingTheory.Localization.Annihilator
+✔ [7562/7598] Fetched TauCeti.RingTheory.Ideal.Maps
+✔ [7566/7598] Fetched TauCeti.LinearAlgebra.Dimension.FinrankOne
+✔ [7568/7598] Fetched TauCeti.RingTheory.Derivation.IntermediateField
+✔ [7570/7612] Fetched TauCeti.FieldTheory.Separable.Regular
+✔ [7572/7612] Fetched TauCeti.FieldTheory.Separable.TranscendenceDegreeOne
+✔ [7574/7612] Fetched TauCeti.FieldTheory.FunctionField.SeparablyGenerated
+✔ [7575/7612] Fetched TauCeti.RingTheory.Length
+✔ [7577/7612] Fetched TauCeti.RingTheory.Support.Basic
+✔ [7579/7612] Fetched TauCeti.RingTheory.Kaehler.Separable
+✔ [7581/7612] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.XYIdealMaximal
+✔ [7586/7636] Fetched TauCeti.RingTheory.Localization.Ideal
+✔ [7588/7636] Fetched TauCeti.RingTheory.Polynomial.Ideal
+✔ [7590/7636] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Place
+✔ [7592/7636] Fetched TauCeti.FieldTheory.FunctionField.AffineModel.Place
+✔ [7594/7636] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Basic
+✔ [7600/7636] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Mobius
+✔ [7602/7636] Fetched TauCeti.FieldTheory.FunctionField.ConstantField
+✔ [7604/7660] Fetched TauCeti.RingTheory.MvPolynomial.Ideal
+✔ [7606/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Basic
+✔ [7608/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.LinearSystem.Basic
+✔ [7610/7660] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Inv
+✔ [7612/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.PicZeroQuotient
+✔ [7614/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Order
+✔ [7616/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.FiniteSum
+✔ [7618/7660] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.FixedDegree.Basic
+✔ [7632/7686] Fetched TauCeti.RingTheory.Kaehler.FormallyEtale
+✔ [7634/7686] Fetched TauCeti.FieldTheory.RatFunc.Kaehler
+✔ [7636/7686] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Degree.Order
+✔ [7638/7686] Fetched TauCeti.FieldTheory.FunctionField.Place.Degree
+✔ [7640/7686] Fetched TauCeti.RingTheory.Valuation.AbsoluteValue
+✔ [7642/7686] Fetched TauCeti.RingTheory.Valuation.Approximation
+✔ [7643/7686] Fetched TauCeti.FieldTheory.FunctionField.Place.Map
+✔ [7645/7686] Fetched TauCeti.LinearAlgebra.Dimension.Tower
+✔ [7646/7736] Fetched TauCeti.FieldTheory.FunctionField.Differential.Kaehler
+✔ [7648/7736] Fetched TauCeti.FieldTheory.FunctionField.Divisor.Basic
+✔ [7651/7736] Fetched TauCeti.FieldTheory.FunctionField.Place.Approximation
+✔ [7653/7736] Fetched TauCeti.FieldTheory.FunctionField.Place.Equiv
+✔ [7656/7736] Fetched TauCeti.Data.Nat.MulSucc
+✔ [7658/7736] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.CoordinateRingIntegral
+✔ [7702/7758] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.InvariantDifferential
+✔ [7704/7758] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Lift
+✔ [7705/7758] Fetched TauCeti.FieldTheory.FunctionField.Place.Existence
+✔ [7707/7758] Fetched TauCeti.FieldTheory.FunctionField.Place.Zeros
+✔ [7709/7758] Fetched TauCeti.FieldTheory.FunctionField.Place.Filtration
+✔ [7715/7758] Fetched TauCeti.RingTheory.PowerSeries.SelfConvolution
+✔ [7717/7758] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.WExpansion
+✔ [7730/7834] Fetched TauCeti.FieldTheory.FunctionField.Divisor.Principal
+✔ [7732/7834] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.Basic
+✔ [7736/7834] Fetched TauCeti.RingTheory.MvPowerSeries.Inverse
+✔ [7738/7834] Fetched TauCeti.RingTheory.MvPowerSeries.NonZeroDivisors
+✔ [7750/7834] Fetched TauCeti.Algebra.MvPolynomial.Eval
+✔ [7801/7874] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.Principal
+✔ [7803/7874] Fetched TauCeti.FieldTheory.FunctionField.Divisor.ProductFormula
+✔ [7805/7874] Fetched TauCeti.RingTheory.MvPowerSeries.Equiv
+✔ [7807/7874] Fetched TauCeti.Algebra.MvPolynomial.PDeriv
+✔ [7816/7874] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Inverse
+✔ [7828/7874] Fetched TauCeti.RingTheory.Ideal.Quotient.Defs
+✔ [7830/7874] Fetched TauCeti.Topology.Discrete
+✔ [7840/7894] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.Genus
+✔ [7842/7894] Fetched TauCeti.RingTheory.MvPolynomial.LinearSubst
+✔ [7844/7894] Fetched TauCeti.RingTheory.MvPowerSeries.Derivative
+✔ [7847/7894] Fetched TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology.Basic
+✔ [7850/7894] Fetched TauCeti.Topology.Algebra.InfiniteSum.NeumannSeries
+✔ [7852/7894] Fetched TauCeti.Topology.Algebra.Nonarchimedean.LinearTopology
+✔ [7854/7894] Fetched TauCeti.Topology.Algebra.TopologicallyNilpotent.Basic
+✔ [7858/7918] Fetched TauCeti.FieldTheory.FunctionField.HolomorphyRing.Basic
+✔ [7860/7918] Fetched TauCeti.FieldTheory.FunctionField.AffineModel.Prime
+✔ [7862/7918] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Chord
+✔ [7864/7918] Fetched TauCeti.RingTheory.MvPowerSeries.Evaluation
+✔ [7866/7918] Fetched TauCeti.Topology.Algebra.Nonarchimedean.GeometricSeries
+✔ [7868/7918] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.ThirdPoint
+✔ [7888/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.PointPlace
+✔ [7890/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Series
+✔ [7892/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Unit
+✔ [7894/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Eval
+✔ [7896/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.PairSubst
+✔ [7898/8130] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Basic
+✔ [8110/8498] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Inverse
+✔ [8112/8498] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Add.Assoc
+✔ [8474/8620] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.PairEval
+✔ [8584/8620] Fetched TauCeti.Algebra.Polynomial.Eval.Sign
+✔ [8588/8620] Fetched TauCeti.Data.Nat.Factorial.NatCast
+✔ [8590/8620] Fetched TauCeti.Algebra.Ring.Units
+✔ [8592/8620] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.Chord
+✔ [8594/8652] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.AdicPoint
+✔ [8596/8652] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Add
+✔ [8598/8652] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Hom
+✔ [8600/8652] Fetched TauCeti.Algebra.Polynomial.Derivative
+✔ [8602/8652] Fetched TauCeti.RingTheory.Jacobson.Basic
+✔ [8604/8652] Fetched TauCeti.Algebra.Algebra.Tower
+✔ [8606/8652] Fetched TauCeti.RingTheory.Valuation.NontrivialComap
+✔ [8620/8664] Fetched TauCeti.RingTheory.Jacobson.Polynomial
+✔ [8622/8664] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Basic
+✔ [8624/8664] Fetched TauCeti.RingTheory.Localization.Integral
+✔ [8626/8664] Fetched TauCeti.Algebra.Module.LocalizedModule.Lift
+✔ [8628/8664] Fetched TauCeti.LinearAlgebra.Dimension.Localization
+✔ [8630/8664] Fetched TauCeti.LinearAlgebra.Matrix.Diagonal.Length
+✔ [8634/8674] Fetched TauCeti.RingTheory.Henselian.Basic
+✔ [8636/8674] Fetched TauCeti.RingTheory.DedekindDomain.AdicValuation.Completion
+✔ [8637/8674] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Degree
+✔ [8639/8674] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Fibre
+✔ [8641/8674] Fetched TauCeti.RingTheory.Length.Endomorphism
+✔ [8642/8674] Fetched TauCeti.LinearAlgebra.LinearIndependent.Extend
+✔ [8644/8674] Fetched TauCeti.LinearAlgebra.LinearMap.Comp
+✔ [8651/8688] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.AdicCompletion
+✔ [8653/8688] Fetched TauCeti.FieldTheory.FunctionField.AffineModel.Extension
+✔ [8656/8688] Fetched TauCeti.LinearAlgebra.Dual.Lemmas
+✔ [8658/8688] Fetched TauCeti.FieldTheory.Normal.FixedField
+✔ [8660/8688] Fetched TauCeti.LinearAlgebra.Dual.Submodule
+✔ [8662/8688] Fetched TauCeti.RingTheory.Ideal.GoingUp
+✔ [8664/8688] Fetched TauCeti.RingTheory.Localization.Away.FractionRing
+✔ [8666/8708] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.FormalGroup.Point.Range
+✔ [8668/8708] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.PolePoints
+✔ [8670/8708] Fetched TauCeti.RingTheory.IntegralClosure.NormalizationFinite
+✔ [8672/8708] Fetched TauCeti.RingTheory.DedekindDomain.IntegralClosure
+✔ [8674/8708] Fetched TauCeti.RingTheory.IntegralClosure.LinearSeparation
+✔ [8676/8708] Fetched TauCeti.RingTheory.IntegralClosure.Map
+✔ [8678/8708] Fetched TauCeti.RingTheory.IntegralClosure.Transfer
+✔ [8680/8708] Fetched TauCeti.GroupTheory.MonoidLocalization.Basic
+✔ [8688/8724] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.DegreeOneReduction
+✔ [8690/8724] Fetched TauCeti.RingTheory.Localization.Defs
+✔ [8692/8724] Fetched TauCeti.RingTheory.Localization.LocalizationLocalization
+✔ [8694/8724] Fetched TauCeti.RingTheory.MvPolynomial.IntegrallyClosed
+✔ [8696/8724] Fetched TauCeti.LinearAlgebra.Basis.Basic
+✔ [8698/8724] Fetched TauCeti.LinearAlgebra.LinearIndependent.Fin
+✔ [8708/8752] Fetched TauCeti.RingTheory.Japanese
+✔ [8710/8752] Fetched TauCeti.LinearAlgebra.Basis.Submodule
+✔ [8712/8752] Fetched TauCeti.LinearAlgebra.Dimension.BaseChange
+✔ [8714/8752] Fetched TauCeti.Data.Finsupp.DivMod
+✔ [8716/8752] Fetched TauCeti.RingTheory.RingHom.Basis
+✔ [8718/8752] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.EqTop
+✔ [8720/8752] Fetched TauCeti.FieldTheory.IntermediateField.Adjoin.Roots
+✔ [8722/8752] Fetched TauCeti.FieldTheory.PurelyInseparable.Embedding
+✔ [8726/8794] Fetched TauCeti.RingTheory.MvPolynomial.Basic
+✔ [8728/8794] Fetched TauCeti.RingTheory.MvPolynomial.Expand
+✔ [8730/8794] Fetched TauCeti.FieldTheory.PurelyInseparable.Exponent
+✔ [8732/8794] Fetched TauCeti.RingTheory.Valuation.RamificationGroup
+✔ [8734/8794] Fetched TauCeti.RingTheory.Valuation.EqMod
+✔ [8738/8794] Fetched TauCeti.LinearAlgebra.Submodule.Independent
+✔ [8740/8794] Fetched TauCeti.RingTheory.GradedAlgebra.Quotient
+✔ [8756/8812] Fetched TauCeti.RingTheory.IntegralClosure.PurelyInseparable
+✔ [8758/8812] Fetched TauCeti.RingTheory.IntegralClosure.MvPolynomial
+✔ [8760/8812] Fetched TauCeti.Algebra.DirectSum.Internal
+✔ [8762/8812] Fetched TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Basic
+✔ [8764/8812] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Aut
+✔ [8766/8812] Fetched TauCeti.Algebra.GroupWithZero.Hom
+✔ [8768/8812] Fetched TauCeti.RingTheory.Kaehler.MapSemilinear
+✔ [8770/8826] Fetched TauCeti.FieldTheory.FunctionField.AffineModel.IntegralClosure
+✔ [8772/8826] Fetched TauCeti.RingTheory.GradedAlgebra.Homogeneous.Quotient
+✔ [8774/8826] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Basic
+✔ [8776/8826] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Neg
+✔ [8777/8826] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.InfinityPlace.PoleOrder
+✔ [8779/8826] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Units
+✔ [8781/8826] Fetched TauCeti.FieldTheory.FunctionField.Repartition.Basic
+✔ [8785/8842] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Fundamental
+✔ [8787/8842] Fetched TauCeti.RingTheory.GradedAlgebra.HomogeneousLocalization.Dehomogenization
+✔ [8790/8842] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Differential
+✔ [8792/8842] Fetched TauCeti.FieldTheory.FunctionField.Differential.Weil
+✔ [8794/8842] Fetched TauCeti.FieldTheory.FunctionField.Repartition.Cokernel
+✔ [8796/8842] Fetched TauCeti.FieldTheory.FunctionField.Repartition.Quotient
+✔ [8800/8852] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Galois
+✔ [8802/8852] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.GenericPoint.Reduction
+✔ [8804/8852] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Projective.CoordinateRing
+✔ [8806/8852] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Projective.VariableChange
+✔ [8808/8852] Fetched TauCeti.FieldTheory.FunctionField.Repartition.IndexOfSpecialty
+✔ [8810/8852] Fetched TauCeti.FieldTheory.FunctionField.Differential.Dimension
+✔ [8811/8852] Fetched TauCeti.RingTheory.UniqueFactorizationDomain.FactorSet
+✔ [8813/8852] Fetched TauCeti.FieldTheory.RatFunc.Basic
+✔ [8815/8890] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Place
+✔ [8817/8890] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Coordinates
+✔ [8819/8890] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.CoordinateRing.VariableChange
+✔ [8822/8890] Fetched TauCeti.RingTheory.DedekindDomain.Ideal.Basic
+✔ [8824/8890] Fetched TauCeti.RingTheory.Polynomial.HeightOneSpectrum
+✔ [8826/8890] Fetched TauCeti.RingTheory.DedekindDomain.Factorization
+✔ [8840/8890] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.Basic
+✔ [8861/8932] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.VariableChange
+✔ [8863/8932] Fetched TauCeti.FieldTheory.FunctionField.Place.RatFunc.Basic
+✔ [8865/8932] Fetched TauCeti.FieldTheory.FunctionField.Place.RatFunc.Order
+✔ [8866/8932] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.FractionalIdealDivisor.Basic
+✔ [8879/8932] Fetched TauCeti.RingTheory.PicardGroup.Submodule
+✔ [8881/8932] Fetched TauCeti.FieldTheory.FunctionField.Place.BoundedDegree
+✔ [8883/8932] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.DegreeZero
+✔ [8887/8938] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.VariableChange
+✔ [8890/8938] Fetched TauCeti.FieldTheory.FunctionField.Divisor.RatFunc
+✔ [8892/8938] Fetched TauCeti.RingTheory.FractionalIdeal.Operations
+✔ [8894/8938] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.ClassNumber
+✔ [8896/8938] Fetched TauCeti.FieldTheory.FunctionField.Place.ConstantField
+✔ [8898/8938] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Singular
+✔ [8900/8954] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Translation.Automorphism
+✔ [8902/8954] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.FixedField
+✔ [8904/8954] Fetched TauCeti.RingTheory.ClassGroup.Basic
+✔ [8906/8954] Fetched TauCeti.FieldTheory.FunctionField.Divisor.ConstantField
+✔ [8908/8954] Fetched TauCeti.FieldTheory.RatFunc.PowerTower
+✔ [8910/8954] Fetched TauCeti.RingTheory.Valuation.Discrete.Frobenius
+✔ [8912/8954] Fetched TauCeti.FieldTheory.Frobenius.Range
+✔ [8914/8954] Fetched TauCeti.Algebra.Polynomial.PowChar
+✔ [8916/8980] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Equation
+✔ [8918/8980] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Dedekind.ClassGroup
+✔ [8920/8980] Fetched TauCeti.FieldTheory.FunctionField.Divisor.AffineModel
+✔ [8922/8980] Fetched TauCeti.Data.Finsupp.MapDomain
+✔ [8924/8980] Fetched TauCeti.FieldTheory.Frobenius.PIndependent
+✔ [8926/8980] Fetched TauCeti.FieldTheory.PurelyInseparable.PowerBasis
+✔ [8928/8980] Fetched TauCeti.RingTheory.Derivation.Basic
+✔ [8943/9004] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.AffineClassNumber
+✔ [8945/9004] Fetched TauCeti.FieldTheory.Frobenius.PBasis
+✔ [8947/9004] Fetched TauCeti.RingTheory.Derivation.Frobenius
+✔ [8953/9004] Fetched TauCeti.RingTheory.Kaehler.DualDerivation
+✔ [8955/9004] Fetched TauCeti.Algebra.Field.Subfield.Basic
+✔ [8957/9004] Fetched TauCeti.RingTheory.Kaehler.Frobenius
+✔ [8959/9004] Fetched TauCeti.AlgebraicGeometry.WeilDivisor.Principal.Congr
+✔ [8961/9004] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.RatFunc
+✔ [8963/9004] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.Uniqueness
+✔ [8965/9004] Fetched TauCeti.RingTheory.Derivation.PBasis
+✔ [8967/9004] Fetched TauCeti.RingTheory.Kaehler.PBasis
+✔ [8969/9004] Fetched TauCeti.FieldTheory.FunctionField.Divisor.Equiv
+✔ [8971/9004] Fetched TauCeti.FieldTheory.FunctionField.RiemannRoch.Equiv
+✔ [8973/9004] Fetched TauCeti.FieldTheory.FunctionField.Differential.CanonicalDivisor
+✔ [8975/9004] Fetched TauCeti.FieldTheory.FunctionField.Consequences.HighDegree
+✔ [8977/9004] Fetched TauCeti.FieldTheory.FunctionField.Frobenius
+✔ [8979/9004] Fetched TauCeti.FieldTheory.FunctionField.Consequences.GenusZero
+✔ [8981/9004] Fetched TauCeti.FieldTheory.FunctionField.Consequences.WeierstrassGaps
+✔ [8983/9004] Fetched TauCeti.FieldTheory.FunctionField.Consequences.PointSeparation
+✔ [8985/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.Basic
+✔ [8987/9004] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.Genus
+✔ [8989/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Equation
+✔ [8991/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.VariableChange
+✔ [8993/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.NormalForm
+✔ [8995/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.Nonsingular
+✔ [8997/9004] Fetched TauCeti.FieldTheory.FunctionField.Elliptic.Weierstrass.Model
+✔ [8999/9004] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IsElliptic
+✔ [9001/9004] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Velu.Isogeny
+⚠ [9003/9004] Built Exp7Lean.CM.VeluTwoTarget (1.0s)
+warning: Exp7Lean/CM/VeluTwoTarget.lean:26:16: `sum_two_of_cover` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#4)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_generic_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:16: `short_generic_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_root_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:16: `short_root_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:56:16: `short_root_equation_map` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:104:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.sum_over_two_kernel`:
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully (9004 jobs).

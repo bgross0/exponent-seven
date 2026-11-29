@@ -1,0 +1,179 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.PeriodIsogenyMap"]
+⚠ [9190/9288] Replayed Exp7Lean.CM.IndexTwoInvariants
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10430/10454] Replayed Exp7Lean.CM.PeriodPointMap
+warning: Exp7Lean/CM/PeriodPointMap.lean:36:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:36:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:95:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:95:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:135:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:135:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10451/10658] Replayed Exp7Lean.CM.VeluTwoTarget
+warning: Exp7Lean/CM/VeluTwoTarget.lean:26:16: `sum_two_of_cover` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#4)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_generic_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:16: `short_generic_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_root_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:16: `short_root_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:56:16: `short_root_equation_map` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:104:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.sum_over_two_kernel`:
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [10453/10658] Replayed Exp7Lean.CM.PeriodTwoIsogeny
+warning: Exp7Lean/CM/PeriodTwoIsogeny.lean:54:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodTwoIsogeny.lean:54:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/PeriodTwoIsogeny.lean:76:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Exp7Lean/CM/PeriodTwoIsogeny.lean:78:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [10655/10658] Replayed Exp7Lean.CM.VeluPointMap
+warning: Exp7Lean/CM/VeluPointMap.lean:71:21: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:71:25: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:36: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:40: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:71:25: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:36: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:40: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [10657/10658] Built Exp7Lean.CM.PeriodIsogenyMap (11s)
+warning: Exp7Lean/CM/PeriodIsogenyMap.lean:76:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Exp7Lean/CM/PeriodIsogenyMap.lean:78:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (10658 jobs).

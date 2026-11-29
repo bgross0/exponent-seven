@@ -1,0 +1,4 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_CurveStepIsogeny71.lean"]
+Exp7.K71CurveStep.exists_algebraic_isogeny : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ), ∃ φ, φ.degree = 2
+'Exp7.K71CurveStep.exists_algebraic_isogeny' depends on axioms: [propext, Classical.choice, Quot.sound]

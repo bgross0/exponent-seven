@@ -1,0 +1,11 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_PeriodIsogenyMap.lean"]
+@Exp7.CM.PeriodCurve.exists_algebraic_isogeny_inducing_of_two_cosets : ∀ {L M : PeriodPair}
+  (g : (Exp7.CM.PeriodCurve.curve L).toAffine.Point →+ (Exp7.CM.PeriodCurve.curve M).toAffine.Point),
+  (∀ (z : ℂ), g (Exp7.CM.PeriodCurve.point L z) = Exp7.CM.PeriodCurve.point M z) →
+    ∀ {u : ℂ},
+      u ∉ L.lattice →
+        (∀ (z : ℂ), z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice) →
+          Nat.card ↥g.ker = 2 → ∃ φ, φ.degree = 2 ∧ φ.toPointHom = g
+'Exp7.CM.PeriodCurve.exists_algebraic_isogeny_inducing_of_two_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

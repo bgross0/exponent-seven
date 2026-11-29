@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.ShortTwoIsogeny"]
+✔ [6627/6628] Built Exp7Lean.CM.ShortTwoIsogeny (1.4s)
+Build completed successfully (6628 jobs).

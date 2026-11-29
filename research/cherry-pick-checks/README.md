@@ -11,18 +11,20 @@ The pure batch is accepted at source commit
 `10b4b1b1119dd49b87e1477c7883927d9d10a459` by
 [run 46221538095](https://github.com/bgross0/exponent-seven/actions/runs/46221538095).
 It checks 26 new bridge theorems and rechecks the 24 existing period-seed
-theorems. The CM batch is accepted at source commit
-`022f6ac23c1089604f7674f28315721a1161ee12` by
-[run 46222455000](https://github.com/bgross0/exponent-seven/actions/runs/46222455000),
-with all 36 named theorem checks passing. Accounting for five declarations
-shared by the two isolated projects, the combined result is **57 distinct new
-theorem exports plus 24 existing seed theorems**, or **81 unique audited
-declarations**.
+theorems. The complete CM point-map batch is accepted at source commit
+`07b2e004244cb417ddc3b9cf545f3cec5a713b9e` by
+[run 46226980251](https://github.com/bgross0/exponent-seven/actions/runs/46226980251),
+with all 53 named theorem checks across 12 modules passing. Accounting for
+five declarations shared by the two isolated projects, the combined result
+is **74 distinct new theorem exports plus 24 existing seed theorems**, or
+**98 unique audited declarations**. This continuation adds 17 theorem exports
+to the earlier accepted CM existence result and closes its point-map comparison.
 
-The [verification bundle](verification/) contains both accepted receipts, full
-module build and signature/axiom logs, artifact digests, and published-source
-hash bindings. Both sets of recorded proof-source hashes match the published
-files. The later CM commits leave the accepted pure sources unchanged.
+The [verification bundle](verification/) preserves the earlier accepted
+receipts and the new [complete point-map receipt](verification/pointmap/receipt.json),
+full module build and signature/axiom logs, artifact digests, and source hash
+bindings. The accepted source hashes match the published proof files. The CM
+continuation leaves the accepted pure sources unchanged.
 
 The checker compiles the explicit named modules, prints every listed theorem's
 type, audits its transitive axiom dependencies, and records source and compiled
@@ -67,7 +69,7 @@ for a later Hensel-lifting and arithmetic-normalization comparison.
 
 ## CM batch
 
-The eight CM modules pass 36 public theorem checks. Five are the same
+The twelve CM modules pass 53 public theorem checks. Five are the same
 `ShortTwoIsogeny` declarations as in the pure batch and count once in a combined
 total. The source-bound receipts distinguish individual accepted modules from
 the overall workflow result.
@@ -82,6 +84,10 @@ the overall workflow result.
 | [VeluTwoTarget](cm/Exp7Lean/CM/VeluTwoTarget.lean) | 6 | Identify TauCeti's actual Velu coordinates and quotient target |
 | [PeriodTwoIsogeny](cm/Exp7Lean/CM/PeriodTwoIsogeny.lean) | 2 | Transport the genuine kernel and construct the algebraic quotient |
 | [CurveStepIsogeny71](cm/Exp7Lean/CM/CurveStepIsogeny71.lean) | 1 | Specialize to the actual norm-two ideal curves |
+| [PeriodPointMap](cm/Exp7Lean/CM/PeriodPointMap.lean) | 6 | Identify both actual period coordinates and the two exceptional cosets |
+| [VeluPointMap](cm/Exp7Lean/CM/VeluPointMap.lean) | 5 | Evaluate the algebraic map at actual points using point-place reduction |
+| [PeriodIsogenyMap](cm/Exp7Lean/CM/PeriodIsogenyMap.lean) | 1 | Prove the algebraic isogeny's point map equals the period quotient |
+| [CurveStepPointMap71](cm/Exp7Lean/CM/CurveStepPointMap71.lean) | 5 | Realize the actual curveMap and expose a named algebraic witness |
 
 For an index-two overlattice `M` of `L`, with nonzero kernel representative `u`
 and `e = L.weierstrassP u`, the proved invariant identities are
@@ -91,25 +97,38 @@ g_2(M)=60e^2-4g_2(L),\qquad
 g_3(M)=88e^3-8e\,g_2(L).
 \]
 
-The final arithmetic theorem is
-`Exp7.K71CurveStep.exists_algebraic_isogeny`. Its only inputs are the conductor
-`f`, `[NeZero f]`, `Odd f`, and the invertible fractional ideal `U`. It concludes
-that an algebraic isogeny of degree two exists from the actual curve for
-`normTwoUnit f hf * U` to the actual curve for `U`. Kernel size, target
-coefficients, and the two-coset description are derived within the proof chain.
+The strongest arithmetic theorem is
+`Exp7.K71CurveStep.exists_algebraic_isogeny_inducing_curveMap`. Its only inputs
+are the conductor `f`, `[NeZero f]`, `Odd f`, and the invertible fractional ideal
+`U`. It concludes that there exists an algebraic isogeny `φ` from the actual
+curve for `normTwoUnit f hf * U` to the actual curve for `U`, with both
+`φ.degree = 2` and `φ.toPointHom = curveMapHom f hf U`.
 
-### Remaining point-map comparison
+The named witness `Exp7.K71CurveStep.normTwoIsogeny` retains this data for later
+proofs. Its degree, its pointwise equality with the original `curveMap`, and
+its identity-on-complex-representatives formula are all exported theorems.
 
-The existence theorem does not identify the constructed isogeny's induced
-point map with the existing `curveMap`. At the pinned TauCeti revision, the
-next adapter must retain a concrete Velu witness, evaluate its rational
-coordinates at ordinary affine points, handle infinity and the nonzero kernel
-point, and transport through the established target-curve equality.
+### Point-map identification
 
-Relevant existing interfaces are `Hom.pointMap_ofIsogeny_eq_toPointHom`,
-`Hom.pointMap_eq_iff`, `reductionOfDegreeEqOne_some`, and
-`CoordinateRing.valuation_pointPlace_div_lt_one`. This is an identified further
-formalization task, not an assumed equality in the current theorems.
+The regular-point argument proves the x- and y-coordinate formulas on the
+analytic side. On the algebraic side it proves that the differences from the
+expected rational-coordinate values vanish at the source point's place, then
+uses TauCeti's actual morphism-reduction theorem. The source point at infinity
+and the nonzero kernel point are handled separately. Equality therefore holds
+on every complex point, including all exceptional representatives.
+
+The final construction retains a concrete Velu witness, transports it through
+the proved target-curve equality, and verifies that this transport preserves
+both its degree and its induced point map. No map-evaluation or target-curve
+identity is assumed as an additional hypothesis of the final arithmetic theorem.
+
+### Remaining arithmetic scope
+
+This is an algebraic isogeny between the prescribed **complex** period curves.
+It does not establish descent to a specified number field or a full arithmetic
+normalization theorem. The separate power-series results continue to require
+their stated augmentation and local arithmetic inputs. No full BSD result or
+new LeftToSolve catalogue closure is claimed.
 
 ## Pins and reproduction
 

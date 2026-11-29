@@ -1,0 +1,170 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.VeluPointMap"]
+⚠ [9002/9040] Replayed Exp7Lean.CM.VeluTwoTarget
+warning: Exp7Lean/CM/VeluTwoTarget.lean:26:16: `sum_two_of_cover` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#4)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_generic_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:43:16: `short_generic_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.short_root_equation`:
+  [DecidableEq F]
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:51:16: `short_root_equation` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:56:16: `short_root_equation_map` does not use the following hypothesis in its type:
+  • [DecidableEq F] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:97:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Exp7Lean/CM/VeluTwoTarget.lean:104:8: automatically included section variable(s) unused in theorem `_private.Exp7Lean.CM.VeluTwoTarget.0.Exp7.CM.ShortTwoIsogeny.sum_over_two_kernel`:
+  [WeierstrassCurve.IsElliptic W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [WeierstrassCurve.IsElliptic W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9004/9040] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PullbackAdd
+✔ [9006/9040] Fetched TauCeti.RingTheory.FractionalIdeal.Divisibility
+✔ [9008/9040] Fetched TauCeti.RingTheory.PicardGroup.Quotient
+✔ [9010/9040] Fetched TauCeti.Order.CompactlyGenerated
+✔ [9018/9072] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Add
+✔ [9020/9072] Fetched TauCeti.Algebra.Module.Submodule.Finite
+✔ [9022/9072] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Basic
+✔ [9024/9072] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Dedekind
+✔ [9026/9072] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Finite
+✔ [9028/9072] Fetched TauCeti.NumberTheory.RamificationInertia.Tower
+✔ [9030/9072] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.Rank
+✔ [9050/9072] Fetched TauCeti.RingTheory.DedekindDomain.Overring
+✔ [9052/9096] Fetched TauCeti.RingTheory.Ideal.Quotient.Finite
+✔ [9054/9096] Fetched TauCeti.RingTheory.Ideal.Quotient.Invertible
+✔ [9056/9096] Fetched TauCeti.RingTheory.ClassGroup.RelNorm
+✔ [9058/9096] Fetched TauCeti.RingTheory.ClassGroup.ExtendedRelNorm
+✔ [9060/9096] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.IntermediateRing.PointIdeal
+✔ [9062/9096] Fetched TauCeti.FieldTheory.FunctionField.Differential.LocalComponent
+✔ [9072/9096] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Existence
+✔ [9074/9110] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.ToClass
+✔ [9076/9110] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PushClass
+✔ [9077/9110] Fetched TauCeti.FieldTheory.FunctionField.Differential.LocalOrder
+✔ [9081/9110] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.Basic
+✔ [9083/9110] Fetched TauCeti.FieldTheory.IntermediateField.Map
+✔ [9086/9134] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Basic
+✔ [9088/9134] Fetched TauCeti.RingTheory.DedekindDomain.Different.Basic
+✔ [9090/9134] Fetched TauCeti.FieldTheory.FunctionField.Different.Basic
+✔ [9092/9134] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.IntegralBasis.AlmostEverywhere
+✔ [9094/9134] Fetched TauCeti.FieldTheory.FunctionField.GeometricDegree
+✔ [9096/9134] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Tower
+✔ [9098/9134] Fetched TauCeti.RingTheory.Trace.Dual
+✔ [9100/9134] Fetched TauCeti.LinearAlgebra.Trace.Prod
+✔ [9102/9154] Fetched TauCeti.FieldTheory.FunctionField.Different.Complementary
+✔ [9104/9154] Fetched TauCeti.FieldTheory.FunctionField.Different.Divisor
+✔ [9106/9154] Fetched TauCeti.FieldTheory.FunctionField.Divisor.Conorm
+✔ [9108/9154] Fetched TauCeti.LinearAlgebra.Trace.Exact
+✔ [9109/9154] Fetched TauCeti.RingTheory.DedekindDomain.Ideal.QuotientPow
+✔ [9111/9154] Fetched TauCeti.FieldTheory.FunctionField.Place.Extension.Splitting.Basic
+✔ [9113/9154] Fetched TauCeti.NumberTheory.DedekindDomain.RelNorm
+✔ [9117/9154] Fetched TauCeti.Algebra.BigOperators.Finset.Filter
+✔ [9122/9158] Fetched TauCeti.FieldTheory.FunctionField.Repartition.Trace
+✔ [9125/9158] Fetched TauCeti.RingTheory.Trace.QuotientPow
+✔ [9128/9158] Fetched TauCeti.GroupTheory.Coset.Fiber
+✔ [9130/9158] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.MapAlong
+✔ [9132/9158] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Integral
+✔ [9134/9158] Fetched TauCeti.FieldTheory.IsSepClosed
+✔ [9136/9158] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.Roots
+✔ [9138/9192] Fetched TauCeti.FieldTheory.FunctionField.Differential.Cotrace
+✔ [9140/9192] Fetched TauCeti.RingTheory.DedekindDomain.Different
+✔ [9142/9192] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.IsSepClosed
+✔ [9144/9192] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.PrimeKernel
+✔ [9146/9192] Fetched TauCeti.Algebra.Module.Torsion.Basic
+✔ [9151/9212] Fetched TauCeti.FieldTheory.FunctionField.Different.Tame
+✔ [9153/9212] Fetched TauCeti.FieldTheory.FunctionField.Different.Hurwitz
+✔ [9155/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.AlgClosed
+✔ [9157/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.Derivation
+✔ [9159/9212] Fetched TauCeti.FieldTheory.IntermediateField.ExtendRight
+✔ [9161/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.RatFuncDegree
+✔ [9163/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.GenericPoint
+✔ [9165/9212] Fetched TauCeti.FieldTheory.Separable.OfRootCount
+✔ [9169/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Unramified
+✔ [9171/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Affine
+✔ [9173/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.Derivation
+✔ [9175/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.Differential
+✔ [9177/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.AdjoinTower
+✔ [9179/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Affine.FunctionField.DivisionPolynomialTower
+✔ [9181/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Comp
+✔ [9183/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Place
+✔ [9185/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Fiber
+✔ [9187/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Degree
+✔ [9189/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Hom
+✔ [9191/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Separability
+✔ [9193/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.KernelCard
+✔ [9195/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Fiber
+✔ [9197/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Rank
+✔ [9199/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.Torsion.Surjective
+✔ [9201/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.DivisionPolynomialSeparable
+✔ [9203/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.DivisionPolynomial.Torsion.IsSepClosed
+✔ [9205/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.MulByInt.IsSepClosed
+✔ [9207/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.Hom.PointMap
+✔ [9209/9212] Fetched TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.PointHom.Kernel
+⚠ [9211/9212] Built Exp7Lean.CM.VeluPointMap (2.4s)
+warning: Exp7Lean/CM/VeluPointMap.lean:71:21: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:71:25: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:36: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:40: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:71:25: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:77:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:36: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:40: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/VeluPointMap.lean:109:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Build completed successfully (9212 jobs).

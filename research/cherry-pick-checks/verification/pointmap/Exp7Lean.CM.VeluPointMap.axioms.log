@@ -1,0 +1,66 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_VeluPointMap.lean"]
+@Exp7.CM.ShortTwoIsogeny.valuation_mapX_sub_lt_one : ∀ {F : Type u_1} [inst : Field F] (W : WeierstrassCurve.Affine F)
+  [inst_1 : WeierstrassCurve.IsElliptic W] (a e : F) {x y : F} (h : W.Equation x y),
+  x ≠ e →
+    (IsDedekindDomain.HeightOneSpectrum.valuation W.FunctionField (WeierstrassCurve.Affine.CoordinateRing.pointPlace h))
+        (Exp7.CM.ShortTwoIsogeny.mapX ((algebraMap F W.FunctionField) a) ((algebraMap F W.FunctionField) e) W.genericX -
+          (algebraMap F W.FunctionField) (Exp7.CM.ShortTwoIsogeny.mapX a e x)) <
+      1
+'Exp7.CM.ShortTwoIsogeny.valuation_mapX_sub_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.valuation_mapY_sub_lt_one : ∀ {F : Type u_1} [inst : Field F] (W : WeierstrassCurve.Affine F)
+  [inst_1 : WeierstrassCurve.IsElliptic W] (a e : F) {x y : F} (h : W.Equation x y),
+  x ≠ e →
+    (IsDedekindDomain.HeightOneSpectrum.valuation W.FunctionField (WeierstrassCurve.Affine.CoordinateRing.pointPlace h))
+        (Exp7.CM.ShortTwoIsogeny.mapY ((algebraMap F W.FunctionField) a) ((algebraMap F W.FunctionField) e) W.genericX
+            W.genericY -
+          (algebraMap F W.FunctionField) (Exp7.CM.ShortTwoIsogeny.mapY a e x y)) <
+      1
+'Exp7.CM.ShortTwoIsogeny.valuation_mapY_sub_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.pointMap_veluIsogeny_some_twoTorsion : ∀ {F : Type u_1} [inst : Field F]
+  (W : WeierstrassCurve.Affine F) [inst_1 : WeierstrassCurve.IsElliptic W] [inst_2 : DecidableEq F],
+  W.a₁ = 0 →
+    W.a₂ = 0 →
+      W.a₃ = 0 →
+        ∀ (e : F) (he : (WeierstrassCurve.toAffine (W.baseChange F)).Nonsingular e 0)
+          (Φ : AddSubgroup (WeierstrassCurve.toAffine (W.baseChange F)).Point) [inst_3 : Finite ↥Φ],
+          WeierstrassCurve.Affine.Point.some e 0 he ∈ Φ →
+            (∀ Q ∈ Φ, Q = 0 ∨ Q = WeierstrassCurve.Affine.Point.some e 0 he) →
+              ∀ {x y : F} (h : W.Nonsingular x y),
+                x ≠ e →
+                  ∀
+                    (h' :
+                      (W.veluCurve Φ).toAffine.Nonsingular (Exp7.CM.ShortTwoIsogeny.mapX W.a₄ e x)
+                        (Exp7.CM.ShortTwoIsogeny.mapY W.a₄ e x y)),
+                    (TauCeti.Isogeny.Hom.ofIsogeny (W.veluIsogeny Φ)).pointMap
+                        (WeierstrassCurve.Affine.Point.some x y h) =
+                      WeierstrassCurve.Affine.Point.some (Exp7.CM.ShortTwoIsogeny.mapX W.a₄ e x)
+                        (Exp7.CM.ShortTwoIsogeny.mapY W.a₄ e x y) h'
+'Exp7.CM.ShortTwoIsogeny.pointMap_veluIsogeny_some_twoTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_some_twoTorsion : ∀ {F : Type u_1} [inst : Field F]
+  (W : WeierstrassCurve.Affine F) [inst_1 : WeierstrassCurve.IsElliptic W] [inst_2 : DecidableEq F],
+  W.a₁ = 0 →
+    W.a₂ = 0 →
+      W.a₃ = 0 →
+        ∀ (e : F) (he : (WeierstrassCurve.toAffine (W.baseChange F)).Nonsingular e 0)
+          (Φ : AddSubgroup (WeierstrassCurve.toAffine (W.baseChange F)).Point) [inst_3 : Finite ↥Φ],
+          WeierstrassCurve.Affine.Point.some e 0 he ∈ Φ →
+            (∀ Q ∈ Φ, Q = 0 ∨ Q = WeierstrassCurve.Affine.Point.some e 0 he) →
+              ∀ [IsSepClosed F] {x y : F} (h : W.Nonsingular x y),
+                x ≠ e →
+                  ∀
+                    (h' :
+                      (W.veluCurve Φ).toAffine.Nonsingular (Exp7.CM.ShortTwoIsogeny.mapX W.a₄ e x)
+                        (Exp7.CM.ShortTwoIsogeny.mapY W.a₄ e x y)),
+                    (W.veluIsogeny Φ).toPointHom (WeierstrassCurve.Affine.Point.some x y h) =
+                      WeierstrassCurve.Affine.Point.some (Exp7.CM.ShortTwoIsogeny.mapX W.a₄ e x)
+                        (Exp7.CM.ShortTwoIsogeny.mapY W.a₄ e x y) h'
+'Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_some_twoTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_eq_zero_iff : ∀ {F : Type u_1} [inst : Field F]
+  (W : WeierstrassCurve.Affine F) [inst_1 : WeierstrassCurve.IsElliptic W] [inst_2 : DecidableEq F]
+  (Φ : AddSubgroup (WeierstrassCurve.toAffine (W.baseChange F)).Point) [inst_3 : Finite ↥Φ] [IsSepClosed F]
+  (P : W.Point), (W.veluIsogeny Φ).toPointHom P = 0 ↔ (WeierstrassCurve.Affine.Point.equivBaseChangeSelf W) P ∈ Φ
+'Exp7.CM.ShortTwoIsogeny.toPointHom_veluIsogeny_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

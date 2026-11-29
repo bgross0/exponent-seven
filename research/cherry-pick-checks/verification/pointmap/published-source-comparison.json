@@ -1,0 +1,142 @@
+{
+  "repository": "bgross0/exponent-seven",
+  "source_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+  "checked_at_utc": "2026-11-29T04:57:35.882499+00:00",
+  "checker": "pointmap_analytic",
+  "method": "Direct exact-ref base64 reads for two changed files; previous exact byte comparisons carried forward for four unchanged files using independently fetched one-commit GitHub comparison metadata; current staging SHA256 rechecked for all six files.",
+  "prior_evidence": {
+    "path": "/workspace/scratch/897425d0369d/cm-integration/pointmap/published-source-comparison-6e127257.json",
+    "sha256": "3b1a8536c948e92cf9f131dc94901c51b5f3db81e5248cee1ee58835a760d6d3",
+    "source_commit": "6e127257a260f8c39b5e967f1eb8f8eb65db4478"
+  },
+  "verified_commit_delta": {
+    "url": "https://api.github.com/repos/bgross0/exponent-seven/compare/6e127257a260f8c39b5e967f1eb8f8eb65db4478...07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+    "status": "ahead",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "total_commits": 1,
+    "base_sha": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+    "merge_base_sha": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+    "commits": [
+      {
+        "sha": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+        "parents": [
+          "6e127257a260f8c39b5e967f1eb8f8eb65db4478"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "path": "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepPointMap71.lean",
+        "status": "modified",
+        "sha": "90b4b658ab4cfb5e5474826f970231fac1eb2a11"
+      },
+      {
+        "path": "research/cherry-pick-checks/cm/source-provenance.json",
+        "status": "modified",
+        "sha": "9f6bc1b225d94373efe6f2be2ab2407db55c748a"
+      }
+    ]
+  },
+  "staging_root": "/workspace/scratch/897425d0369d/cm-integration/build/cherry-pick-checks",
+  "all_matched": true,
+  "files": [
+    {
+      "path": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/6e127257a260f8c39b5e967f1eb8f8eb65db4478/research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
+      "remote_git_blob_sha": "e6004f437d6e42e251c8b4e038ff59c937456406",
+      "computed_git_blob_sha": "e6004f437d6e42e251c8b4e038ff59c937456406",
+      "git_blob_matches": true,
+      "published_bytes": 6503,
+      "staged_bytes": 6503,
+      "published_sha256": "30a85c0565b1f1f5efc3ea2b877787b8e33d12cca7a61a85d3c1d1be5489718b",
+      "staged_sha256": "30a85c0565b1f1f5efc3ea2b877787b8e33d12cca7a61a85d3c1d1be5489718b",
+      "exact_bytes_equal": true,
+      "evidence": "prior_exact_bytes_comparison_plus_independently_verified_unchanged_commit_delta",
+      "retrieved_commit": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+      "verified_unchanged_through_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "new_commit_source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
+      "staging_still_matches_prior_bytes_hash": true
+    },
+    {
+      "path": "research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/6e127257a260f8c39b5e967f1eb8f8eb65db4478/research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
+      "remote_git_blob_sha": "8034416bb13cc055df5656f24c5d53461797a206",
+      "computed_git_blob_sha": "8034416bb13cc055df5656f24c5d53461797a206",
+      "git_blob_matches": true,
+      "published_bytes": 8156,
+      "staged_bytes": 8156,
+      "published_sha256": "5816c10e0dcf553d156445628ce46fd5e42911e74c6e81596fd13a886630ecdf",
+      "staged_sha256": "5816c10e0dcf553d156445628ce46fd5e42911e74c6e81596fd13a886630ecdf",
+      "exact_bytes_equal": true,
+      "evidence": "prior_exact_bytes_comparison_plus_independently_verified_unchanged_commit_delta",
+      "retrieved_commit": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+      "verified_unchanged_through_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "new_commit_source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
+      "staging_still_matches_prior_bytes_hash": true
+    },
+    {
+      "path": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/6e127257a260f8c39b5e967f1eb8f8eb65db4478/research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",
+      "remote_git_blob_sha": "bbb26d0328a9e564b638fc7f1b71501445b10b88",
+      "computed_git_blob_sha": "bbb26d0328a9e564b638fc7f1b71501445b10b88",
+      "git_blob_matches": true,
+      "published_bytes": 7263,
+      "staged_bytes": 7263,
+      "published_sha256": "315e0e7a4079116f4209f38cfd0804dc11b912ca555175415dddb791fe4b5c03",
+      "staged_sha256": "315e0e7a4079116f4209f38cfd0804dc11b912ca555175415dddb791fe4b5c03",
+      "exact_bytes_equal": true,
+      "evidence": "prior_exact_bytes_comparison_plus_independently_verified_unchanged_commit_delta",
+      "retrieved_commit": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+      "verified_unchanged_through_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "new_commit_source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",
+      "staging_still_matches_prior_bytes_hash": true
+    },
+    {
+      "path": "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepPointMap71.lean",
+      "evidence": "direct_base64_retrieval_at_new_commit",
+      "retrieved_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepPointMap71.lean",
+      "remote_git_blob_sha": "90b4b658ab4cfb5e5474826f970231fac1eb2a11",
+      "computed_git_blob_sha": "90b4b658ab4cfb5e5474826f970231fac1eb2a11",
+      "git_blob_matches": true,
+      "published_bytes": 3125,
+      "staged_bytes": 3125,
+      "published_sha256": "987d4b5aed3ff44caf75bec32733a017fcaacf85990f7ca36656ee64cde77a91",
+      "staged_sha256": "987d4b5aed3ff44caf75bec32733a017fcaacf85990f7ca36656ee64cde77a91",
+      "exact_bytes_equal": true
+    },
+    {
+      "path": "research/cherry-pick-checks/cm/targets.json",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/6e127257a260f8c39b5e967f1eb8f8eb65db4478/research/cherry-pick-checks/cm/targets.json",
+      "remote_git_blob_sha": "09e163142ee7f9c704bc5b4c4d03d1a62d2f0bff",
+      "computed_git_blob_sha": "09e163142ee7f9c704bc5b4c4d03d1a62d2f0bff",
+      "git_blob_matches": true,
+      "published_bytes": 4060,
+      "staged_bytes": 4060,
+      "published_sha256": "f58155b8ec410af0901bfba87b3dc312ff1151ad243ee93946767b29c8ef8af4",
+      "staged_sha256": "f58155b8ec410af0901bfba87b3dc312ff1151ad243ee93946767b29c8ef8af4",
+      "exact_bytes_equal": true,
+      "evidence": "prior_exact_bytes_comparison_plus_independently_verified_unchanged_commit_delta",
+      "retrieved_commit": "6e127257a260f8c39b5e967f1eb8f8eb65db4478",
+      "verified_unchanged_through_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "new_commit_source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/targets.json",
+      "staging_still_matches_prior_bytes_hash": true
+    },
+    {
+      "path": "research/cherry-pick-checks/cm/source-provenance.json",
+      "evidence": "direct_base64_retrieval_at_new_commit",
+      "retrieved_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+      "source_url": "https://github.com/bgross0/exponent-seven/blob/07b2e004244cb417ddc3b9cf545f3cec5a713b9e/research/cherry-pick-checks/cm/source-provenance.json",
+      "remote_git_blob_sha": "9f6bc1b225d94373efe6f2be2ab2407db55c748a",
+      "computed_git_blob_sha": "9f6bc1b225d94373efe6f2be2ab2407db55c748a",
+      "git_blob_matches": true,
+      "published_bytes": 2755,
+      "staged_bytes": 2755,
+      "published_sha256": "c4618a543bfefd9a19b0c30fa707df52706a3306d916985d0646a7f24e01295f",
+      "staged_sha256": "c4618a543bfefd9a19b0c30fa707df52706a3306d916985d0646a7f24e01295f",
+      "exact_bytes_equal": true
+    }
+  ],
+  "scope": "Source identity only. No assertion of CI acceptance or compiler/axiom replay; four unchanged files were not retrieved again at the new commit."
+}
