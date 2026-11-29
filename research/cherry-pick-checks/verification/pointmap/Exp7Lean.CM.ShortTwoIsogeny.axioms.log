@@ -1,0 +1,31 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_ShortTwoIsogeny.lean"]
+@Exp7.CM.ShortTwoIsogeny.translateX : ∀ {F : Type u_1} [inst : Field F] (a b e x y : F),
+  y ^ 2 = x ^ 3 + a * x + b →
+    e ^ 3 + a * e + b = 0 → x - e ≠ 0 → (y / (x - e)) ^ 2 - x - e = e + (3 * e ^ 2 + a) / (x - e)
+'Exp7.CM.ShortTwoIsogeny.translateX' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.translateY : ∀ {F : Type u_1} [inst : Field F] (a e x y : F),
+  x - e ≠ 0 → -(y / (x - e)) * (e + (3 * e ^ 2 + a) / (x - e) - x) - y = -(y * (3 * e ^ 2 + a)) / (x - e) ^ 2
+'Exp7.CM.ShortTwoIsogeny.translateY' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.clearedEquation : ∀ {F : Type u_1} [inst : Field F] (a b e x y : F),
+  y ^ 2 = x ^ 3 + a * x + b →
+    e ^ 3 + a * e + b = 0 →
+      ((x - e) ^ 2 - (3 * e ^ 2 + a)) ^ 2 * y ^ 2 - (x - e) * (x * (x - e) + (3 * e ^ 2 + a)) ^ 3 -
+            (-4 * a - 15 * e ^ 2) * (x * (x - e) + (3 * e ^ 2 + a)) * (x - e) ^ 3 -
+          (-22 * e ^ 3 - 8 * a * e) * (x - e) ^ 4 =
+        0
+'Exp7.CM.ShortTwoIsogeny.clearedEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.rationalEquation : ∀ {F : Type u_1} [inst : Field F] (a b e x y : F),
+  y ^ 2 = x ^ 3 + a * x + b →
+    e ^ 3 + a * e + b = 0 →
+      x - e ≠ 0 →
+        Exp7.CM.ShortTwoIsogeny.mapY a e x y ^ 2 =
+          Exp7.CM.ShortTwoIsogeny.mapX a e x ^ 3 + (-4 * a - 15 * e ^ 2) * Exp7.CM.ShortTwoIsogeny.mapX a e x +
+            (-22 * e ^ 3 - 8 * a * e)
+'Exp7.CM.ShortTwoIsogeny.rationalEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.ShortTwoIsogeny.equation_map : ∀ {F : Type u_1} [inst : Field F] (a b e x y : F),
+  y ^ 2 = x ^ 3 + a * x + b →
+    e ^ 3 + a * e + b = 0 →
+      x - e ≠ 0 →
+        (Exp7.CM.ShortTwoIsogeny.target a e).toAffine.Equation (Exp7.CM.ShortTwoIsogeny.mapX a e x)
+          (Exp7.CM.ShortTwoIsogeny.mapY a e x y)
+'Exp7.CM.ShortTwoIsogeny.equation_map' depends on axioms: [propext, Classical.choice, Quot.sound]

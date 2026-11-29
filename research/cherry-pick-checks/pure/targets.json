@@ -1,0 +1,79 @@
+{
+  "modules": [
+    {
+      "module": "ShortTwoIsogeny",
+      "declarations": [
+        "Exp7.CM.ShortTwoIsogeny.translateX",
+        "Exp7.CM.ShortTwoIsogeny.translateY",
+        "Exp7.CM.ShortTwoIsogeny.clearedEquation",
+        "Exp7.CM.ShortTwoIsogeny.rationalEquation",
+        "Exp7.CM.ShortTwoIsogeny.equation_map"
+      ]
+    },
+    {
+      "module": "TwoIsogenyCertificate",
+      "declarations": [
+        "CMBridgeCertificate.twoIsogenyPolynomialIdentity",
+        "CMBridgeCertificate.twoIsogenyEquationCleared",
+        "CMBridgeCertificate.sourceDiscriminantFactorization",
+        "CMBridgeCertificate.targetDiscriminantFactorization"
+      ]
+    },
+    {
+      "module": "Local29Certificates",
+      "declarations": [
+        "Local29Certificate.ordinaryRootMod841",
+        "Local29Certificate.ordinaryRootResidue",
+        "Local29Certificate.ordinaryRootInverse",
+        "Local29Certificate.teichmullerRootMod841",
+        "Local29Certificate.teichmullerRootResidue",
+        "Local29Certificate.ordinaryRootSeventh",
+        "Local29Certificate.residualEulerFactor",
+        "Local29Certificate.residualEulerQuotientNonzero"
+      ]
+    },
+    {
+      "module": "BSDCMPeriods",
+      "declarations": [
+        "BSDCMPeriods.cyclicPeriod_values389",
+        "BSDCMPeriods.cyclicPeriod_values433",
+        "BSDCMPeriods.bezout389",
+        "BSDCMPeriods.bezout433",
+        "BSDCMPeriods.seventh_root_factorization",
+        "BSDCMPeriods.period389_one",
+        "BSDCMPeriods.period433_one",
+        "BSDCMPeriods.period389_isUnit_of_phi7",
+        "BSDCMPeriods.period433_isUnit_of_phi7",
+        "BSDCMPeriods.period389_ne_zero_of_phi7",
+        "BSDCMPeriods.period433_ne_zero_of_phi7",
+        "BSDCMPeriods.period389_conjugateProduct_identity",
+        "BSDCMPeriods.period433_conjugateProduct_identity",
+        "BSDCMPeriods.period389_conjugateProduct_eq_49",
+        "BSDCMPeriods.period433_conjugateProduct_eq_49",
+        "BSDCMPeriods.phi7_eq_zero_of_seventh_root",
+        "BSDCMPeriods.period389_ne_zero_of_seventh_root",
+        "BSDCMPeriods.period433_ne_zero_of_seventh_root",
+        "BSDCMPeriods.period389_pow_ne_zero",
+        "BSDCMPeriods.period433_pow_ne_zero",
+        "BSDCMPeriods.period389_pow_isUnit",
+        "BSDCMPeriods.period433_pow_isUnit",
+        "BSDCMPeriods.period389_primitive_conjugateProduct_eq_49",
+        "BSDCMPeriods.period433_primitive_conjugateProduct_eq_49"
+      ]
+    },
+    {
+      "module": "P5UnitFamilyBridge",
+      "declarations": [
+        "P5UnitFamilyBridge.finite_unit_at_residue_zero",
+        "P5UnitFamilyBridge.finite_period389_unit",
+        "P5UnitFamilyBridge.series_unit_of_period389_augmentation",
+        "P5UnitFamilyBridge.finite_period433_unit",
+        "P5UnitFamilyBridge.series_unit_of_period433_augmentation",
+        "P5UnitFamilyBridge.every_ring_specialization_isUnit",
+        "P5UnitFamilyBridge.residue_order_zero",
+        "P5UnitFamilyBridge.product_preserves_quadratic_unit",
+        "P5UnitFamilyBridge.series_unit_of_nontrivial_seventh_augmentation"
+      ]
+    }
+  ]
+}

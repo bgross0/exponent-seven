@@ -1,0 +1,81 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.CurveStepAddition71"]
+✔ [12369/12808] Built Exp7Lean.CM.Periods (1.6s)
+✔ [18785/18846] Built Exp7Lean.Basic (2.1s)
+✔ [18787/18846] Built Exp7Lean.RingClass.SplitSubmodules (2.8s)
+⚠ [18789/18846] Built Exp7Lean.Main (2.8s)
+warning: Exp7Lean/Main.lean:22:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+warning: Exp7Lean/Main.lean:113:0: automatically included section variable(s) unused in theorem `Exp7.X_lt_q`:
+  H
+  hq
+  hE
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit H hq hE in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [18791/18846] Built Exp7Lean.Above (2.7s)
+warning: Exp7Lean/Above.lean:17:43: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+warning: Exp7Lean/Above.lean:24:41: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  R̵e̵a̵l̵.̵e̵x̵p̵_̵n̵a̵t̵_̵m̵u̵l̵e̲x̲p̲_̲n̲a̲t̲C̲a̲s̲t̲_̲m̲u̲l̲
+⚠ [18793/18846] Built Exp7Lean.Low (2.1s)
+warning: Exp7Lean/Low.lean:12:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: Exp7Lean/Low.lean:21:5: please avoid 'open (scoped) Classical' statements: this can hide theorem statements which would be better stated with explicit decidability statements.
+Instead, use `open Classical in` for definitions or instances, the `classical` tactic for proofs.
+For theorem statements, either add missing decidability assumptions or use `open Classical in`.
+
+Note: This linter can be disabled with `set_option linter.style.openClassical false`
+⚠ [18795/18846] Built Exp7Lean.Step1 (3.5s)
+warning: Exp7Lean/Step1.lean:138:4: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:139:4: `exact hp.ne_zero this`
+uses `this`, which was modified by the flexible tactic `simp` on line 138!
+warning: Exp7Lean/Step1.lean:253:4: `simp at him` is a flexible tactic modifying `him`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/Step1.lean:254:4: `have : (p : ℤ) ∣ 1 := ⟨c.im, him⟩`
+uses `him`, which was modified by the flexible tactic `simp` on line 253!
+⚠ [18797/18846] Built Exp7Lean.Final (1.7s)
+warning: Exp7Lean/Final.lean:51:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [18799/18846] Built Exp7Lean.ClassGroup.Defs (1.7s)
+warning: Exp7Lean/ClassGroup/Defs.lean:27:2: `simp at this` is a flexible tactic modifying `this`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Exp7Lean/ClassGroup/Defs.lean:28:2: `exact hl this`
+uses `this`, which was modified by the flexible tactic `simp` on line 27!
+✔ [18801/18846] Built Exp7Lean.ClassGroup.Converse (4.4s)
+✔ [18803/18846] Built Exp7Lean.ClassGroup.GenBoundProof (6.8s)
+✔ [18805/18846] Built Exp7Lean.ClassGroup.SeventyOneLocal (2.9s)
+✔ [18807/18846] Built Exp7Lean.ClassGroup.Criterion (3.1s)
+✔ [18809/18846] Built Exp7Lean.RingClass.FivePowerUnits (2.6s)
+✔ [18811/18846] Built Exp7Lean.ClassGroup.SeventyOne (2.5s)
+✔ [18813/18846] Built Exp7Lean.RingClass.Order71 (2.9s)
+✔ [18815/18846] Built Exp7Lean.RingClass.Relative71 (3.0s)
+✔ [18817/18846] Built Exp7Lean.RingClass.Split71 (3.4s)
+✔ [18819/18846] Built Exp7Lean.RingClass.ClassMap71 (5.2s)
+✔ [18821/18846] Built Exp7Lean.RingClass.NormTwoIndex71 (2.7s)
+✔ [18823/18846] Built Exp7Lean.RingClass.RingClass71 (3.0s)
+✔ [18825/18846] Built Exp7Lean.RingClass.Transitions71 (3.2s)
+✔ [18827/18846] Built Exp7Lean.CM.IdealAction (4.1s)
+✔ [18829/18846] Built Exp7Lean.RingClass.NormTwoBoundary71 (3.8s)
+✔ [18831/18846] Built Exp7Lean.CM.Embedding71 (4.7s)
+✔ [18833/18846] Built Exp7Lean.RingClass.Tower71 (1.0s)
+✔ [18835/18846] Built Exp7Lean.CM.Lattice71 (2.8s)
+✔ [18837/18846] Built Exp7Lean.CM.Torus71 (2.6s)
+✔ [18839/18846] Built Exp7Lean.CM.IdealCurve71 (2.6s)
+✔ [18841/18846] Built Exp7Lean.CM.IdealOrbit71 (3.2s)
+✔ [18843/18846] Built Exp7Lean.CM.CurveStep71 (2.1s)
+✔ [18845/18846] Built Exp7Lean.CM.CurveStepAddition71 (1.0s)
+Build completed successfully (18846 jobs).

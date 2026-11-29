@@ -1,0 +1,296 @@
+{
+  "accepted": true,
+  "candidate_commit": "10b4b1b1119dd49b87e1477c7883927d9d10a459",
+  "started_utc": "2026-11-29T03:43:05.467377+00:00",
+  "mathlib_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "verification": "Lean compilation plus transitive axiom audit; no independent leanchecker replay",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "module": "ShortTwoIsogeny",
+      "accepted": true,
+      "source_sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec",
+      "audit_sha256": "3a9fb7ce4532867633f9f1ba48516c13b6226cbbc66384d8216ff9db3b7a32c7",
+      "declarations": {
+        "Exp7.CM.ShortTwoIsogeny.translateX": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.translateY": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.clearedEquation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.rationalEquation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.equation_map": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "fc5aabf3d10f60f323c20a9070db0e2a4bf72d3e992cd804cc93f3589817d382"
+    },
+    {
+      "module": "TwoIsogenyCertificate",
+      "accepted": true,
+      "source_sha256": "e0cd0682596641e05c127073e4aa36cfc789ce012e8b3d99d69056d6df52e464",
+      "audit_sha256": "519841cb391904c7645c2b153b296997b8825816bda5f53597555f62788780a6",
+      "declarations": {
+        "CMBridgeCertificate.twoIsogenyPolynomialIdentity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CMBridgeCertificate.twoIsogenyEquationCleared": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CMBridgeCertificate.sourceDiscriminantFactorization": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CMBridgeCertificate.targetDiscriminantFactorization": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "915ca9970563236fb2217ea383b80a1a0cad686218465f85977d529097052313"
+    },
+    {
+      "module": "Local29Certificates",
+      "accepted": true,
+      "source_sha256": "e0db1e0d1fbd1c1e92177f4740a5c82275573ce2d24e0df7a3bc33ee11c5295c",
+      "audit_sha256": "c4f6091a8e3686169fc6b65d11dc946043533680fbe4b0a7edb530ff46a13000",
+      "declarations": {
+        "Local29Certificate.ordinaryRootMod841": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.ordinaryRootResidue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.ordinaryRootInverse": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.teichmullerRootMod841": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.teichmullerRootResidue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.ordinaryRootSeventh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.residualEulerFactor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Local29Certificate.residualEulerQuotientNonzero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "dff41896bb8342c34eb7e9380700a56afece62ad3f27b7102e8a253a1a48683c"
+    },
+    {
+      "module": "BSDCMPeriods",
+      "accepted": true,
+      "source_sha256": "8ef984944690a9e6058d1ecc2792383f8b0504b95b66595a2cf6607b44c36d0a",
+      "audit_sha256": "be6d868e707f6327a5b4daeca24ab39ef86b366ef0c90afef211c9f4d02b9dc0",
+      "declarations": {
+        "BSDCMPeriods.cyclicPeriod_values389": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.cyclicPeriod_values433": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.bezout389": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.bezout433": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.seventh_root_factorization": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_one": [
+          "propext"
+        ],
+        "BSDCMPeriods.period433_one": [
+          "propext"
+        ],
+        "BSDCMPeriods.period389_isUnit_of_phi7": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_isUnit_of_phi7": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_ne_zero_of_phi7": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_ne_zero_of_phi7": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_conjugateProduct_identity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_conjugateProduct_identity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_conjugateProduct_eq_49": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_conjugateProduct_eq_49": [
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.phi7_eq_zero_of_seventh_root": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_ne_zero_of_seventh_root": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_ne_zero_of_seventh_root": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_pow_ne_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_pow_ne_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_pow_isUnit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_pow_isUnit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period389_primitive_conjugateProduct_eq_49": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "BSDCMPeriods.period433_primitive_conjugateProduct_eq_49": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "c00ce6d09c20d8ec962a018cb52cf071d524266b52689a26a927a66eeec2d6f9"
+    },
+    {
+      "module": "P5UnitFamilyBridge",
+      "accepted": true,
+      "source_sha256": "46f0fd0951c260e7acddbc535973cf72dcc6f04db1e858a80a0e212d1ba4db65",
+      "audit_sha256": "d7618005db2241f47c40bdbff24ac1021e3bd87ded26ff6639291a9afe40b6d5",
+      "declarations": {
+        "P5UnitFamilyBridge.finite_unit_at_residue_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.finite_period389_unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.series_unit_of_period389_augmentation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.finite_period433_unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.series_unit_of_period433_augmentation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.every_ring_specialization_isUnit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.residue_order_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.product_preserves_quadratic_unit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "P5UnitFamilyBridge.series_unit_of_nontrivial_seventh_augmentation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "53fb50936c945c5131bc756e1079b9b73ccbef014c98e773cc7a7b8c7f417e60"
+    }
+  ],
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "targets_sha256": "7c32ff873f1f1101be5785eb29a6cf05947395e858a156cf48b06cc90f222be2",
+  "lakefile_sha256": "4fa825796d8b0624f8c3effe694d01ab9f7b9fc897cdf191c1d00252614bcc1a",
+  "manifest_sha256": "736770bdd4312d7f67b97341468fd1e7ac1afcb9b1bdea6af366ac296f57586a",
+  "finished_utc": "2026-11-29T03:43:44.496972+00:00"
+}

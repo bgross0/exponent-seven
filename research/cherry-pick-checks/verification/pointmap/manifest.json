@@ -1,0 +1,167 @@
+{
+  "published_source_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+  "files": [
+    {
+      "path": "Exp7Lean.CM.Addition.axioms.log",
+      "bytes": 1423,
+      "sha256": "a6972b4cd33ad5ed1e0373ff7b02ebcc07b117e45023f54ff6b7ddd92abfa240"
+    },
+    {
+      "path": "Exp7Lean.CM.Addition.build.log",
+      "bytes": 16422,
+      "sha256": "0915086670ced15c7e0b1d62b1ac8a660e07aa54ef922e209cffc27582c05717"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepAddition71.axioms.log",
+      "bytes": 2134,
+      "sha256": "a8921b8ab4b9b785eb500947c77baba149c3a6fe43e53edd403d4fdc092e24b2"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepAddition71.build.log",
+      "bytes": 5361,
+      "sha256": "9f2550771839e7a458268f7809805f359a9024d84a41e1d2ac5f2cc59e2d99b0"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepIsogeny71.axioms.log",
+      "bytes": 411,
+      "sha256": "2327731e8c581e8eadeed931cd51b1f12815f03b4da8e7cddd115b770ec892a6"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepIsogeny71.build.log",
+      "bytes": 10876,
+      "sha256": "82664ebff1ff6961cbad025405c10b53314b3489424cf992a4c673703b39e9e6"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepOverlattice71.axioms.log",
+      "bytes": 3434,
+      "sha256": "c9db96c5f6cbf74406eb1c4dea01239bcd140d62d7b79a82718322d2c41c1175"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepOverlattice71.build.log",
+      "bytes": 4026,
+      "sha256": "5acf407203b6001094e7896991f9a7d96ae9708017fd04b088c499037a66aa25"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepPointMap71.axioms.log",
+      "bytes": 2264,
+      "sha256": "a40ba6478c9752673782abced1bcf5fcd3566c68efec4fef9e19bc985e138414"
+    },
+    {
+      "path": "Exp7Lean.CM.CurveStepPointMap71.build.log",
+      "bytes": 14372,
+      "sha256": "0e0e44ca79bb52f51afe20f24df868e946038b73c0ee861efc2f536adcec31c0"
+    },
+    {
+      "path": "Exp7Lean.CM.IndexTwoInvariants.axioms.log",
+      "bytes": 1794,
+      "sha256": "5566d4134db64a13ee40edff3f15418d3f797019cce5608f20426ec7f85c0031"
+    },
+    {
+      "path": "Exp7Lean.CM.IndexTwoInvariants.build.log",
+      "bytes": 2828,
+      "sha256": "25aeff719f2a6bb659f02f3a16d2673d0f4d916d3ccc923a5c892b6cca7f17ca"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodIsogenyMap.axioms.log",
+      "bytes": 728,
+      "sha256": "d7cc12a71734e5ea4cd8d9911a05efe9dbe6e1045bccc0e07098487b36734879"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodIsogenyMap.build.log",
+      "bytes": 10629,
+      "sha256": "0e9353cc59a7de9dbe89dea024429c6b21560d3f11235084e472b364ae501606"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodPointMap.axioms.log",
+      "bytes": 3548,
+      "sha256": "f34c470651aaa20cf5e58281495a33d4eb765720bc92b35df65b7ce07a24d9fb"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodPointMap.build.log",
+      "bytes": 3233,
+      "sha256": "8741a2a0170fa4f0b23a176557396f1ddffa88c6b9860d25fbcda70892789b16"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodTwoIsogeny.axioms.log",
+      "bytes": 1281,
+      "sha256": "7bad3902d110e50a8a2e50b4c4c0990167df937ad5991ce37965526c1f304766"
+    },
+    {
+      "path": "Exp7Lean.CM.PeriodTwoIsogeny.build.log",
+      "bytes": 7136,
+      "sha256": "882345c4a3f4670b583dc3badc12610b013339ed3f00413c8d36a0d1b90e4692"
+    },
+    {
+      "path": "Exp7Lean.CM.ShortTwoIsogeny.axioms.log",
+      "bytes": 2130,
+      "sha256": "396111330efe19bdcf600f53e6953721e011ed5937b04064748333d6676b51b1"
+    },
+    {
+      "path": "Exp7Lean.CM.ShortTwoIsogeny.build.log",
+      "bytes": 169,
+      "sha256": "fc1dd37897af75689dfc1a073ec045e2c9efa720d341da7a1d19dfe08016b2a3"
+    },
+    {
+      "path": "Exp7Lean.CM.VeluPointMap.axioms.log",
+      "bytes": 4649,
+      "sha256": "a87866ad6737e38b815ba20ebf08221150d9a7e2a4e9ce298516c5ccdd87314f"
+    },
+    {
+      "path": "Exp7Lean.CM.VeluPointMap.build.log",
+      "bytes": 12199,
+      "sha256": "15ad6f99b9e8514d5eeb2fd1a84bb641d258aa6aabd9eca06abcb78004f45fe1"
+    },
+    {
+      "path": "Exp7Lean.CM.VeluTwoTarget.axioms.log",
+      "bytes": 4779,
+      "sha256": "4fd7ea868d82ec6d43dad2a3d9bc18d0019fcf324790c316515e2724d32974ce"
+    },
+    {
+      "path": "Exp7Lean.CM.VeluTwoTarget.build.log",
+      "bytes": 32608,
+      "sha256": "2ff14458f8cc9159f30241b9c2a3e92ed85067a088550730c9ad80572671d7fb"
+    },
+    {
+      "path": "artifact-provenance.json",
+      "bytes": 1370,
+      "sha256": "6d46baab4c2be44ceee11cc413d06b5c433c9edc02344d327eeb240f61c0144d"
+    },
+    {
+      "path": "base-cm-commit.txt",
+      "bytes": 41,
+      "sha256": "8eb86dee4b892c7f8b672b518074bf4119e72c0e38caf94a590ce7fcc90a238d"
+    },
+    {
+      "path": "compiler.log",
+      "bytes": 110,
+      "sha256": "91cb3661433be8a70db28be8ac1889777bc65ed26eafa0e835f229b4e0e4baae"
+    },
+    {
+      "path": "published-source-comparison-6e127257.json",
+      "bytes": 4905,
+      "sha256": "3b1a8536c948e92cf9f131dc94901c51b5f3db81e5248cee1ee58835a760d6d3"
+    },
+    {
+      "path": "published-source-comparison.json",
+      "bytes": 8530,
+      "sha256": "0c3d684c3aea0623b9098abd226102169615ee032f6163fea71a24e81bffc902"
+    },
+    {
+      "path": "receipt-comparison.json",
+      "bytes": 5376,
+      "sha256": "a001578209c873ec32839f0cd0c78cd9c52da07e4cdffdafe11ab1da1c4703d2"
+    },
+    {
+      "path": "receipt.json",
+      "bytes": 13142,
+      "sha256": "6dc6cb55f65ba26e2f3634d8ee453e15b2750ea875b2eb5698db85530fbf1f35"
+    },
+    {
+      "path": "source-provenance.json",
+      "bytes": 2755,
+      "sha256": "c4618a543bfefd9a19b0c30fa707df52706a3306d916985d0646a7f24e01295f"
+    }
+  ],
+  "file_count_excluding_manifest": 32,
+  "total_bytes_excluding_manifest": 184663
+}

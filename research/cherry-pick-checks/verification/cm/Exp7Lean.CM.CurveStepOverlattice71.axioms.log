@@ -1,0 +1,43 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_CurveStepOverlattice71.lean"]
+@Exp7.CM.Torus.relIndex_eq_kernel_card : ∀ {L L' : Submodule ℤ ℂ} (h : L' ≤ L),
+  L'.toAddSubgroup.relIndex L.toAddSubgroup = Nat.card ↥(Exp7.CM.Torus.map h).ker
+'Exp7.CM.Torus.relIndex_eq_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.Torus.exists_two_cosets : ∀ {L M : Submodule ℤ ℂ},
+  L ≤ M → L.toAddSubgroup.relIndex M.toAddSubgroup = 2 → ∃ u ∈ M, u ∉ L ∧ ∀ (z : ℂ), z ∈ M ↔ z ∈ L ∨ z + u ∈ L
+'Exp7.CM.Torus.exists_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71Torus.normTwoStep_relIndex : ∀ (f : ℕ) [NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  (Exp7.K71Lattice.idealLattice f (Exp7.K71Torus.stepIdeal f ↑U)).toAddSubgroup.relIndex
+      (Exp7.K71Lattice.idealLattice f ↑U).toAddSubgroup =
+    2
+'Exp7.K71Torus.normTwoStep_relIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.periods_lattice_le : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice ≤
+    (Exp7.K71IdealCurve.periods f U).lattice
+'Exp7.K71CurveStep.periods_lattice_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.periods_relIndex : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice.toAddSubgroup.relIndex
+      (Exp7.K71IdealCurve.periods f U).lattice.toAddSubgroup =
+    2
+'Exp7.K71CurveStep.periods_relIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.exists_kernel_parameter : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  ∃ u ∈ (Exp7.K71IdealCurve.periods f U).lattice,
+    u ∉ (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice ∧
+      ∀ (z : ℂ),
+        z ∈ (Exp7.K71IdealCurve.periods f U).lattice ↔
+          z ∈ (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice ∨
+            z + u ∈ (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice
+'Exp7.K71CurveStep.exists_kernel_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.exists_weierstrass_formula : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  ∃ u ∈ (Exp7.K71IdealCurve.periods f U).lattice,
+    u ∉ (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).lattice ∧
+      ∀ (z : ℂ),
+        (Exp7.K71IdealCurve.periods f U).weierstrassP z =
+          (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).weierstrassP z +
+              (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).weierstrassP (z + u) -
+            (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).weierstrassP u
+'Exp7.K71CurveStep.exists_weierstrass_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

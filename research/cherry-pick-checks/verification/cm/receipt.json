@@ -1,0 +1,273 @@
+{
+  "accepted": true,
+  "candidate_commit": "022f6ac23c1089604f7674f28315721a1161ee12",
+  "started_utc": "2026-11-29T03:56:57.527734+00:00",
+  "mathlib_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "verification": "Lean compilation plus transitive axiom audit; no independent leanchecker replay",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    {
+      "module": "Exp7Lean.CM.ShortTwoIsogeny",
+      "accepted": true,
+      "source_sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec",
+      "audit_sha256": "da725cd2c32230c35c39a51f75c82bba9f13159b3d37dd8da55bff5e453058ed",
+      "declarations": {
+        "Exp7.CM.ShortTwoIsogeny.translateX": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.translateY": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.clearedEquation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.rationalEquation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.equation_map": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "6e243ad06e40cabd7f1fe57598614c5f777d37a6d6732734e812409f7cddce7d"
+    },
+    {
+      "module": "Exp7Lean.CM.Addition",
+      "accepted": true,
+      "source_sha256": "b5e540fcf2ad9903c1daee2851096f22f26dc9ecbb59c035dfb88a5954654cf2",
+      "audit_sha256": "931fde6f85c2c926080d7b76c3be3ea055d1feb0505efe163d9b57846495da23",
+      "declarations": {
+        "Exp7.CM.PeriodCurve.curve_eq_upstream": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.pointComparison_point": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.point_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.pointEquiv_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.pointAddEquiv_apply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "5b53546eb92ccfdf65c4ca7e5c2cb9e7555f33902ef9d2333feafb4f5b1f03b4"
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepAddition71",
+      "accepted": true,
+      "source_sha256": "f035b0640ce232903edad2f0bc56a157a7de7b51ec2335d56838fb74bd6bdeaa",
+      "audit_sha256": "32a4b0d9e60efb5fe8680a3e83261d2fde46cdd17a90ed0a8b644a8ef91b3145",
+      "declarations": {
+        "Exp7.K71IdealCurve.pointAddEquiv_apply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71IdealCurve.pointEquiv_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.curveMapHom_apply": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.curveMap_add": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.curveMapHom_kernel_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "8e6d6f23df2835c1176ed37fd789bf18a5fab55567593741f3711181c54112a9"
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepOverlattice71",
+      "accepted": true,
+      "source_sha256": "d047a8d958af2e74c97b2875d53a4766752419163d8639fab95a838318e02585",
+      "audit_sha256": "81cdad7be6a6eb93dacebbae8020da4c8da84817be40119d2fb1f21b3d423baa",
+      "declarations": {
+        "Exp7.CM.Torus.relIndex_eq_kernel_card": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.Torus.exists_two_cosets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71Torus.normTwoStep_relIndex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.periods_lattice_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.periods_relIndex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.exists_kernel_parameter": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.K71CurveStep.exists_weierstrass_formula": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "867eb8bda987a4adabd20389b814bab18d05a30a247dface96c1655e5c861492"
+    },
+    {
+      "module": "Exp7Lean.CM.IndexTwoInvariants",
+      "accepted": true,
+      "source_sha256": "0f0db2d87c6c40df44c4b90c0d90b0ee6bfbcb535c5db32d750c961ca83c6120",
+      "audit_sha256": "190983f2b2ad0293ad8a15b2215f0572092321970da01451511d93842a537b29",
+      "declarations": {
+        "PeriodPair.exists_halfPeriod_separated": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodPair.invariants_of_two_cosets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodPair.g\u2082_of_two_cosets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "PeriodPair.g\u2083_of_two_cosets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "cfdb818b0abc172bfc8247ea910021fa66a66faf00a9f9506a995314d0f64bb9"
+    },
+    {
+      "module": "Exp7Lean.CM.VeluTwoTarget",
+      "accepted": true,
+      "source_sha256": "718c4bd3630158237030de884a7af7fc2d828ab1712bb7eb41c3ac72655a3646",
+      "audit_sha256": "3a179a62e6d86e74dee912773e622893be8489ada846a69447711f0d20b5f39c",
+      "declarations": {
+        "Exp7.CM.ShortTwoIsogeny.translationX_twoTorsion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.translationY_twoTorsion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.veluX_twoTorsion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.veluY_twoTorsion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.target_eq_veluCurve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.ShortTwoIsogeny.exists_isogeny_to_target_of_card_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "0f2db18a1d63e704c8d784d1b8951b8825ce746aad04621ac880cb16288bae18"
+    },
+    {
+      "module": "Exp7Lean.CM.PeriodTwoIsogeny",
+      "accepted": true,
+      "source_sha256": "abbab801c84bf87a456419a882442cafb8f2c0b0e1695e548d773b1004e74acd",
+      "audit_sha256": "fc02535d508c5c6c2318d142141a3e83686f85d7a8066dcbf8c725ee9048bc29",
+      "declarations": {
+        "Exp7.CM.PeriodCurve.kernel_two_points": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Exp7.CM.PeriodCurve.exists_algebraic_isogeny_of_two_cosets": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "db980a37f92eadf6cb3a7f217b1c6f8811e96a3c9ff29ac02f65396207cedfa5"
+    },
+    {
+      "module": "Exp7Lean.CM.CurveStepIsogeny71",
+      "accepted": true,
+      "source_sha256": "16801798a8ef176de36786849e5db048fcaba2ecaa0ed7185157b3b188f4a7cd",
+      "audit_sha256": "21356497c31e207aff6d329f55aecc41e2480fae7190c4c9b83251e004cefb39",
+      "declarations": {
+        "Exp7.K71CurveStep.exists_algebraic_isogeny": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "olean_sha256": "3d6b3639f2c5e3befbc44b517016b940f6ef08d9ee8c22b412683b25d923d43f"
+    }
+  ],
+  "compiler": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "tauceti_commit": "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd",
+  "targets_sha256": "d02279a116782d2b387a2a245b3b8800ebb2e1ffc42dcf3fd8b2ff72ae180309",
+  "lakefile_sha256": "57d14152fe90c701ab8f7000260463268d49b3dcd44e94b0c0ed9123ba89b118",
+  "manifest_sha256": "d37852eb867e9395a0f96a4c0ab3a86d026e7eb864722b271443099e2f23213d",
+  "finished_utc": "2026-11-29T03:59:15.618911+00:00"
+}

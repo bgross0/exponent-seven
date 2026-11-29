@@ -1,0 +1,49 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_PeriodPointMap.lean"]
+@PeriodPair.weierstrassP_sub_ne_zero_of_two_cosets : ∀ {L M : PeriodPair} {u z : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      z ∉ M.lattice → L.weierstrassP z - L.weierstrassP u ≠ 0
+'PeriodPair.weierstrassP_sub_ne_zero_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PeriodPair.weierstrassP_eq_shortTwo_mapX : ∀ {L M : PeriodPair} {u z : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      z ∉ M.lattice → M.weierstrassP z = Exp7.CM.ShortTwoIsogeny.mapX (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z)
+'PeriodPair.weierstrassP_eq_shortTwo_mapX' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PeriodPair.derivWeierstrassP_div_two_eq_shortTwo_mapY : ∀ {L M : PeriodPair} {u z : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      z ∉ M.lattice →
+        M.derivWeierstrassP z / 2 =
+          Exp7.CM.ShortTwoIsogeny.mapY (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z) (L.derivWeierstrassP z / 2)
+'PeriodPair.derivWeierstrassP_div_two_eq_shortTwo_mapY' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.PeriodCurve.point_eq_some_shortTwo_of_two_cosets : ∀ {L M : PeriodPair} {u z : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      z ∉ M.lattice →
+        ∀
+          (h :
+            (Exp7.CM.PeriodCurve.curve M).toAffine.Nonsingular
+              (Exp7.CM.ShortTwoIsogeny.mapX (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z))
+              (Exp7.CM.ShortTwoIsogeny.mapY (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z)
+                (L.derivWeierstrassP z / 2))),
+          Exp7.CM.PeriodCurve.point M z =
+            WeierstrassCurve.Affine.Point.some
+              (Exp7.CM.ShortTwoIsogeny.mapX (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z))
+              (Exp7.CM.ShortTwoIsogeny.mapY (-L.g₂ / 4) (L.weierstrassP u) (L.weierstrassP z)
+                (L.derivWeierstrassP z / 2))
+              h
+'Exp7.CM.PeriodCurve.point_eq_some_shortTwo_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.PeriodCurve.point_eq_zero_or_kernel_of_two_cosets : ∀ {L M : PeriodPair} {u z : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      z ∈ M.lattice → Exp7.CM.PeriodCurve.point L z = 0 ∨ Exp7.CM.PeriodCurve.point L z = Exp7.CM.PeriodCurve.point L u
+'Exp7.CM.PeriodCurve.point_eq_zero_or_kernel_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.PeriodCurve.pointMap_eq_of_two_cosets : ∀ {L M : PeriodPair} {u : ℂ},
+  u ∉ L.lattice →
+    (∀ (w : ℂ), w ∈ M.lattice ↔ w ∈ L.lattice ∨ w + u ∈ L.lattice) →
+      ∀ {φ g : (Exp7.CM.PeriodCurve.curve L).toAffine.Point → (Exp7.CM.PeriodCurve.curve M).toAffine.Point},
+        (∀ (w : ℂ), g (Exp7.CM.PeriodCurve.point L w) = Exp7.CM.PeriodCurve.point M w) →
+          φ 0 = 0 →
+            φ (Exp7.CM.PeriodCurve.point L u) = 0 →
+              (∀ w ∉ M.lattice, φ (Exp7.CM.PeriodCurve.point L w) = Exp7.CM.PeriodCurve.point M w) → φ = g
+'Exp7.CM.PeriodCurve.pointMap_eq_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]

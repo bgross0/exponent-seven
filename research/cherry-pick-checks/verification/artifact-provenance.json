@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "repository": "bgross0/exponent-seven",
+  "published_source_commit": "022f6ac23c1089604f7674f28315721a1161ee12",
+  "pure": {
+    "run_id": 46221538095,
+    "run_url": "https://github.com/bgross0/exponent-seven/actions/runs/46221538095",
+    "source_commit": "10b4b1b1119dd49b87e1477c7883927d9d10a459",
+    "artifact_id": 15293813700,
+    "artifact_name": "cherry-pick-pure-10b4b1b1119dd49b87e1477c7883927d9d10a459",
+    "artifact_sha256": "8bb204bfd43975c4a3e564481684d7bbb1211690f52b86c51c1d234c1a5e9b1b",
+    "artifact_size_in_bytes": 8494,
+    "artifact_url": "https://github.com/bgross0/exponent-seven/actions/runs/46221538095/artifacts/15293813700",
+    "artifact_digest_verified": true,
+    "receipt": "pure/receipt.json"
+  },
+  "cm": {
+    "run_id": 46222455000,
+    "run_url": "https://github.com/bgross0/exponent-seven/actions/runs/46222455000",
+    "source_commit": "022f6ac23c1089604f7674f28315721a1161ee12",
+    "artifact_id": 15293649185,
+    "artifact_name": "cherry-pick-cm-022f6ac23c1089604f7674f28315721a1161ee12",
+    "artifact_sha256": "738f656f094145563cd44f38630c36ac1a72d124f22d4e7aaa52745b894bf693",
+    "artifact_size_in_bytes": 26965,
+    "artifact_url": "https://github.com/bgross0/exponent-seven/actions/runs/46222455000/artifacts/15293649185",
+    "artifact_digest_verified": true,
+    "receipt": "cm/receipt.json"
+  },
+  "dependency_pins": {
+    "lean_release": "4.37.0-rc1",
+    "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "tauceti": "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd",
+    "existing_cm_source": "59323c28b1c1a2f04654dcc8bd2c349154914a72",
+    "bsd_period_seed_source": "42521920ce4b38bddf458128b61d389f27b14313"
+  },
+  "source_binding": {
+    "comparison": "source-hash-comparison.json",
+    "method": "Match local bytes to GitHub Git-blob SHA1 at published_source_commit; match the same bytes' SHA256 to successful receipts.",
+    "pure_reused_without_recompilation_at_final_commit": true,
+    "pure_sources_and_receipt_bound_configuration_unchanged": true,
+    "cm_receipt_source_commit_equals_published_source_commit": true
+  },
+  "verification": {
+    "method": "Real Lean compilation of each explicit module, compiled signature checks and transitive axiom audit.",
+    "independent_leanchecker_replay": false,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pure_modules": 5,
+    "pure_theorem_exports_audited": 50,
+    "cm_modules": 8,
+    "cm_theorem_exports_audited": 36,
+    "duplicate_short_two_isogeny_exports": 5,
+    "existing_bsd_seed_exports": 24,
+    "distinct_audited_exports": 81,
+    "candidate_exports_excluding_seed_and_duplicates": 57
+  },
+  "bundle_policy": "Retain successful receipts, compiler logs, module build logs, signature/axiom logs and source bindings; omit binary ZIPs and dependency-cache logs."
+}

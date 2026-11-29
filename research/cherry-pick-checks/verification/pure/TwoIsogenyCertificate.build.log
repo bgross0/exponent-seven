@@ -1,0 +1,3 @@
+COMMAND: ["lake", "--rehash", "build", "TwoIsogenyCertificate"]
+✔ [6605/6607] Built TwoIsogenyCertificate (1.6s)
+Build completed successfully (6607 jobs).

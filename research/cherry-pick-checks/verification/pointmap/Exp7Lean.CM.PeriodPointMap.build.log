@@ -1,0 +1,52 @@
+COMMAND: ["lake", "--rehash", "build", "Exp7Lean.CM.PeriodPointMap"]
+⚠ [9191/9196] Replayed Exp7Lean.CM.IndexTwoInvariants
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:30:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:33:47: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:25: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:38:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/IndexTwoInvariants.lean:40:37: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9195/9196] Built Exp7Lean.CM.PeriodPointMap (1.2s)
+warning: Exp7Lean/CM/PeriodPointMap.lean:36:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:36:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:95:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:95:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:135:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Exp7Lean/CM/PeriodPointMap.lean:135:44: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (9196 jobs).

@@ -1,0 +1,168 @@
+{
+  "commit": "022f6ac23c1089604f7674f28315721a1161ee12",
+  "files": {
+    "research/cherry-pick-checks/pure/BSDCMPeriods.lean": {
+      "blob_sha": "d6ecd575c0618dadd0beecfc684fac8beeae7470",
+      "size": 10789,
+      "sha256": "8ef984944690a9e6058d1ecc2792383f8b0504b95b66595a2cf6607b44c36d0a",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/Local29Certificates.lean": {
+      "blob_sha": "7526fa1433ffe5577976013d71c7eb426113467e",
+      "size": 867,
+      "sha256": "e0db1e0d1fbd1c1e92177f4740a5c82275573ce2d24e0df7a3bc33ee11c5295c",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/P5UnitFamilyBridge.lean": {
+      "blob_sha": "52050a039388b96a76a8294e44c8b385aaeee442",
+      "size": 5398,
+      "sha256": "46f0fd0951c260e7acddbc535973cf72dcc6f04db1e858a80a0e212d1ba4db65",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/ShortTwoIsogeny.lean": {
+      "blob_sha": "cd7629489281d849112472829a67b5d8f3d0b1a9",
+      "size": 3165,
+      "sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/TwoIsogenyCertificate.lean": {
+      "blob_sha": "296260548f1ed4cbe9722ce2d8ba1b73b795fd20",
+      "size": 1613,
+      "sha256": "e0cd0682596641e05c127073e4aa36cfc789ce012e8b3d99d69056d6df52e464",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/lake-manifest.json": {
+      "blob_sha": "026a3b85ba67c00d4ac34659d54442db63338de3",
+      "size": 3549,
+      "sha256": "736770bdd4312d7f67b97341468fd1e7ac1afcb9b1bdea6af366ac296f57586a",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/lakefile.toml": {
+      "blob_sha": "ff1c8f9496f692271b0ad4c3c407f24294f6b149",
+      "size": 519,
+      "sha256": "4fa825796d8b0624f8c3effe694d01ab9f7b9fc897cdf191c1d00252614bcc1a",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/pure/lean-toolchain": {
+      "blob_sha": "1ae31840b8b40e74a4e83c9621705c0b420fa338",
+      "size": 30,
+      "sha256": "09baa6d80390a55f82416868aa9c7aa7bb80b3ad821770cea858b5fc6435da37",
+      "published_blob_matches_staging": true
+    },
+    "research/cherry-pick-checks/pure/seed-provenance.json": {
+      "blob_sha": "250fbc3f8cd2396bbbf3353924d5795c13b7a5f7",
+      "size": 232,
+      "sha256": "5e7b6c3c3d873059cd9729c195c61538c578988940a812ffec2842862ac66715",
+      "published_blob_matches_staging": true
+    },
+    "research/cherry-pick-checks/pure/targets.json": {
+      "blob_sha": "1b2a94b61ce0868251b3c8c94730ef052ddc5afc",
+      "size": 3082,
+      "sha256": "7c32ff873f1f1101be5785eb29a6cf05947395e858a156cf48b06cc90f222be2",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "pure/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/cache-services.toml": {
+      "blob_sha": "5fbb8a8388e102e52d3f7e6bbca10787aa03a382",
+      "size": 224,
+      "sha256": "166b8b653c1e2ad6706ce279ba4cb580654bb4dd0f40706fd91b862d5b2c79af",
+      "published_blob_matches_staging": true
+    },
+    "research/cherry-pick-checks/cm/lake-manifest.json": {
+      "blob_sha": "e09148f6fd3a16d2d55c69f1f7874c5b499a53ab",
+      "size": 3930,
+      "sha256": "d37852eb867e9395a0f96a4c0ab3a86d026e7eb864722b271443099e2f23213d",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/lakefile.toml": {
+      "blob_sha": "84387d08c3da57283600fce30981a6208c222f87",
+      "size": 509,
+      "sha256": "57d14152fe90c701ab8f7000260463268d49b3dcd44e94b0c0ed9123ba89b118",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/lean-toolchain": {
+      "blob_sha": "1ae31840b8b40e74a4e83c9621705c0b420fa338",
+      "size": 30,
+      "sha256": "09baa6d80390a55f82416868aa9c7aa7bb80b3ad821770cea858b5fc6435da37",
+      "published_blob_matches_staging": true
+    },
+    "research/cherry-pick-checks/cm/source-provenance.json": {
+      "blob_sha": "65195f1c562cdfeb057dbb0f69dbc6e3b0d9ebad",
+      "size": 1873,
+      "sha256": "0d57a2c81835851cc02c05095464bf82c0435cdd6cfc8044e4ab005be35f598f",
+      "published_blob_matches_staging": true
+    },
+    "research/cherry-pick-checks/cm/targets.json": {
+      "blob_sha": "f0d42f7db39bf41243904a5af2c84d994a4af670",
+      "size": 2606,
+      "sha256": "d02279a116782d2b387a2a245b3b8800ebb2e1ffc42dcf3fd8b2ff72ae180309",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/Addition.lean": {
+      "blob_sha": "43b47699b173b12615793ffeb76d9835de4f2e83",
+      "size": 2788,
+      "sha256": "b5e540fcf2ad9903c1daee2851096f22f26dc9ecbb59c035dfb88a5954654cf2",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepAddition71.lean": {
+      "blob_sha": "92620aea6dd98e1a4ebdbe6d1c2111e511db4558",
+      "size": 2370,
+      "sha256": "f035b0640ce232903edad2f0bc56a157a7de7b51ec2335d56838fb74bd6bdeaa",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepIsogeny71.lean": {
+      "blob_sha": "d7e6efe834dac3f393220fa4e00f8417a197a0c7",
+      "size": 1653,
+      "sha256": "16801798a8ef176de36786849e5db048fcaba2ecaa0ed7185157b3b188f4a7cd",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepOverlattice71.lean": {
+      "blob_sha": "15f6f5ce216116e983ee6cbabd32751c5b4e7f8b",
+      "size": 3418,
+      "sha256": "d047a8d958af2e74c97b2875d53a4766752419163d8639fab95a838318e02585",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/IndexTwoInvariants.lean": {
+      "blob_sha": "54343b0b19a6021a5cba96bb0028ac4e986d734b",
+      "size": 4984,
+      "sha256": "0f0db2d87c6c40df44c4b90c0d90b0ee6bfbcb535c5db32d750c961ca83c6120",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodTwoIsogeny.lean": {
+      "blob_sha": "17810537a7adf53599a309d45c5eb975d0f14c19",
+      "size": 4790,
+      "sha256": "abbab801c84bf87a456419a882442cafb8f2c0b0e1695e548d773b1004e74acd",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/ShortTwoIsogeny.lean": {
+      "blob_sha": "cd7629489281d849112472829a67b5d8f3d0b1a9",
+      "size": 3165,
+      "sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    },
+    "research/cherry-pick-checks/cm/Exp7Lean/CM/VeluTwoTarget.lean": {
+      "blob_sha": "3dc590a65cc0ec71d5d3d6e4684d7cef118c4537",
+      "size": 7196,
+      "sha256": "718c4bd3630158237030de884a7af7fc2d828ab1712bb7eb41c3ac72655a3646",
+      "published_blob_matches_staging": true,
+      "matches_green_receipt": "cm/receipt.json"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_CurveStepPointMap71.lean"]
+Exp7.K71CurveStep.exists_algebraic_isogeny_inducing_curveMap : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ),
+  ∃ φ, φ.degree = 2 ∧ φ.toPointHom = Exp7.K71CurveStep.curveMapHom f hf U
+'Exp7.K71CurveStep.exists_algebraic_isogeny_inducing_curveMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exp7.K71CurveStep.normTwoIsogeny_degree : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ),
+  (Exp7.K71CurveStep.normTwoIsogeny f hf U).degree = 2
+'Exp7.K71CurveStep.normTwoIsogeny_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.normTwoIsogeny_toPointHom : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ),
+  (Exp7.K71CurveStep.normTwoIsogeny f hf U).toPointHom = Exp7.K71CurveStep.curveMapHom f hf U
+'Exp7.K71CurveStep.normTwoIsogeny_toPointHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.normTwoIsogeny_apply : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ)
+  (P : (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).toAffine.Point),
+  (Exp7.K71CurveStep.normTwoIsogeny f hf U).toPointHom P = Exp7.K71CurveStep.curveMap f hf U P
+'Exp7.K71CurveStep.normTwoIsogeny_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.normTwoIsogeny_complexRepresentative : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K71CurveStep.K✝)ˣ) (z : ℂ),
+  (Exp7.K71CurveStep.normTwoIsogeny f hf U).toPointHom
+      (Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)) z) =
+    Exp7.CM.PeriodCurve.point (Exp7.K71IdealCurve.periods f U) z
+'Exp7.K71CurveStep.normTwoIsogeny_complexRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]

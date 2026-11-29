@@ -1,0 +1,24 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_CurveStepAddition71.lean"]
+Exp7.K71IdealCurve.pointAddEquiv_apply : ∀ (f : ℕ) [inst : NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ) (z : Exp7.K71Torus.ofIdeal f ↑U),
+  (Exp7.K71IdealCurve.pointAddEquiv f U) z = (Exp7.K71IdealCurve.pointEquiv f U) z
+'Exp7.K71IdealCurve.pointAddEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71IdealCurve.pointEquiv_add : ∀ (f : ℕ) [inst : NeZero f]
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ) (z w : Exp7.K71Torus.ofIdeal f ↑U),
+  (Exp7.K71IdealCurve.pointEquiv f U) (z + w) =
+    (Exp7.K71IdealCurve.pointEquiv f U) z + (Exp7.K71IdealCurve.pointEquiv f U) w
+'Exp7.K71IdealCurve.pointEquiv_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.curveMapHom_apply : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ)
+  (P : (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).toAffine.Point),
+  (Exp7.K71CurveStep.curveMapHom f hf U) P = Exp7.K71CurveStep.curveMap f hf U P
+'Exp7.K71CurveStep.curveMapHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.curveMap_add : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ)
+  (P Q : (Exp7.K71IdealCurve.curve f (Exp7.K71IdealOrbit.normTwoUnit f hf * U)).toAffine.Point),
+  Exp7.K71CurveStep.curveMap f hf U (P + Q) = Exp7.K71CurveStep.curveMap f hf U P + Exp7.K71CurveStep.curveMap f hf U Q
+'Exp7.K71CurveStep.curveMap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exp7.K71CurveStep.curveMapHom_kernel_card : ∀ (f : ℕ) [inst : NeZero f] (hf : Odd f)
+  (U : (FractionalIdeal (nonZeroDivisors ↥(Exp7.K71Order.order f)) Exp7.K✝)ˣ),
+  Nat.card ↥(Exp7.K71CurveStep.curveMapHom f hf U).ker = 2
+'Exp7.K71CurveStep.curveMapHom_kernel_card' depends on axioms: [propext, Classical.choice, Quot.sound]

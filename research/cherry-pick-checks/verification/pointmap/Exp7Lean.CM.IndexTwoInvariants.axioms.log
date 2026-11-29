@@ -1,0 +1,23 @@
+COMMAND: ["lake", "env", "lean", "/tmp/cherry-pick-cm/Audit_Exp7Lean_CM_IndexTwoInvariants.lean"]
+PeriodPair.exists_halfPeriod_separated : ∀ (L : PeriodPair) (u : ℂ),
+  ∃ v ∉ L.lattice, 2 * v ∈ L.lattice ∧ u - v ∉ L.lattice
+'PeriodPair.exists_halfPeriod_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PeriodPair.invariants_of_two_cosets : ∀ {L M : PeriodPair} {u : ℂ},
+  u ∉ L.lattice →
+    (∀ (z : ℂ), z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice) →
+      M.g₂ = 60 * L.weierstrassP u ^ 2 - 4 * L.g₂ ∧ M.g₃ = 88 * L.weierstrassP u ^ 3 - 8 * L.weierstrassP u * L.g₂
+'PeriodPair.invariants_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PeriodPair.g₂_of_two_cosets : ∀ {L M : PeriodPair} {u : ℂ},
+  u ∉ L.lattice →
+    (∀ (z : ℂ), z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice) → M.g₂ = 60 * L.weierstrassP u ^ 2 - 4 * L.g₂
+'PeriodPair.g₂_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PeriodPair.g₃_of_two_cosets : ∀ {L M : PeriodPair} {u : ℂ},
+  u ∉ L.lattice →
+    (∀ (z : ℂ), z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice) →
+      M.g₃ = 88 * L.weierstrassP u ^ 3 - 8 * L.weierstrassP u * L.g₂
+'PeriodPair.g₃_of_two_cosets' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve : ∀ {L M : PeriodPair} {u : ℂ},
+  u ∉ L.lattice →
+    (∀ (z : ℂ), z ∈ M.lattice ↔ z ∈ L.lattice ∨ z + u ∈ L.lattice) →
+      Exp7.CM.PeriodCurve.curve M = Exp7.CM.PeriodCurve.twoQuotientCurve (-L.g₂ / 4) (L.weierstrassP u)
+'Exp7.CM.PeriodCurve.curve_eq_twoQuotientCurve' depends on axioms: [propext, Classical.choice, Quot.sound]

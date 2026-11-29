@@ -1,0 +1,26 @@
+{
+  "repository": "bgross0/exponent-seven",
+  "source_commit": "07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+  "run_id": 46226980251,
+  "run_url": "https://github.com/bgross0/exponent-seven/actions/runs/46226980251",
+  "artifact_id": 15296177724,
+  "artifact_name": "cherry-pick-cm-07b2e004244cb417ddc3b9cf545f3cec5a713b9e",
+  "artifact_size_in_bytes": 37557,
+  "artifact_url": "https://github.com/bgross0/exponent-seven/actions/runs/46226980251/artifacts/15296177724",
+  "artifact_sha256": "5ff064257065e8fed1f2536deabaf89c81386ca91795b83c15616b2f27542eed",
+  "artifact_digest_verified": true,
+  "receipt": "receipt.json",
+  "receipt_sha256": "6dc6cb55f65ba26e2f3634d8ee453e15b2750ea875b2eb5698db85530fbf1f35",
+  "verification": "Lean compilation plus transitive axiom audit; no independent leanchecker replay",
+  "dependency_pins": {
+    "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+    "mathlib_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "tauceti_commit": "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd"
+  },
+  "source_binding": [
+    "published-source-comparison.json",
+    "receipt-comparison.json"
+  ],
+  "prior_source_comparison": "published-source-comparison-6e127257.json",
+  "bundle_policy": "Original accepted module logs, compiler version, source provenance, and receipt preserved unchanged; transient cache logs and archive omitted."
+}

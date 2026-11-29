@@ -1,0 +1,87 @@
+name: Cherry-pick pure checks (Lean 4.37rc1)
+
+on:
+  push:
+    branches: [research/cherry-pick-checks]
+    paths:
+      - research/cherry-pick-checks/pure/**
+      - research/cherry-pick-checks/verify_modules.py
+      - .github/workflows/cherry-pick-pure.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cherry-pick-pure-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      TOOLCHAIN: /tmp/cherry-pick-lean/lean-4.37.0-rc1-linux
+      PROJECT: ${{ github.workspace }}/research/cherry-pick-checks/pure
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Restore pinned compiler and Mathlib
+        id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            ${{ env.TOOLCHAIN }}
+            ${{ env.PROJECT }}/.lake
+          key: cherry-pick-pure-v1-${{ runner.os }}-lean4.37rc1-mathlib31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+
+      - name: Official Lean compiler and Mathlib cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$(dirname "$TOOLCHAIN")" "$PROJECT/results"
+          if [ ! -x "$TOOLCHAIN/bin/lean" ]; then
+            archive="$RUNNER_TEMP/cherry-pick-lean.tar.zst"
+            curl --fail --location --retry 3 \
+              https://github.com/leanprover/lean4/releases/download/v4.37.0-rc1/lean-4.37.0-rc1-linux.tar.zst \
+              --output "$archive"
+            printf '%s  %s\n' \
+              2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d \
+              "$archive" | sha256sum --check -
+            tar --zstd -xf "$archive" -C "$(dirname "$TOOLCHAIN")"
+            rm "$archive"
+          fi
+          echo "$TOOLCHAIN/bin" >> "$GITHUB_PATH"
+          export PATH="$TOOLCHAIN/bin:$PATH"
+          lean --version | tee "$PROJECT/results/compiler.log"
+          cd "$PROJECT"
+          lake exe cache get 2>&1 | tee results/mathlib-cache.log
+
+      # Preserve the expensive dependency setup even when a candidate fails.
+      # This runs before compiling any candidate, and no default target is built.
+      - name: Save pinned compiler and Mathlib
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: |
+            ${{ env.TOOLCHAIN }}
+            ${{ env.PROJECT }}/.lake
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+
+      - name: Compile each named module and audit its theorem axioms
+        shell: bash
+        run: |
+          python3 -I research/cherry-pick-checks/verify_modules.py \
+            --project "$PROJECT" --targets "$PROJECT/targets.json" \
+            --out "$PROJECT/results"
+
+      - name: Preserve compiler logs and source-specific receipt
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: cherry-pick-pure-${{ github.sha }}
+          path: research/cherry-pick-checks/pure/results/
+          retention-days: 30
+          if-no-files-found: warn
+

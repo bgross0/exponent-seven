@@ -1,0 +1,57 @@
+{
+  "base_commit": "59323c28b1c1a2f04654dcc8bd2c349154914a72",
+  "tauceti_commit": "9c71c7c294aaa1e38f3bc7488efb6a291e62d0cd",
+  "session": "E",
+  "workspace": "897425d0369d",
+  "coordination_acknowledged": false,
+  "sources": {
+    "Exp7Lean/CM/ShortTwoIsogeny.lean": {
+      "source_file": "cm-integration/velu/ShortTwoIsogeny.lean",
+      "sha256": "ea18e19718cf6902dd25dbab632b9a3fdf70e9e23585da9a343f28ce37a2b7ec"
+    },
+    "Exp7Lean/CM/Addition.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/Addition.lean",
+      "sha256": "b5e540fcf2ad9903c1daee2851096f22f26dc9ecbb59c035dfb88a5954654cf2"
+    },
+    "Exp7Lean/CM/CurveStepAddition71.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/CurveStepAddition71.lean",
+      "sha256": "f035b0640ce232903edad2f0bc56a157a7de7b51ec2335d56838fb74bd6bdeaa"
+    },
+    "Exp7Lean/CM/CurveStepOverlattice71.lean": {
+      "source_file": "cm-integration/adapter/Exp7Lean/CM/CurveStepOverlattice71.lean",
+      "sha256": "d047a8d958af2e74c97b2875d53a4766752419163d8639fab95a838318e02585"
+    },
+    "Exp7Lean/CM/IndexTwoInvariants.lean": {
+      "source_file": "cm-integration/velu/IndexTwoInvariants.lean",
+      "sha256": "0f0db2d87c6c40df44c4b90c0d90b0ee6bfbcb535c5db32d750c961ca83c6120"
+    },
+    "Exp7Lean/CM/VeluTwoTarget.lean": {
+      "source_file": "cm-integration/velu/VeluTwoTarget.lean",
+      "sha256": "718c4bd3630158237030de884a7af7fc2d828ab1712bb7eb41c3ac72655a3646"
+    },
+    "Exp7Lean/CM/PeriodTwoIsogeny.lean": {
+      "source_file": "cm-integration/velu/PeriodTwoIsogeny.lean",
+      "sha256": "abbab801c84bf87a456419a882442cafb8f2c0b0e1695e548d773b1004e74acd"
+    },
+    "Exp7Lean/CM/CurveStepIsogeny71.lean": {
+      "source_file": "cm-integration/velu/CurveStepIsogeny71.lean",
+      "sha256": "16801798a8ef176de36786849e5db048fcaba2ecaa0ed7185157b3b188f4a7cd"
+    },
+    "Exp7Lean/CM/PeriodPointMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodPointMap.lean",
+      "sha256": "30a85c0565b1f1f5efc3ea2b877787b8e33d12cca7a61a85d3c1d1be5489718b"
+    },
+    "Exp7Lean/CM/VeluPointMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/VeluPointMap.lean",
+      "sha256": "5816c10e0dcf553d156445628ce46fd5e42911e74c6e81596fd13a886630ecdf"
+    },
+    "Exp7Lean/CM/PeriodIsogenyMap.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/PeriodIsogenyMap.lean",
+      "sha256": "315e0e7a4079116f4209f38cfd0804dc11b912ca555175415dddb791fe4b5c03"
+    },
+    "Exp7Lean/CM/CurveStepPointMap71.lean": {
+      "source_file": "research/cherry-pick-checks/cm/Exp7Lean/CM/CurveStepPointMap71.lean",
+      "sha256": "987d4b5aed3ff44caf75bec32733a017fcaacf85990f7ca36656ee64cde77a91"
+    }
+  }
+}
